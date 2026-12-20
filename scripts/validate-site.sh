@@ -96,6 +96,10 @@ require_text "$DOCS_ROOT/mergelong/index.html" 'jiangisright@gmail.com'
 for file in "${pazzleline_pages[@]}"; do
     page="$DOCS_ROOT/pazzleline/$file"
     require_text "$page" 'com.mrongm.pazzleline'
+    require_text "$page" 'Google AdMob'
+    require_text "$page" 'TLS'
+    require_text "$page" 'https://policies.google.com/privacy'
+    require_text "$page" 'https://policies.google.com/technologies/partner-sites'
     require_text "$page" 'mailto:jiangisright@gmail.com'
     reject_pattern "$page" 'unpublished|draft|草案|尚待确认'
     url="$BASE_URL/pazzleline/${file%index.html}"
