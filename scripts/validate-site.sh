@@ -33,7 +33,7 @@ require_file "$DOCS_ROOT/privacy.css"
 [[ "$(tr -d '\r\n' < "$DOCS_ROOT/CNAME")" == 'privacy-policy.328064.xyz' ]] ||
     fail 'unexpected CNAME value'
 
-for route in timekeeper hobgoblin audioloop mergelong; do
+for route in timekeeper hobgoblin audioloop mergelong pazzleline; do
     require_text "$DOCS_ROOT/index.html" "href=\"$route/\""
 done
 require_text "$DOCS_ROOT/index.html" 'href="privacy.css"'
@@ -52,6 +52,10 @@ pages=(
     audioloop/zh-cn.html
     mergelong/index.html
 )
+pazzleline_pages=(index.html zh-cn.html es.html pt-br.html fr.html de.html ja.html ko.html)
+for file in "${pazzleline_pages[@]}"; do
+    pages+=("pazzleline/$file")
+done
 
 for relative_page in "${pages[@]}"; do
     page="$DOCS_ROOT/$relative_page"
@@ -61,11 +65,11 @@ for relative_page in "${pages[@]}"; do
     reject_pattern "$page" '<script([[:space:]>])'
 done
 
-for page in "$DOCS_ROOT"/hobgoblin/*.html "$DOCS_ROOT"/audioloop/*.html "$DOCS_ROOT"/mergelong/*.html; do
+for page in "$DOCS_ROOT"/hobgoblin/*.html "$DOCS_ROOT"/audioloop/*.html "$DOCS_ROOT"/mergelong/*.html "$DOCS_ROOT"/pazzleline/*.html; do
     require_text "$page" 'href="../privacy.css"'
 done
 
-app_directories=(timekeeper hobgoblin audioloop mergelong)
+app_directories=(timekeeper hobgoblin audioloop mergelong pazzleline)
 for app_directory in "${app_directories[@]}"; do
     for page in "$DOCS_ROOT/$app_directory"/*.html; do
         reject_pattern "$page" '<a[^>]+href="\.\./|<a[^>]+href="https://privacy-policy\.328064\.xyz/(timekeeper|hobgoblin|audioloop|mergelong)/|all-policies|全部政策'
@@ -88,6 +92,19 @@ require_text "$DOCS_ROOT/mergelong/index.html" 'Terms &amp; Conditions'
 require_text "$DOCS_ROOT/mergelong/index.html" '2024-09-28'
 require_text "$DOCS_ROOT/mergelong/index.html" 'https://policies.google.com/terms'
 require_text "$DOCS_ROOT/mergelong/index.html" 'jiangisright@gmail.com'
+
+for file in "${pazzleline_pages[@]}"; do
+    page="$DOCS_ROOT/pazzleline/$file"
+    require_text "$page" 'com.mrongm.pazzleline'
+    require_text "$page" 'mailto:jiangisright@gmail.com'
+    reject_pattern "$page" 'unpublished|draft|草案|尚待确认'
+    url="$BASE_URL/pazzleline/${file%index.html}"
+    require_text "$page" "rel=\"canonical\" href=\"$url\""
+    require_text "$REPO_ROOT/README.md" "$url"
+    for target in "${pazzleline_pages[@]}"; do
+        require_text "$page" "<a href=\"${target/index.html/.\/}\""
+    done
+done
 
 urls=(
     "$BASE_URL/timekeeper/"

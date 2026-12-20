@@ -6,6 +6,7 @@ Static privacy policies and related legal documents published by MRongM at [priv
 
 | Application | Document | Language | Public URL |
 | --- | --- | --- | --- |
+| PazzleLine | Privacy Policy | English / 简体中文 / Español / Português (Brasil) / Français / Deutsch / 日本語 / 한국어 | [en](https://privacy-policy.328064.xyz/pazzleline/) · [zh-Hans](https://privacy-policy.328064.xyz/pazzleline/zh-cn.html) · [es](https://privacy-policy.328064.xyz/pazzleline/es.html) · [pt-BR](https://privacy-policy.328064.xyz/pazzleline/pt-br.html) · [fr](https://privacy-policy.328064.xyz/pazzleline/fr.html) · [de](https://privacy-policy.328064.xyz/pazzleline/de.html) · [ja](https://privacy-policy.328064.xyz/pazzleline/ja.html) · [ko](https://privacy-policy.328064.xyz/pazzleline/ko.html) |
 | Love Rescue / 恋爱营救 | Privacy Policy | English | [https://privacy-policy.328064.xyz/loverescue/](https://privacy-policy.328064.xyz/loverescue/) |
 | Critter Merge / 萌兽合合乐 | Privacy Policy | English / 简体中文 | [https://privacy-policy.328064.xyz/critter-merge/](https://privacy-policy.328064.xyz/critter-merge/) |
 | Toybox Battle | Privacy Policy | English | [https://privacy-policy.328064.xyz/toybox/](https://privacy-policy.328064.xyz/toybox/) |
