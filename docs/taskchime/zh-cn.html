@@ -3,32 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="念事隐私政策。">
-  <title>念事隐私政策</title>
+  <meta name="description" content="TaskChime 隐私政策">
+  <title>TaskChime 隐私政策</title>
   <link rel="stylesheet" href="../privacy.css">
 </head>
 <body>
   <div class="shell">
     <header>
-      <div class="mark"><span class="prompt">&gt;_</span> MRongM · document registry</div>
-      <h1>念事隐私政策</h1>
-      <p class="summary">生效日期：2026-10-28 · <a href="index.html">English</a></p>
+      <div class="mark"><span class="prompt">&gt;_</span> MRongM · 隐私文档</div>
+      <h1>TaskChime 隐私政策</h1>
+      <p class="summary">1.1.0 版 · 2026 年 12 月 26 日更新 · <a href="./" hreflang="en">English</a> · <a href="es-419.html" hreflang="es-419">Español</a></p>
     </header>
     <main>
       <h2>数据收集与共享</h2>
-      <p>事项标题、朗读内容、时间安排和设置只保存在设备上的应用私有存储中，绝不会发送到服务器。念事没有开发者账号体系、广告、统计、录音或定位功能。MRongM 不运营念事服务器，不会接收或出售提醒内容或银行卡信息。</p>
-      <h2>可选购买与恢复购买</h2>
-      <p>应用免费下载，可保留最多三条未完成事项；可选择一次性购买，永久解锁完整版。付款、购买验证、确认及恢复由 Google Play 按 Google 的条款和隐私政策处理，需要连接 Google Play。念事从 Google Play 接收带签名的购买详情和购买标识，在本机保存已验证的购买凭据，以便离线保留完整功能。应用不会索要银行卡信息，也不会向 Google Play 发送提醒文本。</p>
-      <p>重装应用或更换设备后，可使用同一个 Google Play 账号恢复购买。Google 可能根据其自身政策保留交易记录，卸载念事不会删除这些记录。请参阅 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
-      <h2>设备功能</h2>
-      <p>应用使用 Android 精确闹钟、通知、临时媒体播放前台服务、闹钟输出和开机恢复功能，以便按时提醒。这些功能只在设备上运行，不用于收集或传输个人数据。</p>
-      <p>事项朗读内容由设备上已安装的 Android 离线文字转语音引擎处理，不会离开设备。语音引擎提供方的政策适用于其引擎。</p>
+      <p>TaskChime 将提醒标题、播报内容、时间安排、播报状态和设置保存在设备的应用私有存储中。发布者 MRongM 未为 TaskChime 运营服务器，不接收或出售提醒内容和银行卡信息。应用无需注册账号，无广告和统计功能，也不申请联网、录音、定位、日历或广泛访问存储空间的权限。使用下述可选功能时，你选择的文件服务商或助手可能会接触相关数据。</p>
+      <h2>你选择的文件</h2>
+      <p>TaskChime 通过 Android 系统文件选择器导入和导出 CSV（逗号分隔）、SCSV（分号分隔）和 JSON 备份。ICS 日历文件仅支持导入。应用在本机解析所选文件并显示预览，待你确认后保存。应用不会订阅日历或长期保留文件访问授权。备份文件包含每条提醒的 ID、标题、播报内容、日期、时间、重复规则、启用状态、完成状态、强提醒和闹铃开关，不含应用设置、购买信息或内部播报记录。</p>
+      <p>导出的文件是明文，任何能访问文件的人都能读取其内容。请选用可信的保存位置。文件服务商可能依据自身政策存储或同步文件。TaskChime 无法删除由服务商管理的副本。</p>
+      <h2>可选的 AI 与自动化调用</h2>
+      <p>“允许 AI 连接”默认关闭。开启后，其他应用可以向新建提醒页面发送标题、播报内容、日期、时间和重复规则。此 Intent 不会返回已有提醒。在 Android 16 及以上版本，获得系统授权的助手还可以查询提醒列表，获取 ID、标题、日期、时间、重复规则、启用状态和完成状态。列表不含播报内容。你在新建请求中提供的播报内容可能已由助手接收。</p>
+      <p>在所有支持的 Android 版本上，助手链接都可以打开预览。只有你选择分享后，接收应用才会获得预览中的标题、日期、时间、重复规则、状态和版本引用，不含播报内容。分享接入说明不会发送任何提醒。</p>
+      <p>助手服务商可能依据其隐私政策，在自己的服务器上处理你的指令和返回的数据。新建、改期、完成或删除提醒都需要你在 TaskChime 内确认。你可以随时在设置中关闭后续访问。关闭开关不会删除助手已经处理的数据，请通过相应服务商管理历史记录。TaskChime 不录音。</p>
+      <h2>购买与恢复购买</h2>
+      <p>以前购买的完整版永久有效，无需订阅、重复购买或补差价。</p>
+      <p>提醒免费且不限数量。一次购买即可永久解锁文件导入、导出和 AI 连接器。购买不会自动开启助手访问权限。Google Play 按照 Google 的条款和隐私政策处理付款、购买验证、确认和恢复。购买或恢复时需要连接 Google Play。TaskChime 从 Google Play 接收带签名的购买详情和购买标识，在本机保存已验证的购买凭据，以便离线保留购买权益。应用不索取银行卡信息，也不会把提醒文本发送给 Google Play。</p>
+      <p>重装应用或更换设备后，请用原 Google Play 账号恢复购买。卸载 TaskChime 后，Google 仍可能根据自身政策保留交易记录。详见 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
+      <h2>设备功能和权限</h2>
+      <p>应用在设备上使用精确闹钟、通知、临时前台播报、闹钟音频路由（<code>MODIFY_AUDIO_SETTINGS</code>）、限时唤醒锁和调度恢复功能。普通权限 <code>VIBRATE</code> 用于在播报开始时短振两次。振动默认开启，可在设置中关闭。振动遵循系统闹钟策略，停止播报时同步停止。</p>
+      <p>Android 语音引擎负责安装和管理文字转语音所用的声音。TaskChime 选择与应用语言匹配、已安装的离线语音。语音引擎适用其提供商的隐私政策。</p>
       <h2>保留与删除</h2>
-      <p>你可以在应用内删除单条事项。卸载念事后，Android 会按系统规则移除应用私有数据。念事没有账号或服务器副本，不需要另外提交账号删除请求。</p>
-      <h2>联系方式</h2>
-      <p>念事由 MRongM（Long Jiang）发布。如有隐私问题，请发送邮件至 <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a>。</p>
+      <p>你可以在应用中逐条删除提醒。卸载应用时，Android 会移除应用私有数据。应用已停用自动备份。导出文件、助手历史和 Google Play 交易记录单独保存，请通过各自的服务商管理或删除。</p>
+      <h2>联系发布者</h2>
+      <p>TaskChime 由 MRongM（Long Jiang）发布。有关隐私的问题请发送至 <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a>。</p>
     </main>
-    <footer><a href="../">返回隐私文档目录</a></footer>
+    <footer><a href="../">返回隐私文档</a></footer>
   </div>
 </body>
 </html>
