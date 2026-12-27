@@ -1,2 +1,6 @@
 .idea
 .vscode
+.DS_Store
+
+# Local paste and screenshot cache
+/tmp/cache/
