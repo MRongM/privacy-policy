@@ -1,8 +1,22 @@
-# Privacy policy pages
+# Privacy policies, disclaimers and terms
 
 Static privacy policies and related legal documents published by MRongM at [privacy-policy.328064.xyz](https://privacy-policy.328064.xyz/).
 
-## Published links
+## Safety notices and terms of use
+
+These are site routes, not deployment receipts. Use the language picker on each page. English is the default. The nine editions are `en`, `zh-Hans`, `zh-Hant`, `es`, `pt-BR`, `fr`, `de`, `ja`, `ko`; TaskChime also has `es-419`. A link marked “English” leads to the English version when the related document has no matching translation.
+
+| Android app | Disclaimer | Terms of use |
+| --- | --- | --- |
+| Steady First / 先稳一步 | [Family safety](https://privacy-policy.328064.xyz/parentguide/disclaimer/) | — |
+| Power Menu / 电源菜单 | [Shutdown and restart](https://privacy-policy.328064.xyz/shutdown/disclaimer/) | — |
+| Internal Audio Recorder / 音频内录 | [Recording and consent](https://privacy-policy.328064.xyz/audioloop/disclaimer/) | — |
+| CycleLedger | [Local records and exports](https://privacy-policy.328064.xyz/cycleledger/disclaimer/) | [CSV export](https://privacy-policy.328064.xyz/cycleledger/terms/) |
+| TaskChime / 念事 | [Reminder reliability](https://privacy-policy.328064.xyz/taskchime/disclaimer/) | [Files and AI connectors](https://privacy-policy.328064.xyz/taskchime/terms/) |
+
+Edit the relevant `legal/<slug>.json` **outside** the published directory. Use plain text, one paragraph per entry, with the key message first. Keep `en` complete, update `updated` and review matching paragraphs across languages. Generate only the app you changed, e.g. `python3 scripts/legal-pages.py --write parentguide`. Review both the JSON and the generated HTML. Run `bash scripts/validate-site.sh` (Python 3.9+ and ripgrep) for a read-only check. Neither command deploys anything.
+
+## Privacy policies and legacy links
 
 | Application | Document | Language | Public URL |
 | --- | --- | --- | --- |
@@ -13,7 +27,7 @@ Static privacy policies and related legal documents published by MRongM at [priv
 | Toybox Battle | Privacy Policy | English | [https://privacy-policy.328064.xyz/toybox/](https://privacy-policy.328064.xyz/toybox/) |
 | CycleLedger | Privacy Policy | English | [https://privacy-policy.328064.xyz/cycleledger/](https://privacy-policy.328064.xyz/cycleledger/) |
 | CycleLedger | Privacy Policy | 简体中文 | [https://privacy-policy.328064.xyz/cycleledger/zh-cn.html](https://privacy-policy.328064.xyz/cycleledger/zh-cn.html) |
-| TaskChime / 念事 | Privacy Policy | English / 简体中文 | [https://privacy-policy.328064.xyz/taskchime/](https://privacy-policy.328064.xyz/taskchime/) / [中文](https://privacy-policy.328064.xyz/taskchime/zh-cn.html) |
+| TaskChime / 念事 | Privacy Policy | English / 简体中文 / Español (Latinoamérica) | [en](https://privacy-policy.328064.xyz/taskchime/) / [中文](https://privacy-policy.328064.xyz/taskchime/zh-cn.html) / [es-419](https://privacy-policy.328064.xyz/taskchime/es-419.html) |
 | Hourly Chime / 整点报时 | Privacy Policy | English | [https://privacy-policy.328064.xyz/timekeeper/](https://privacy-policy.328064.xyz/timekeeper/) |
 | Hourly Chime / 整点报时 | Privacy Policy | 简体中文 | [https://privacy-policy.328064.xyz/timekeeper/zh-cn.html](https://privacy-policy.328064.xyz/timekeeper/zh-cn.html) |
 | Hobgoblin Android | Privacy Policy | English | [https://privacy-policy.328064.xyz/hobgoblin/](https://privacy-policy.328064.xyz/hobgoblin/) |

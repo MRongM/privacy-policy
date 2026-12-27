@@ -1,0 +1,65 @@
+{
+  "package": "com.mrongm.shutdown",
+  "name": {
+    "en": "Power Menu (One-tap Shutdown)",
+    "zh-Hans": "电源菜单（一键关机）",
+    "zh-Hant": "電源選單（一鍵關機）"
+  },
+  "updated": "2026-12-27",
+  "disclaimer": {
+    "en": [
+      "Save your work before shutting down or restarting. Unsaved changes may be lost.",
+      "The app can’t turn your phone back on. If the power button is broken, make sure you have another way to turn the phone on before shutting it down. In the standard Android power menu, you choose whether to shut down or restart. In version 1.1 and earlier, once you’ve granted access through Shizuku, tapping either button in the app starts the action immediately, without asking again.",
+      "If your version offers advanced restart, first check how to exit Recovery or Bootloader on your device, especially if any buttons are broken. Once you’ve granted access via root or Shizuku, confirming your choice immediately restarts the phone in the selected mode.",
+      "If your version offers an AI connector, share the setup instructions only with an assistant you trust. They contain a private link. The assistant can open the power menu, but you still have to choose shut down or restart yourself in Android."
+    ],
+    "zh-Hans": [
+      "关机或重启可能导致未保存的内容丢失。请先保存正在处理的内容。",
+      "本应用无法让已关机的手机开机。如果电源键损坏，关机前请确认有其他方法能重新开机。使用常规电源菜单时，由你在 Android 系统菜单中选择关机或重启。使用 1.1 及更早版本时，授予 Shizuku 权限后，点按应用内的关机或重启按钮就会立即执行，不会再次确认。",
+      "如果你的版本提供高级重启，请先查清这台设备如何退出 Recovery（恢复模式）或 Bootloader（引导加载程序模式），尤其是在实体按键损坏的情况下。通过 Root 或 Shizuku 授权后，一旦确认，手机就会立即重启进入所选模式。",
+      "如果你的版本提供 AI 连接器，连接说明中含有私密链接，请只分享给你信任的助手。助手可以打开电源菜单，但最终仍需你本人在 Android 系统中选择关机或重启。"
+    ],
+    "zh-Hant": [
+      "關機或重新啟動可能會遺失尚未儲存的內容。請先儲存手邊的工作。",
+      "本應用程式無法讓已關機的手機開機。如果電源鍵損壞，關機前請確認有其他方法能重新開機。使用一般電源選單時，由你在 Android 系統選單中選擇關機或重新啟動。使用 1.1 或更早的版本時，透過 Shizuku 授權後，輕觸應用程式內的關機或重新啟動按鈕就會立即執行，不會再次要求確認。",
+      "如果你的版本提供進階重新啟動功能，請先確認這部裝置如何離開 Recovery（復原模式）或 Bootloader（開機載入程式模式），尤其是實體按鍵損壞時。透過 Root 或 Shizuku 授權後，一旦確認，手機就會立即重新啟動並進入所選模式。",
+      "如果你的版本提供 AI 連接器，連線說明中含有私人連結，請只分享給你信任的助理。助理可以開啟電源選單，但最後仍須由你本人在 Android 系統中選擇關機或重新啟動。"
+    ],
+    "es": [
+      "Guarda tu trabajo antes de apagar o reiniciar el teléfono. Podrías perder los cambios que no hayas guardado.",
+      "La aplicación no puede volver a encender el teléfono. Si el botón de encendido no funciona, asegúrate de tener otra forma de encenderlo antes de apagarlo. En el menú de encendido de Android, tú eliges si apagar o reiniciar el teléfono. En la versión 1.1 y las anteriores, una vez que concedes el permiso mediante Shizuku, la acción se ejecuta en cuanto tocas el botón correspondiente en la aplicación, sin pedirte confirmación.",
+      "Si tu versión ofrece el reinicio avanzado, averigua primero cómo salir del modo Recovery o Bootloader en tu dispositivo, sobre todo si algún botón no funciona. Una vez que concedes acceso mediante root o Shizuku, el teléfono se reinicia de inmediato en el modo elegido al confirmar tu selección.",
+      "Si tu versión permite conectar un asistente de IA, comparte las instrucciones de conexión solo con un asistente de confianza. Contienen un enlace privado. El asistente puede abrir el menú de encendido, pero tú debes elegir en Android si apagar o reiniciar el teléfono."
+    ],
+    "pt-BR": [
+      "Salve seu trabalho antes de desligar ou reiniciar o celular. Você pode perder as alterações que não salvou.",
+      "O app não consegue ligar o celular depois que ele é desligado. Se o botão liga/desliga estiver com defeito, verifique se há outra forma de ligar o celular antes de desligá-lo. No menu de energia padrão do Android, você escolhe se quer desligar ou reiniciar o celular. Na versão 1.1 e nas anteriores, depois que você concede a permissão pelo Shizuku, basta tocar no botão correspondente no app para executar a ação imediatamente, sem nova confirmação.",
+      "Se a sua versão oferecer a reinicialização avançada, verifique primeiro como sair do modo Recovery ou Bootloader no seu aparelho, principalmente se algum botão estiver com defeito. Depois de autorizar o acesso via root ou Shizuku, assim que você confirmar a escolha, o celular será reiniciado no modo selecionado.",
+      "Se a sua versão permitir a conexão com um assistente de IA, compartilhe as instruções de conexão apenas com um assistente de confiança. Elas contêm um link privado. O assistente pode abrir o menu de energia, mas é você quem precisa escolher no Android se quer desligar ou reiniciar o celular."
+    ],
+    "fr": [
+      "Enregistrez votre travail avant d’éteindre ou de redémarrer le téléphone. Vous risquez de perdre les modifications non enregistrées.",
+      "L’application ne peut pas rallumer votre téléphone. Si le bouton Marche/Arrêt est défectueux, vérifiez que vous avez un autre moyen de le rallumer avant de l’éteindre. Dans le menu d’alimentation standard d’Android, vous choisissez d’éteindre ou de redémarrer le téléphone. Dans la version 1.1 et les versions antérieures, une fois l’autorisation accordée via Shizuku, l’action s’exécute dès que vous appuyez sur le bouton correspondant dans l’application, sans nouvelle demande de confirmation.",
+      "Si votre version propose le redémarrage avancé, vérifiez d’abord comment quitter le mode Recovery ou Bootloader sur votre appareil, surtout si un bouton est défectueux. Une fois l’accès autorisé via le mode root ou Shizuku, le téléphone redémarre dans le mode choisi dès que vous confirmez votre choix.",
+      "Si votre version permet de connecter un assistant IA, ne partagez les instructions de connexion qu’avec un assistant de confiance. Elles contiennent un lien privé. L’assistant peut ouvrir le menu d’alimentation, mais c’est à vous de choisir dans Android d’éteindre ou de redémarrer le téléphone."
+    ],
+    "de": [
+      "Speichere deine Arbeit, bevor du dein Smartphone ausschaltest oder neu startest. Ungespeicherte Änderungen können verloren gehen.",
+      "Die App kann dein Smartphone nicht wieder einschalten. Wenn die Ein-/Aus-Taste defekt ist, prüfe vor dem Ausschalten, ob du es auf andere Weise wieder einschalten kannst. Im normalen Ein/Aus-Menü von Android wählst du selbst, ob du das Gerät ausschalten oder neu starten möchtest. In Version 1.1 und früher gilt nach der Freigabe über Shizuku: Tippst du in der App auf die entsprechende Schaltfläche, wird die Aktion sofort und ohne Rückfrage ausgeführt.",
+      "Falls deine Version erweiterte Neustartoptionen bietet, informiere dich zuerst, wie du auf deinem Gerät den Recovery- oder Bootloader-Modus wieder verlässt. Das ist besonders wichtig, wenn eine Taste defekt ist. Hast du den Zugriff über Root oder Shizuku erlaubt, startet das Smartphone direkt im gewählten Modus neu, sobald du die Auswahl bestätigst.",
+      "Falls deine Version die Verbindung mit einem KI-Assistenten unterstützt, gib die Verbindungsanleitung nur an einen Assistenten weiter, dem du vertraust. Sie enthält einen privaten Link. Der Assistent kann das Ein/Aus-Menü öffnen. Ob du das Smartphone ausschalten oder neu starten möchtest, musst du aber selbst in Android auswählen."
+    ],
+    "ja": [
+      "電源を切る前や再起動する前に、作業内容を保存してください。保存していない変更は失われることがあります。",
+      "このアプリでスマートフォンの電源を入れることはできません。電源ボタンが故障している場合は、電源を切る前に、別の方法で電源を入れられることを確認してください。Android 標準の電源メニューでは、電源を切るか再起動するかをご自身で選びます。バージョン 1.1 以前では、Shizuku で権限を許可した後、アプリ内の電源オフまたは再起動のボタンをタップすると、再確認なしで直ちに実行されます。",
+      "お使いのバージョンに高度な再起動機能がある場合は、まず、お使いの端末で Recovery（リカバリーモード）や Bootloader（ブートローダーモード）を終了する方法を確認してください。物理ボタンが故障している場合は特に注意が必要です。Root または Shizuku で権限を許可した後、選択を確定すると、端末は直ちに再起動して選択したモードに入ります。",
+      "お使いのバージョンに AI 連携機能がある場合、接続手順には非公開のリンクが含まれているため、信頼できるアシスタントにのみ共有してください。アシスタントは電源メニューを開けますが、電源を切るか再起動するかは、最後に Android 上でご自身で選択する必要があります。"
+    ],
+    "ko": [
+      "전원을 끄거나 다시 시작하기 전에 작업 내용을 저장하세요. 저장하지 않은 변경 사항은 사라질 수 있습니다.",
+      "이 앱으로는 전원이 꺼진 휴대전화를 켤 수 없습니다. 전원 버튼이 고장 났다면 전원을 끄기 전에 다른 방법으로 다시 켤 수 있는지 확인하세요. Android 기본 전원 메뉴에서는 전원을 끌지 다시 시작할지 직접 선택합니다. 버전 1.1 이하에서는 Shizuku로 권한을 허용한 후 앱에서 해당 버튼을 누르면 추가 확인 없이 즉시 실행됩니다.",
+      "사용 중인 버전에 고급 재시작 기능이 있다면 먼저 기기에서 Recovery(복구 모드) 또는 Bootloader(부트로더 모드)를 종료하는 방법을 확인하세요. 특히 물리 버튼이 고장 났을 때는 이 확인이 중요합니다. 루트(Root) 권한을 부여하거나 Shizuku로 접근을 허용한 후 선택을 확정하면 휴대전화가 즉시 다시 시작되어 선택한 모드로 들어갑니다.",
+      "사용 중인 버전에서 AI 어시스턴트 연결을 지원한다면 연결 안내에 비공개 링크가 포함되어 있으므로 신뢰할 수 있는 어시스턴트에게만 공유하세요. 어시스턴트가 전원 메뉴를 열 수는 있지만, 전원을 끌지 다시 시작할지는 Android에서 직접 선택해야 합니다."
+    ]
+  }
+}

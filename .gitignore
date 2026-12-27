@@ -4,3 +4,8 @@
 
 # Local paste and screenshot cache
 /tmp/cache/
+
+# Local caches for the legal-page renderer and validation tools
+__pycache__/
+*.py[cod]
+.pytest_cache/

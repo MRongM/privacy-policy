@@ -133,4 +133,5 @@ for url in "${urls[@]}"; do
     require_text "$REPO_ROOT/README.md" "$url"
 done
 
-printf 'Validated %d published document pages and README links.\n' "${#pages[@]}"
+printf 'Validated %d existing document pages and README links.\n' "${#pages[@]}"
+python3 "$SCRIPT_DIR/legal-pages.py"

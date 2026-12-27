@@ -1,0 +1,52 @@
+{
+  "package": "com.mrongm.parentguide",
+  "name": {"en": "Steady First", "zh-Hans": "先稳一步", "zh-Hant": "先穩一步"},
+  "updated": "2026-12-27",
+  "disclaimer": {
+    "en": [
+      "If anyone is in immediate danger, call your local emergency number now. The app cannot place a call or send help.",
+      "Steady First offers everyday examples for adult parents and caregivers of children aged 1–17. Use them only when everyone is safe. Adapt each suggestion to the child’s needs and stop if it causes distress.",
+      "These examples are not first aid instructions, a diagnosis or a treatment plan. They do not replace medical care or psychological support. If you are concerned about a child’s health or development, consult a qualified professional."
+    ],
+    "zh-Hans": [
+      "如有紧急危险，请立即拨打当地紧急电话。应用不能拨号或代为求助。",
+      "先稳一步为照护 1–17 岁孩子的成年家长和照护者提供日常情境示例。请只在所有人都安全时使用，根据孩子的需要灵活调整。如果孩子感到不安，请停下来。",
+      "这些示例不是急救指导、诊断或治疗方案，不能替代医疗或心理支持。如对孩子的健康或发育有疑虑，请咨询具备相应资质的专业人员。"
+    ],
+    "zh-Hant": [
+      "如有緊急危險，請立即撥打當地緊急電話。應用程式無法撥號或代為求救。",
+      "先穩一步為照顧 1 至 17 歲孩子的成年家長與照顧者提供日常情境範例。請只在每個人都安全時使用，依孩子的需要彈性調整。若孩子感到不安，請先停下來。",
+      "這些範例不是急救指引、診斷或治療計畫，不能取代醫療照護或心理支持。若對孩子的健康或發展有疑慮，請諮詢具備相關資格的專業人員。"
+    ],
+    "es": [
+      "Si alguien corre peligro inmediato, llama ahora al número de emergencias de tu zona. La aplicación no puede llamar ni enviar ayuda.",
+      "Steady First ofrece ejemplos de situaciones cotidianas para madres, padres y otras personas adultas a cargo de menores de 1 a 17 años. Úsalos solo cuando todos estén a salvo. Adapta cada sugerencia a las necesidades del menor y detente si le causa malestar.",
+      "Los ejemplos no son instrucciones de primeros auxilios, un diagnóstico ni un plan de tratamiento. No sustituyen la atención médica ni el apoyo psicológico. Si te preocupa la salud o el desarrollo del menor, consulta a un profesional cualificado."
+    ],
+    "pt-BR": [
+      "Se alguém estiver em perigo imediato, ligue agora para o serviço de emergência local. O aplicativo não faz chamadas nem envia socorro.",
+      "O Steady First traz exemplos do dia a dia para pais e cuidadores adultos de crianças e adolescentes de 1 a 17 anos. Use os exemplos somente quando todos estiverem em segurança. Adapte cada sugestão às necessidades da criança ou do adolescente e pare se houver desconforto.",
+      "Os exemplos não são instruções de primeiros socorros, diagnóstico ou plano de tratamento. Não substituem atendimento médico nem apoio psicológico. Se tiver dúvidas sobre a saúde ou o desenvolvimento da criança ou do adolescente, procure um profissional qualificado."
+    ],
+    "fr": [
+      "En cas de danger immédiat, appelez sans attendre les secours au numéro d’urgence local. L’application ne peut ni téléphoner ni envoyer de l’aide.",
+      "Steady First propose des exemples de situations quotidiennes aux parents et aux autres adultes qui s’occupent d’enfants de 1 à 17 ans. Utilisez-les uniquement si tout le monde est en sécurité. Adaptez chaque suggestion aux besoins de l’enfant et arrêtez si elle le met mal à l’aise.",
+      "Ces exemples ne constituent ni des consignes de premiers secours, ni un diagnostic, ni un plan de traitement. Ils ne remplacent pas les soins médicaux ou le soutien psychologique. Si la santé ou le développement de l’enfant vous inquiète, consultez un professionnel qualifié."
+    ],
+    "de": [
+      "Bei akuter Gefahr wählen Sie sofort den örtlichen Notruf. Die App kann weder anrufen noch Hilfe schicken.",
+      "Steady First bietet Alltagsbeispiele für Eltern und andere Erwachsene, die Kinder und Jugendliche von 1 bis 17 Jahren betreuen. Nutzen Sie die Beispiele nur, wenn alle in Sicherheit sind. Passen Sie die Vorschläge an die Bedürfnisse des Kindes an und hören Sie auf, wenn es sich unwohl fühlt.",
+      "Die Beispiele sind weder eine Erste-Hilfe-Anleitung noch eine Diagnose oder ein Behandlungsplan. Sie ersetzen keine medizinische Versorgung oder psychologische Unterstützung. Wenn Ihnen die Gesundheit oder Entwicklung des Kindes Sorgen bereitet, wenden Sie sich an eine qualifizierte Fachkraft."
+    ],
+    "ja": [
+      "今すぐ危険が迫っている場合は、直ちに地域の緊急通報先に電話してください。アプリから電話をかけたり、救助を要請したりすることはできません。",
+      "Steady First は、1～17 歳の子どもを世話する成人の保護者や養育者向けに、日常の場面での対応例を紹介します。全員が安全なときだけ利用してください。子どもの様子に合わせて対応を変え、不安そうなときは中止してください。",
+      "これらの例は応急手当の手順や診断、治療計画ではなく、医療や心理的な支援の代わりにはなりません。子どもの健康や発達が気になる場合は、適切な資格を持つ専門家に相談してください。"
+    ],
+    "ko": [
+      "누군가 당장 위험에 처해 있다면 즉시 현지 긴급 전화번호로 전화하세요. 앱은 전화를 걸거나 구조를 요청할 수 없습니다.",
+      "Steady First는 만 1~17세 자녀를 돌보는 부모와 성인 보호자를 위해 일상적인 상황의 예시를 제공합니다. 모두가 안전할 때만 이용하세요. 아이의 필요에 맞게 방법을 조정하고 아이가 불편해하면 멈추세요.",
+      "이 예시는 응급 처치 지침이나 진단, 치료 계획이 아니며 의료 서비스나 심리 지원을 대신하지 않습니다. 아이의 건강이나 발달이 걱정된다면 자격을 갖춘 전문가와 상담하세요."
+    ]
+  }
+}

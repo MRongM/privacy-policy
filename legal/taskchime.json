@@ -1,0 +1,119 @@
+{
+  "package": "com.mrongm.taskchime",
+  "name": {"en": "TaskChime", "zh-Hans": "念事", "zh-Hant": "念事"},
+  "updated": "2026-12-27",
+  "disclaimer": {
+    "en": [
+      "Reminders can be late or silent. For anything that affects safety, use an independent backup alert.",
+      "Check alarm and notification permissions, the alarm volume and the installed offline voice. Test playback on your device. Changing the system alarm volume also affects other alarms.",
+      "If your version offers direct AI access, enabling it can let an assistant change or permanently delete reminders without asking again. Share setup links only with a trusted assistant. Keep a separate copy of important reminders."
+    ],
+    "zh-Hans": [
+      "提醒可能延迟或没有声音。涉及人身安全的事项，请另设独立提醒。",
+      "请核对闹钟和通知权限、闹钟音量及已安装的离线语音，并在设备上试听。调整系统闹钟音量也会影响其他闹钟。",
+      "如果所用版本支持 AI 直接操作，开启后助手可能无需再次确认就能更改或永久删除提醒。接入链接只分享给可信的助手。请另行保存重要事项。"
+    ],
+    "zh-Hant": [
+      "提醒可能延遲或沒有聲音。涉及人身安全的事項，請另外設定獨立的提醒。",
+      "請確認鬧鐘與通知權限、鬧鐘音量及已安裝的離線語音，並在裝置上試聽。調整系統鬧鐘音量也會影響其他鬧鐘。",
+      "如果使用的版本支援 AI 直接操作，啟用後助理可能不需再次確認就能變更或永久刪除提醒。設定連結只分享給信任的助理。請另行備份重要事項。"
+    ],
+    "es": [
+      "Los recordatorios pueden llegar tarde o no sonar. Para asuntos que afecten a la seguridad, configura un aviso independiente de respaldo.",
+      "Comprueba los permisos de alarmas y notificaciones, el volumen de las alarmas y la voz sin conexión instalada. Prueba la reproducción en el dispositivo. Cambiar el volumen de las alarmas del sistema también afecta a otras alarmas.",
+      "Si tu versión permite el acceso directo de la IA, al activarlo un asistente podría modificar o eliminar recordatorios de forma permanente sin volver a pedir confirmación. Comparte los enlaces de configuración solo con un asistente de confianza. Guarda una copia aparte de los recordatorios importantes."
+    ],
+    "es-419": [
+      "Los recordatorios pueden retrasarse o no sonar. Si está en juego tu seguridad, programa otra alerta por separado.",
+      "Revisa los permisos de alarmas y notificaciones, el volumen de las alarmas y la voz sin conexión instalada. Prueba el audio en tu dispositivo. Si cambias el volumen de las alarmas del sistema, también se verán afectadas las demás alarmas.",
+      "Si tu versión admite el acceso directo de la IA, al habilitarlo un asistente podría cambiar o borrar recordatorios de forma permanente sin pedirte otra confirmación. Comparte los vínculos de configuración solo con un asistente de confianza. Guarda una copia aparte de los recordatorios importantes."
+    ],
+    "pt-BR": [
+      "Os lembretes podem atrasar ou não tocar. Se a sua segurança estiver em jogo, configure um alerta de reserva independente.",
+      "Confira as permissões de alarmes e notificações, o volume dos alarmes e a voz offline instalada. Teste a reprodução no aparelho. Mudar o volume dos alarmes do sistema também afeta outros alarmes.",
+      "Se a sua versão oferecer acesso direto por IA, ativar essa opção pode permitir que um assistente altere ou exclua lembretes permanentemente sem pedir nova confirmação. Compartilhe os links de configuração apenas com um assistente de confiança. Guarde uma cópia dos lembretes importantes em outro local."
+    ],
+    "fr": [
+      "Les rappels peuvent être tardifs ou silencieux. Si votre sécurité en dépend, prévoyez une autre alerte indépendante.",
+      "Vérifiez les autorisations des alarmes et notifications, le volume des alarmes et la voix hors ligne installée. Testez la lecture sur votre appareil. Modifier le volume des alarmes du système affecte aussi les autres alarmes.",
+      "Si votre version propose un accès direct par IA, son activation peut permettre à un assistant de modifier ou de supprimer définitivement des rappels sans nouvelle confirmation. Ne partagez les liens de configuration qu’avec un assistant de confiance. Conservez une copie séparée des rappels importants."
+    ],
+    "de": [
+      "Erinnerungen können verspätet oder ohne Ton ankommen. Richten Sie für sicherheitsrelevante Termine einen zweiten, unabhängigen Alarm ein.",
+      "Prüfen Sie die Berechtigungen für Alarme und Benachrichtigungen, die Weckerlautstärke und die installierte Offline-Stimme. Testen Sie die Wiedergabe auf Ihrem Gerät. Wenn Sie die Weckerlautstärke des Systems ändern, wirkt sich das auch auf andere Wecker aus.",
+      "Falls Ihre Version direkten KI-Zugriff unterstützt, kann ein Assistent nach der Freigabe Erinnerungen ohne erneute Bestätigung ändern oder endgültig löschen. Geben Sie Einrichtungslinks nur an einen vertrauenswürdigen Assistenten weiter. Sichern Sie wichtige Erinnerungen separat."
+    ],
+    "ja": [
+      "リマインダーが遅れたり、音が鳴らなかったりする場合があります。安全に関わる予定には、別の方法でも通知を設定してください。",
+      "アラームと通知の権限、アラーム音量、インストール済みのオフライン音声を確認し、端末で試聴してください。システムのアラーム音量を変更すると、他のアラームにも影響します。",
+      "AI による直接操作に対応したバージョンでは、この機能を有効にすると、アシスタントが再確認なしでリマインダーを変更したり完全に削除したりできる場合があります。設定用リンクは信頼できるアシスタントにのみ共有し、重要な予定は別途保存してください。"
+    ],
+    "ko": [
+      "알림이 늦거나 소리가 나지 않을 수 있습니다. 안전과 관련된 일정에는 별도의 수단으로도 알림을 설정하세요.",
+      "알람 및 알림 권한, 알람 음량, 설치된 오프라인 음성을 확인하고 기기에서 미리 들어 보세요. 시스템 알람 음량을 변경하면 다른 알람에도 영향을 줍니다.",
+      "AI 직접 제어를 지원하는 버전에서 이 기능을 켜면 어시스턴트가 다시 확인하지 않고도 알림을 변경하거나 영구 삭제할 수 있습니다. 설정 링크는 신뢰하는 어시스턴트에게만 공유하세요. 중요한 일정은 별도로 보관하세요."
+    ]
+  },
+  "terms": {
+    "en": [
+      "In TaskChime by MRongM, standard reminders, strong reminders and offline read-aloud are free and unlimited.",
+      "One optional Google Play purchase permanently unlocks file import, file export and AI connections. There’s no subscription. You pay the local price shown at checkout.",
+      "Buying or restoring requires an internet connection. Use the same Google Play account you bought with to restore access without paying again. Restoring a purchase does not recover your reminders.",
+      "The purchase does not enable assistant access automatically or include third-party services. Your statutory rights are unaffected."
+    ],
+    "zh-Hans": [
+      "MRongM 开发的念事提供普通提醒、强提醒和离线朗读，均可免费使用，不限次数。",
+      "可选择通过 Google Play 一次购买，永久解锁文件导入、导出和 AI 连接功能。无需订阅，价格以结算时显示的当地价格为准。",
+      "购买和恢复购买都需要联网。使用原购买时的 Google Play 账号即可恢复权益，无需重复付费。恢复购买不会恢复提醒数据。",
+      "购买不会自动开启助手访问权限，也不包含第三方服务。你的法定权利不受影响。"
+    ],
+    "zh-Hant": [
+      "MRongM 開發的念事提供一般提醒、加強提醒與離線朗讀，皆可免費無限次使用。",
+      "可選擇透過 Google Play 一次購買，永久解鎖檔案匯入、匯出與 AI 連線功能。無須訂閱，價格以結帳時顯示的當地價格為準。",
+      "購買與還原購買項目都需要連上網路。使用原先購買時的 Google Play 帳戶即可還原使用權，無須再次付費。還原購買項目不會還原提醒資料。",
+      "購買不會自動開放助理存取，也不包含第三方服務。你的法定權利不受影響。"
+    ],
+    "es": [
+      "En TaskChime, de MRongM, los recordatorios normales e insistentes y la lectura en voz alta sin conexión son gratuitos e ilimitados.",
+      "Una compra opcional en Google Play desbloquea para siempre la importación y exportación de archivos y la conexión con asistentes de IA. No hay suscripción. Pagas el precio local que se muestra al finalizar la compra.",
+      "Necesitas conexión a Internet para comprar o restaurar la compra. Usa la misma cuenta de Google Play con la que compraste para recuperar el acceso sin volver a pagar. Restaurar la compra no recupera tus recordatorios.",
+      "La compra no activa automáticamente el acceso de los asistentes ni incluye servicios de terceros. Tus derechos legales no se ven afectados."
+    ],
+    "es-419": [
+      "En TaskChime, de MRongM, los recordatorios normales e insistentes y la lectura en voz alta sin conexión son gratis y sin límites.",
+      "Con un solo pago opcional en Google Play, desbloqueas para siempre la importación y exportación de archivos y la conexión con asistentes de IA. No hay suscripción. Se aplica el precio local que aparece al pagar.",
+      "Necesitas conexión a Internet para comprar o restablecer la compra. Usa la cuenta de Google Play con la que hiciste la compra para recuperar el acceso sin pagar de nuevo. Restablecer la compra no recupera tus recordatorios.",
+      "La compra no habilita automáticamente el acceso de los asistentes ni incluye servicios de terceros. Conservas todos los derechos que te otorga la ley."
+    ],
+    "pt-BR": [
+      "No TaskChime, da MRongM, os lembretes padrão e insistentes e a leitura em voz alta offline são gratuitos e ilimitados.",
+      "Uma única compra opcional no Google Play libera permanentemente a importação e a exportação de arquivos e a conexão com assistentes de IA. Não há assinatura. Você paga o preço local exibido ao finalizar a compra.",
+      "É preciso ter conexão com a internet para comprar ou restaurar a compra. Use a mesma conta do Google Play da compra original para recuperar o acesso sem pagar de novo. Restaurar a compra não recupera seus lembretes.",
+      "A compra não ativa automaticamente o acesso dos assistentes nem inclui serviços de terceiros. Seus direitos previstos em lei permanecem inalterados."
+    ],
+    "fr": [
+      "Dans TaskChime, l’application de MRongM, les rappels standard et renforcés ainsi que la lecture à voix haute hors ligne sont gratuits et illimités.",
+      "Un achat unique facultatif sur Google Play débloque définitivement l’importation et l’exportation de fichiers ainsi que la connexion aux assistants IA. Il n’y a pas d’abonnement. Le prix appliqué est le tarif local affiché au moment du paiement.",
+      "L’achat et sa restauration nécessitent une connexion Internet. Utilisez le compte Google Play ayant servi à l’achat pour rétablir l’accès sans payer à nouveau. La restauration de l’achat ne récupère pas vos rappels.",
+      "L’achat n’autorise pas automatiquement les assistants à accéder à l’application et n’inclut aucun service tiers. Vos droits légaux restent inchangés."
+    ],
+    "de": [
+      "In TaskChime von MRongM sind normale und nachdrückliche Erinnerungen sowie das Offline-Vorlesen kostenlos und unbegrenzt nutzbar.",
+      "Mit einem optionalen Einmalkauf bei Google Play schalten Sie den Dateiimport und -export sowie die Anbindung von KI-Assistenten dauerhaft frei. Es gibt kein Abo. Es gilt der beim Bezahlen angezeigte Preis für Ihre Region.",
+      "Für den Kauf und die Wiederherstellung benötigen Sie eine Internetverbindung. Mit demselben Google Play-Konto wie beim Kauf können Sie den Zugriff ohne erneute Zahlung wiederherstellen. Ihre Erinnerungen werden dabei nicht wiederhergestellt.",
+      "Der Kauf gewährt Assistenten nicht automatisch Zugriff und umfasst keine Dienste Dritter. Ihre gesetzlichen Rechte bleiben unberührt."
+    ],
+    "ja": [
+      "MRongM が提供する TaskChime では、通常のリマインダー、強力なリマインダー、オフラインでの読み上げを無料で制限なく利用できます。",
+      "ご希望の場合は、Google Play で一度購入すると、ファイルのインポートとエクスポート、AI アシスタントとの連携を無期限で利用できます。定期購入ではありません。お支払い時に表示されるお住まいの地域の価格が適用されます。",
+      "購入と購入の復元にはインターネット接続が必要です。購入時と同じ Google Play アカウントを使えば、再度支払うことなく利用権を復元できます。リマインダーのデータは復元されません。",
+      "購入してもアシスタントのアクセスは自動的に許可されません。第三者のサービスは購入に含まれません。法令で認められたお客様の権利に影響はありません。"
+    ],
+    "ko": [
+      "MRongM의 TaskChime에서는 일반 알림, 강력 알림, 오프라인 음성 읽기를 무료로 제한 없이 이용할 수 있습니다.",
+      "원하는 경우 Google Play에서 한 번만 구매하면 파일 가져오기와 내보내기, AI 어시스턴트 연결 기능을 영구적으로 이용할 수 있습니다. 구독 상품이 아니며 결제 시 표시되는 현지 가격이 적용됩니다.",
+      "구매하거나 구매 내역을 복원하려면 인터넷에 연결해야 합니다. 구매할 때 사용한 Google Play 계정으로 추가 결제 없이 이용 권한을 복원할 수 있습니다. 구매 내역을 복원해도 알림 데이터는 복구되지 않습니다.",
+      "구매해도 어시스턴트에 접근 권한이 자동으로 부여되지는 않으며 타사 서비스는 구매 항목에 포함되지 않습니다. 법률에 따른 이용자의 권리는 그대로 보장됩니다."
+    ]
+  }
+}

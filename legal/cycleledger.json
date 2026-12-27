@@ -1,0 +1,108 @@
+{
+  "package": "com.mrongm.cycleledger",
+  "name": {"en": "CycleLedger"},
+  "updated": "2026-12-27",
+  "disclaimer": {
+    "en": [
+      "CycleLedger stores your income and expense records on this device.",
+      "The app does not provide financial, investment or tax advice. Before relying on a report, check your ledger entries, the date range and the filters applied to the report.",
+      "Before uninstalling the app or clearing its data, save a separate copy of any records you need. Android backup may not restore them. After sharing a CSV file, check that it was saved at its destination and protect all copies."
+    ],
+    "zh-Hans": [
+      "CycleLedger 将收支记录保存在本机。",
+      "本应用不提供财务、投资或税务建议。使用报表前，请核对账本明细、报表的日期范围和筛选条件。",
+      "卸载应用或清除应用数据前，请另行保存需要保留的记录。Android 备份不一定能恢复这些记录。分享 CSV 文件后，请确认接收方已保存文件，并妥善保管所有副本。"
+    ],
+    "zh-Hant": [
+      "CycleLedger 將收支紀錄儲存在這部裝置上。",
+      "本應用程式不提供財務、投資或稅務建議。使用報表前，請核對帳本明細、報表的日期範圍和篩選條件。",
+      "解除安裝或清除應用程式資料前，請另存一份需要保留的紀錄。Android 備份不一定能還原這些紀錄。分享 CSV 檔案後，請確認接收端已儲存檔案，並妥善保管所有副本。"
+    ],
+    "es": [
+      "CycleLedger guarda tus registros de ingresos y gastos en este dispositivo.",
+      "La aplicación no ofrece asesoramiento financiero, fiscal ni de inversión. Antes de basarte en un informe, revisa los movimientos registrados, el intervalo de fechas y los filtros aplicados al informe.",
+      "Antes de desinstalar la aplicación o borrar sus datos, guarda por separado una copia de los registros que necesites. Es posible que la copia de seguridad de Android no permita recuperarlos. Después de compartir un archivo CSV, comprueba que se haya guardado en el destino y protege todas las copias."
+    ],
+    "pt-BR": [
+      "O CycleLedger salva seus registros de receitas e despesas neste dispositivo.",
+      "O app não oferece orientação financeira, tributária ou de investimentos. Antes de se basear em um relatório, confira os lançamentos, o período e os filtros aplicados ao relatório.",
+      "Antes de desinstalar o app ou limpar os dados dele, guarde uma cópia dos registros necessários em outro local. O backup do Android pode não restaurar esses registros. Depois de compartilhar um arquivo CSV, confira se ele foi salvo no destino e proteja todas as cópias."
+    ],
+    "fr": [
+      "CycleLedger enregistre vos recettes et vos dépenses sur cet appareil.",
+      "L’application ne fournit aucun conseil en matière de finances, de placement ou de fiscalité. Avant de vous fier à un rapport, vérifiez les opérations enregistrées, la période couverte et les filtres appliqués au rapport.",
+      "Avant de désinstaller l’application ou d’effacer ses données, conservez ailleurs une copie des opérations dont vous avez besoin. La sauvegarde Android ne garantit pas leur restauration. Après avoir partagé un fichier CSV, vérifiez qu’il a bien été enregistré à destination et protégez toutes les copies."
+    ],
+    "de": [
+      "CycleLedger speichert Ihre Einnahmen und Ausgaben auf diesem Gerät.",
+      "Die App bietet keine Finanz-, Anlage- oder Steuerberatung. Bevor Sie sich auf einen Bericht verlassen, prüfen Sie Ihre Buchungen sowie den Zeitraum und die Filter des Berichts.",
+      "Sichern Sie die benötigten Aufzeichnungen separat, bevor Sie die App deinstallieren oder die App-Daten löschen. Eine Android-Sicherung garantiert nicht, dass sich die Daten wiederherstellen lassen. Prüfen Sie nach dem Teilen einer CSV-Datei, ob sie am Zielort gespeichert wurde, und schützen Sie alle Kopien."
+    ],
+    "ja": [
+      "CycleLedger は収支の記録をこの端末に保存します。",
+      "このアプリは財務、投資、税務に関する助言を行いません。レポートを参考にする前に、帳簿の明細、レポートの対象期間、絞り込み条件をご確認ください。",
+      "アプリのアンインストールやデータの消去を行う前に、必要な記録のコピーを別の場所に保存してください。Android のバックアップから記録を復元できるとは限りません。CSV ファイルを共有した後は、共有先に保存されたことを確認し、すべてのコピーを安全に保管してください。"
+    ],
+    "ko": [
+      "CycleLedger는 수입과 지출 내역을 이 기기에 저장합니다.",
+      "이 앱은 재무, 투자 또는 세무 관련 자문을 제공하지 않습니다. 보고서를 참고하기 전에 장부에 입력한 내역과 보고서에 적용된 기간 및 필터를 확인하세요.",
+      "앱을 삭제하거나 앱 데이터를 지우기 전에 필요한 기록의 사본을 다른 곳에 저장하세요. Android 백업으로 기록을 복원하지 못할 수도 있습니다. CSV 파일을 공유한 후에는 파일이 공유 대상에 저장되었는지 확인하고 모든 사본을 안전하게 보관하세요."
+    ]
+  },
+  "terms": {
+    "en": [
+      "Basic bookkeeping is free. CSV export is optional.",
+      "MRongM provides CycleLedger for Android. A one-time purchase through Google Play unlocks CSV export for life. This is not a subscription, and the price is the one shown at checkout.",
+      "The app unlocks export after verifying your purchase with Google Play. To restore access, sign in to Google Play with the account you used for the purchase and restore purchases in the app. Restoring a purchase does not recover ledger entries, and restoring an Android backup does not unlock export.",
+      "These terms do not limit your statutory rights."
+    ],
+    "zh-Hans": [
+      "基础记账免费，CSV 导出功能可按需购买。",
+      "CycleLedger 安卓版由 MRongM 提供。通过 Google Play 一次购买即可永久解锁 CSV 导出，无需订阅。价格以结算时显示的金额为准。",
+      "应用通过 Google Play 验证购买后才会解锁导出功能。如需恢复导出权限，请用购买时的账号登录 Google Play，再在应用内恢复购买。恢复购买不会找回账本记录，还原 Android 备份也不会解锁导出功能。",
+      "本条款不限制你依法享有的权利。"
+    ],
+    "zh-Hant": [
+      "基本記帳免費，CSV 匯出功能可另行購買。",
+      "CycleLedger 的 Android 版由 MRongM 提供。透過 Google Play 購買一次即可永久解鎖 CSV 匯出功能，無須訂閱。價格以結帳時顯示的金額為準。",
+      "應用程式透過 Google Play 驗證購買紀錄後，才會解鎖匯出功能。如要恢復匯出權限，請使用購買時的帳戶登入 Google Play，再到應用程式內還原購買項目。還原購買項目不會復原帳本紀錄，還原 Android 備份也不會解鎖匯出功能。",
+      "本條款不限制你依法享有的權利。"
+    ],
+    "es": [
+      "Registrar ingresos y gastos es gratis. La exportación a CSV es opcional.",
+      "MRongM ofrece CycleLedger para Android. Una compra única a través de Google Play desbloquea de por vida la exportación a CSV. No es una suscripción y el precio aplicable es el que se muestra al pagar.",
+      "La aplicación desbloquea la exportación tras verificar tu compra con Google Play. Para recuperar el acceso, inicia sesión en Google Play con la cuenta que usaste para comprar y restaura las compras en la aplicación. Restaurar una compra no recupera tus registros y restaurar una copia de seguridad de Android no desbloquea la exportación.",
+      "Estas condiciones no limitan los derechos que te reconoce la ley."
+    ],
+    "pt-BR": [
+      "Registrar receitas e despesas é grátis. A exportação em CSV é opcional.",
+      "A MRongM oferece o CycleLedger para Android. Uma única compra pelo Google Play libera a exportação em CSV de forma permanente. Não é uma assinatura e vale o preço exibido na finalização da compra.",
+      "O app libera a exportação depois de verificar a compra com o Google Play. Para recuperar o acesso, entre no Google Play com a conta usada na compra e restaure as compras no app. Restaurar uma compra não recupera seus lançamentos, e restaurar um backup do Android não libera a exportação.",
+      "Estes termos não limitam os direitos que a lei garante a você."
+    ],
+    "fr": [
+      "La saisie des recettes et des dépenses est gratuite. L’export au format CSV est facultatif.",
+      "MRongM propose CycleLedger pour Android. Un achat unique sur Google Play débloque définitivement l’export au format CSV. Il ne s’agit pas d’un abonnement et le prix applicable est celui affiché au moment du paiement.",
+      "L’application débloque l’export après avoir vérifié votre achat auprès de Google Play. Pour retrouver l’accès à cette fonction, connectez-vous à Google Play avec le compte utilisé pour l’achat, puis restaurez vos achats dans l’application. Restaurer un achat ne rétablit pas vos écritures, et restaurer une sauvegarde Android ne débloque pas l’export.",
+      "Ces conditions ne limitent pas les droits que vous confère la loi."
+    ],
+    "de": [
+      "Einnahmen und Ausgaben erfassen Sie kostenlos. Der CSV-Export ist optional.",
+      "MRongM stellt CycleLedger für Android bereit. Mit einem einmaligen Kauf über Google Play schalten Sie den CSV-Export dauerhaft frei. Es handelt sich nicht um ein Abonnement, und es gilt der beim Bezahlen angezeigte Preis.",
+      "Die App schaltet den Export frei, nachdem sie Ihren Kauf über Google Play überprüft hat. Um den Zugriff wiederherzustellen, melden Sie sich bei Google Play mit dem beim Kauf verwendeten Konto an und stellen Sie Ihre Käufe in der App wieder her. Wenn Sie einen Kauf wiederherstellen, erhalten Sie Ihre Buchungen nicht zurück, und eine wiederhergestellte Android-Sicherung schaltet den Export nicht frei.",
+      "Diese Bedingungen schränken Ihre gesetzlichen Rechte nicht ein."
+    ],
+    "ja": [
+      "基本的な記帳は無料です。CSV 出力機能は任意で購入できます。",
+      "Android 版 CycleLedger は MRongM が提供しています。CSV 出力機能は Google Play で一度購入すれば無期限で利用できる買い切り型で、定期購入ではありません。価格は決済時に表示される金額です。",
+      "アプリが Google Play で購入を確認すると、出力機能が使えるようになります。再び使えるようにするには、購入時のアカウントで Google Play にログインし、アプリ内で購入を復元してください。購入を復元しても帳簿の記録は戻らず、Android のバックアップを復元しても出力機能は有効になりません。",
+      "本規約は、法律で認められた利用者の権利を制限するものではありません。"
+    ],
+    "ko": [
+      "기본 장부 작성은 무료이며 CSV 내보내기 기능은 선택적으로 구매할 수 있습니다.",
+      "Android용 CycleLedger는 MRongM이 제공합니다. CSV 내보내기는 구독 상품이 아니며 Google Play에서 한 번만 구매하면 영구적으로 사용할 수 있습니다. 가격은 결제 시 표시되는 금액을 기준으로 합니다.",
+      "앱에서 Google Play를 통해 구매를 확인하면 내보내기 기능이 활성화됩니다. 이용 권한을 복원하려면 구매할 때 사용한 계정으로 Google Play에 로그인한 뒤 앱에서 구매 내역을 복원하세요. 구매 내역을 복원해도 장부 기록은 복구되지 않으며, Android 백업을 복원해도 내보내기 기능은 활성화되지 않습니다.",
+      "이 약관은 법률에 따라 보장되는 이용자의 권리를 제한하지 않습니다."
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "package": "com.mrongm.audioloop",
+  "name": {
+    "en": "Internal Audio Recorder (AudioLoop)",
+    "zh-Hans": "音频内录（AudioLoop）",
+    "zh-Hant": "音訊內錄（AudioLoop）"
+  },
+  "updated": "2026-12-27",
+  "disclaimer": {
+    "en": [
+      "Check that you can legally record, then make a test recording.",
+      "Only record, use or share audio when the law allows it and you have the necessary rights. Get any required consent first. Android’s permission to record does not give you copyright in the content or a license to use it.",
+      "Some apps restrict audio capture. Silence filtering or interruptions can leave gaps in a recording. Record a short sample and play it back first. Keep the volume low enough to protect your hearing and back up important recordings.",
+      "If your version supports AI connections and you enable them, connected assistants can start recording or delete recordings without the app asking you to confirm each action. Keep setup instructions and command links private and share them only with assistants you trust. Turning off AI connections invalidates all existing links."
+    ],
+    "zh-Hans": [
+      "先确认有权录音，再试录一段。",
+      "录制、使用或分享音频前，请确认符合法律规定、享有相应权利，并事先取得必要的同意。Android 允许录音，不代表你获得了所录内容的版权或使用许可。",
+      "有些应用会限制内录。静音过滤或录音中断可能导致部分声音漏录。请先试录一小段并回放检查。播放时注意控制音量，保护听力，并备份重要录音。",
+      "如果你的版本支持 AI 连接，开启后，已连接的助手可以直接开始录音或删除录音，应用不会逐项向你确认。请妥善保管设置说明和指令链接，只发给你信任的助手。关闭 AI 连接后，所有已有链接都会失效。"
+    ],
+    "zh-Hant": [
+      "先確認有權錄音，再試錄一段。",
+      "錄製、使用或分享音訊前，請確認符合法律規定、享有相應權利，並事先取得必要的同意。Android 允許錄音，不代表你取得了所錄內容的著作權或使用授權。",
+      "部分應用程式會限制內錄。過濾靜音或錄音中斷可能導致部分聲音漏錄。請先試錄一小段並播放確認。播放時請控制音量，保護聽力，並備份重要錄音。",
+      "如果你的版本支援 AI 連線，啟用後，已連線的助理可以直接開始錄音或刪除錄音，應用程式不會逐一向你確認。請妥善保管設定說明和指令連結，只提供給你信任的助理。關閉 AI 連線後，所有現有連結都會失效。"
+    ],
+    "es": [
+      "Comprueba que tienes derecho a grabar y haz una prueba.",
+      "Antes de grabar, usar o compartir audio, asegúrate de que la ley lo permita, de que tengas los derechos necesarios y de haber obtenido el consentimiento que corresponda. El permiso de Android para grabar no te otorga derechos de autor ni una licencia para usar el contenido.",
+      "Algunas aplicaciones restringen la grabación de su audio. El filtro de silencios o las interrupciones pueden hacer que falten partes de la grabación. Graba una muestra breve y escúchala antes de empezar. Mantén el volumen a un nivel seguro para proteger tu audición y guarda copias de seguridad de las grabaciones importantes.",
+      "Si tu versión admite conexiones con asistentes de IA y las activas, los asistentes conectados podrán iniciar o eliminar grabaciones sin que la aplicación te pida confirmar cada acción. Mantén en privado las instrucciones de configuración y los enlaces de comandos. Compártelos solo con asistentes de confianza. Al desactivar las conexiones con asistentes de IA, todos los enlaces existentes dejan de funcionar."
+    ],
+    "pt-BR": [
+      "Confira se você tem o direito de gravar e faça um teste.",
+      "Só grave, use ou compartilhe áudio quando a lei permitir e você tiver os direitos necessários. Obtenha primeiro o consentimento exigido em cada caso. A permissão do Android para gravar não concede direitos autorais nem licença de uso do conteúdo.",
+      "Alguns apps restringem a captura de áudio. O filtro de silêncio ou as interrupções podem deixar trechos de fora da gravação. Primeiro, grave um trecho curto e ouça o resultado. Mantenha o volume em um nível seguro para proteger sua audição e faça backup das gravações importantes.",
+      "Se a sua versão oferecer conexões com assistentes de IA e você as ativar, os assistentes conectados poderão iniciar ou excluir gravações sem que o app peça sua confirmação a cada ação. Mantenha as instruções de configuração e os links de comando em sigilo. Compartilhe esse material apenas com assistentes de confiança. Ao desativar as conexões com assistentes de IA, todos os links existentes perdem a validade."
+    ],
+    "fr": [
+      "Vérifiez que vous avez le droit d’enregistrer, puis faites un essai.",
+      "Avant d’enregistrer, d’utiliser ou de partager un contenu audio, assurez-vous que la loi vous y autorise, que vous disposez des droits nécessaires et que vous avez obtenu les consentements requis. L’autorisation d’enregistrer accordée par Android ne vous confère ni droit d’auteur ni licence d’utilisation sur le contenu.",
+      "Certaines applications limitent la capture de leur son. Le filtrage des silences ou une interruption peuvent entraîner la perte de certains passages. Enregistrez d’abord un court extrait et écoutez-le. Gardez un volume modéré pour protéger votre audition et faites une copie de sauvegarde de vos enregistrements importants.",
+      "Si votre version permet de connecter des assistants IA et que vous activez cette fonction, les assistants connectés peuvent lancer ou supprimer des enregistrements sans que l’application vous demande de confirmer chaque action. Gardez les instructions de configuration et les liens de commande confidentiels. Ne les communiquez qu’à des assistants de confiance. La désactivation de cette fonction invalide tous les liens existants."
+    ],
+    "de": [
+      "Prüfe, ob du aufnehmen darfst, und mach eine Testaufnahme.",
+      "Bevor du Audioinhalte aufnimmst, nutzt oder teilst, prüfe, ob das gesetzlich erlaubt ist und du die nötigen Rechte hast. Hole vorher alle erforderlichen Einwilligungen ein. Die Aufnahmeberechtigung von Android gibt dir weder das Urheberrecht noch eine Lizenz zur Nutzung der Inhalte.",
+      "Manche Apps schränken die Aufnahme ihrer Audioausgabe ein. Wenn stille Abschnitte herausgefiltert werden oder die Aufnahme unterbrochen wird, können Teile der Aufnahme fehlen. Nimm zuerst eine kurze Probe auf und hör sie dir an. Halte die Lautstärke zum Schutz deines Gehörs niedrig und sichere wichtige Aufnahmen.",
+      "Wenn deine Version Verbindungen zu KI-Assistenten unterstützt und du diese Funktion aktivierst, können verbundene Assistenten Aufnahmen starten oder löschen, ohne dass die App dich bei jeder Aktion um Bestätigung bittet. Behandle die Einrichtungsanleitung und die Befehlslinks vertraulich und gib sie nur an Assistenten weiter, denen du vertraust. Wenn du die Funktion deaktivierst, werden alle bisherigen Links ungültig."
+    ],
+    "ja": [
+      "録音してよいか確認し、試し録りをしましょう。",
+      "音声を録音、利用、共有する前に、法律上問題がなく、必要な権利があることを確認し、必要な同意を得てください。Android で録音が許可されても、録音対象の著作権や利用許諾が得られるわけではありません。",
+      "アプリによっては内部音声の録音が制限されています。無音部分の除去や録音の中断により、音声の一部が録音されないことがあります。まず短く録音し、再生して確認してください。耳を守るために音量は控えめにし、大切な録音はバックアップしておきましょう。",
+      "お使いのバージョンが AI 接続に対応している場合、この機能をオンにすると、接続したアシスタントは録音の開始や録音データの削除ができます。アプリは操作のたびに確認を求めません。設定手順やコマンド用リンクは公開せず、信頼できるアシスタントとだけ共有してください。AI 接続をオフにすると、それまでのリンクはすべて無効になります。"
+    ],
+    "ko": [
+      "녹음해도 되는지 확인한 뒤 시험 녹음을 해 보세요.",
+      "오디오를 녹음하거나 녹음한 내용을 사용하거나 공유할 때는 법적으로 허용되는지, 그럴 권리가 있는지 확인하고 필요한 동의를 미리 받으세요. Android에서 녹음 권한을 받아도 해당 콘텐츠의 저작권이나 이용 허락까지 얻는 것은 아닙니다.",
+      "일부 앱은 내부 오디오 녹음을 제한합니다. 무음 구간을 걸러 내거나 녹음이 중단되면 일부 소리가 녹음되지 않을 수 있습니다. 먼저 짧게 녹음한 뒤 재생해 확인하세요. 청력을 보호하기 위해 음량을 낮추고 중요한 녹음 파일은 백업해 두세요.",
+      "사용 중인 버전에서 AI 연결을 지원하는 경우, 이 기능을 켜면 연결된 AI 도우미가 녹음을 시작하거나 녹음 파일을 삭제할 수 있습니다. 앱에서 작업마다 확인을 요청하지는 않습니다. 설정 안내와 명령 링크는 공개하지 말고 신뢰하는 도우미에게만 공유하세요. AI 연결을 끄면 기존 링크가 모두 무효화됩니다."
+    ]
+  }
+}
