@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="MRongM 发布的睡前故事机隐私政策。" />
+    <title>睡前故事机隐私政策</title>
+    <link rel="canonical" href="https://privacy-policy.328064.xyz/bedtime-story/zh-cn.html" />
+    <link rel="stylesheet" href="../privacy.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#policy">跳到隐私政策</a>
+    <div class="shell">
+      <header>
+        <div class="mark"><span class="prompt">&gt;_</span> 睡前故事机 · MRongM</div>
+        <h1>隐私政策</h1>
+        <p class="summary">睡前故事机供家长和照护者创作、保存和朗读睡前故事。</p>
+        <nav aria-label="隐私政策语言">
+          <a href="./" lang="en">English</a>
+          <a href="zh-cn.html" aria-current="page">简体中文</a>
+        </nav>
+      </header>
+      <main id="policy">
+        <p class="meta">更新于 2026 年 11 月 23 日 · 开发者 MRongM</p>
+        <section>
+          <h2>账号与订阅</h2>
+          <p>登录时，服务器验证 Google ID Token，保存账号标识、可获得的已验证邮箱和登录会话标识的哈希值，用于登录和账号管理。我们把购买令牌交给 Google Play 校验订阅并核对购买所属账号，为此保存购买令牌、订阅状态、有效期和订单标识。支付信息由 Google Play 处理。</p>
+        </section>
+        <section>
+          <h2>故事与朗读</h2>
+          <p>生成故事时，服务通过 Codex 将年龄段、语言、所选时长和故事偏好发送给 OpenAI。孩子档案中的姓名保存在应用内。可选的故事偏好会按填写内容发送，请在其中填写故事相关信息。生成朗读时，所选故事正文和语言会发送给 ElevenLabs，包括您手动输入或编辑的文字。如果使用录音生成的音色，ElevenLabs 还会收到对应音色标识。</p>
+          <p>故事库、孩子档案和设置由应用保存在设备上。开启 Android 备份后，故事文本和设置可能由系统备份。下载的朗读音频、麦克风录音和本地登录会话存放在应用的非备份目录中。</p>
+        </section>
+        <section>
+          <h2>录音与自定义音色</h2>
+          <p>麦克风权限用于您主动录制声音样本。您也可以选择现有音频文件。确认拥有声音使用权并选择上传后，服务会把样本转交 ElevenLabs 创建自定义朗读音色。应用数据库保存生成的音色标识。您可以在应用内移除自定义音色，也可以在 Android 设置中撤销麦克风权限或清除应用数据，包括应用保存的本地录音。您选择的原始音频文件由设备单独管理。</p>
+        </section>
+        <section>
+          <h2>网络安全与保留期限</h2>
+          <p>Cloudflare 提供 HTTPS 路由和网络流量保护。服务器使用请求 IP 地址进行限流，并保存生成用量及近期请求指纹，以控制订阅额度和防止重复扣减。请求去重记录在 24 小时内到期。账号级用量汇总在相关订阅账期结束和请求所在 UTC 月份结束两者中较晚日期的 45 天后到期。</p>
+          <p>账号及订阅记录在您的云端账号存在期间保留。登录会话在 30 天后到期，退出登录可提前结束会话。云端通信使用 HTTPS。服务器对登录会话标识使用哈希存储，并将服务数据的访问限制在服务运营所需范围内。</p>
+        </section>
+        <section>
+          <h2>删除数据</h2>
+          <p>您可以在应用内管理账号，或打开<a href="https://bedtime-api.328064.xyz/account/delete">账号删除网页</a>，用同一个 Google 账号登录后确认删除。删除会清除云端账号、登录会话和订阅关联，并请求 ElevenLabs 移除自定义音色。上述有限的用量和去重记录会按原定期限清理。设备中的故事与录音由您在设备上管理。订阅续费与取消请前往 <a href="https://play.google.com/store/account/subscriptions">Google Play 订阅中心</a>处理。</p>
+        </section>
+        <section>
+          <h2>服务提供方与联系渠道</h2>
+          <p>您可查看 <a href="https://policies.google.com/privacy">Google</a>、<a href="https://openai.com/policies/privacy-policy/">OpenAI</a>、<a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a> 和 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> 的隐私政策。如有隐私问题或需要协助删除数据，请通过 <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a> 联系开发者 MRongM。</p>
+        </section>
+      </main>
+      <footer>睡前故事机隐私政策 · MRongM</footer>
+    </div>
+  </body>
+</html>

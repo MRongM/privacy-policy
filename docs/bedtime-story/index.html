@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Privacy policy for Bedtime Story by MRongM." />
+    <title>Bedtime Story Privacy Policy</title>
+    <link rel="canonical" href="https://privacy-policy.328064.xyz/bedtime-story/" />
+    <link rel="stylesheet" href="../privacy.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#policy">Skip to privacy policy</a>
+    <div class="shell">
+      <header>
+        <div class="mark"><span class="prompt">&gt;_</span> Bedtime Story · MRongM</div>
+        <h1>Privacy Policy</h1>
+        <p class="summary">Bedtime Story helps parents and caregivers create, save, and read stories aloud.</p>
+        <nav aria-label="Policy languages">
+          <a href="./" aria-current="page">English</a>
+          <a href="zh-cn.html" lang="zh-Hans">简体中文</a>
+        </nav>
+      </header>
+      <main id="policy">
+        <p class="meta">Updated November 23, 2026 · Developer MRongM</p>
+        <section>
+          <h2>Account and subscription</h2>
+          <p>When you sign in, our server verifies your Google ID token and stores an account identifier, your verified email address when available, and a hashed session identifier. These records support sign-in and account management. We send your Play purchase token to Google Play to verify the subscription and match it to your account. We keep the purchase token, subscription status, expiry, and order identifier for that purpose. Google Play handles payment details.</p>
+        </section>
+        <section>
+          <h2>Stories and narration</h2>
+          <p>When you request a story, the service sends the age range, language, selected duration, and story preferences to OpenAI through Codex. The child's profile name stays in the app. Optional preferences are sent as entered, so use them for story details. When you request narration, the service sends the selected story text and language to ElevenLabs, including any edits you made. If you use a recording-based voice, ElevenLabs receives the identifier for that voice.</p>
+          <p>Stories, child profiles, and settings are stored by the app on your device. Text and settings may be included in Android backups when enabled. The app puts downloaded narration, microphone recordings, and the local sign-in session in its no-backup storage.</p>
+        </section>
+        <section>
+          <h2>Voice recordings</h2>
+          <p>Microphone access is used when you choose to record a sample. You can also select an audio file. If you confirm that you have permission to use the voice and choose to upload it, the service transfers that sample to ElevenLabs to create a custom narration voice. Our application database stores the resulting voice identifier. You can remove the custom voice in the app. Android settings let you revoke microphone permission or clear the app's data, including its local recording. Files you selected are managed separately on your device.</p>
+        </section>
+        <section>
+          <h2>Network security and retention</h2>
+          <p>Cloudflare handles HTTPS routing and internet traffic protection. Our server uses request IP addresses for rate limiting. It also keeps generation counts and fingerprints of recent requests to enforce subscription limits and prevent repeated charges against your allowance. Request deduplication records expire within 24 hours. Account-level quota totals expire 45 days after the later of the applicable billing period and the end of the UTC month in which the request occurred.</p>
+          <p>Account and subscription records are kept while your cloud account exists. Sign-in sessions expire after 30 days and can be ended earlier by signing out. Cloud communications use HTTPS. Session identifiers are hashed on the server, and access to server data is restricted to operating the service.</p>
+        </section>
+        <section>
+          <h2>Delete your data</h2>
+          <p>Use the account controls in the app or open the <a href="https://bedtime-api.328064.xyz/account/delete">account deletion page</a>, sign in with the Google account you used in the app, and confirm. Deletion clears your cloud account, sessions, and subscription association and requests removal of custom voices from ElevenLabs. The limited quota and deduplication records described above expire on their regular schedules. Manage local stories and recordings on your device. Manage or cancel billing separately in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
+        </section>
+        <section>
+          <h2>Service providers and contact</h2>
+          <p>See the privacy information from <a href="https://policies.google.com/privacy">Google</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a>, and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. For privacy questions or help with deletion, contact MRongM at <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a>.</p>
+        </section>
+      </main>
+      <footer>Bedtime Story Privacy Policy · MRongM</footer>
+    </div>
+  </body>
+</html>
