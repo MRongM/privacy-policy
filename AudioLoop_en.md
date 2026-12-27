@@ -1,70 +1,45 @@
-Privacy Policy
+# Internal Audio Recorder (AudioLoop) · Privacy policy
 
-Effective Date: [Insert Date]
+Internal Audio Recorder (AudioLoop) processes audio on your Android device. It does not upload recordings to MRongM. Optional AI connections can let another app start recording or delete files without asking you again.
 
-1. Introduction
+**Updated:** 2026-12-27 · Previous policy dated 2025-03-01 · MRongM · `com.mrongm.audioloop`
 
-[AudioLoop] ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application ("App"). By using the App, you agree to the terms of this Privacy Policy.
+[English](https://privacy-policy.328064.xyz/audioloop/) · [简体中文](https://privacy-policy.328064.xyz/audioloop/zh-cn.html)
 
-2. Information We Collect
+## Recording and playback
 
-We may collect the following types of information when you use our App:
+The app uses Android’s audio recording permission to record either your microphone or eligible audio playing in other apps. Internal audio also requires Android’s screen capture approval for each session. The app records sound, not screen images. Some apps block capture.
 
-Audio Data: The App may request permission to access your device’s microphone to enable certain features, such as voice recording or voice commands.
+Recording and playback can continue when you switch apps or lock your screen. The app uses foreground services and requests notification permission on Android 13 and later. Notifications may show the project or file name on your lock screen. Stop recording in the app and manage permissions in Android settings.
 
-Usage Data: Information about how you interact with the App, including session duration, feature usage, and errors.
+## Projects, imports and exports
 
-Device Information: Details about your device, including operating system, version, and hardware specifications.
+The app uses local PCM, WAV and MP3 files for recording, playback, silence removal, conversion, merging and export. It saves project names, audio formats, the active project and preferences such as language and silence settings. The app requires no account, has no ads or analytics SDK and does not send usage reports to MRongM.
 
-3. How We Use Your Information
+Where import is available, the app reads the name, type, size and contents of the file you select in Android’s picker and copies the audio into your project. The original stays in its source location. To save exports, you choose a folder. The app can retain read and write access and remember the last export folder to reopen the picker there.
 
-We use the collected information for the following purposes:
+When you share audio, Android lets you choose the receiving app. It gets temporary read access to the shared files or archive and may keep a copy. Check the selection: a batch or ZIP may include many recordings. A storage provider you choose may sync files to the cloud.
 
-To provide and improve App features that require microphone access.
+Google Play handles purchases of the app. AudioLoop does not ask for payment details. Other services you choose, such as an assistant or cloud storage, may have separate terms and fees.
 
-To process and analyze audio recordings for the intended functionality.
+## Optional AI connections
 
-To enhance user experience and troubleshoot technical issues.
+On versions with this feature, it is off by default. Enabling it in Settings creates a private access key stored outside Android Auto Backup. The setup instructions contain this key, but no project list or audio. Every complete command link also contains the key and may identify a project, file or setting.
 
-To comply with legal obligations, where applicable.
+**Any app with the key can request all supported actions across all projects.** AudioLoop checks incoming commands locally and does not ask for confirmation each time. Commands can start the microphone if permissions are already granted, change settings, overwrite outputs or permanently delete files and projects. Android permission prompts still apply. Share setup only with a trusted assistant. Never publish or forward complete links.
 
-4. Audio Data Handling
+A request for a list opens Android’s share sheet. Lists may include project and file names, recording and playback status, formats, counts, file sizes, modification times and file references, but not audio or the key. Lists and audio are not automatically returned to the assistant. You choose the recipient. Assistants and other recipients may process or store what you send on their own servers under their own policies.
 
-Purpose: Audio data is only used for the intended functionality within the App, such as recording or analyzing voice input.
+Turn off AI connections in Settings to invalidate the key and old links. This does not stop a recording already in progress, undo a deletion or recall anything already shared. Enabling connections again creates a new key.
 
-Storage: Audio recordings may be temporarily stored locally on your device and are not transmitted to our servers unless explicitly stated.
+## Storage and deletion
 
-Consent: We will not access your microphone without your explicit consent. You can revoke microphone permissions at any time in your device’s settings.
+Project files stay in app-specific storage until deleted or replaced. Delete files, clear a format or remove a project in the app. Check other formats for remaining copies. Temporary exports may remain in the app cache. Android settings let you clear the cache or erase app data, including local projects and preferences. Uninstalling normally removes app-specific data.
 
-5. Sharing of Information
+Depending on device settings and backup limits, Android may back up or transfer preferences and project files, including recordings. Manage backups separately. Deleting local files does not remove originals elsewhere, exports, backups or recipients’ copies. Delete those at their source or contact the provider. MRongM cannot remotely erase files on your device.
 
-We do not sell, rent, or share your personal information, including audio data, with third parties, except in the following situations:
+## Questions and requests
 
-When required by law or legal processes.
+Contact MRongM at [jiangisright@gmail.com](mailto:jiangisright@gmail.com) about privacy or deletion. If you email us, we use your email address and the contents of your message to respond. Do not send private recordings, setup instructions or command links.
 
-To trusted service providers who assist in App functionality, under strict confidentiality agreements.
-
-To protect the rights, property, or safety of our users or others.
-
-6. Your Choices
-
-Managing Permissions: You can control microphone access in your device settings.
-
-Data Deletion: You may request deletion of your data by contacting us at [Insert Contact Information].
-
-7. Security
-
-We implement appropriate technical and organizational measures to protect your information from unauthorized access, disclosure, or misuse.
-
-8. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. We encourage you to review this policy periodically for any changes. Continued use of the App after modifications indicates acceptance of the updated policy.
-
-9. Contact Us
-
-If you have any questions or concerns about this Privacy Policy, please contact us at:
-
-[jiangisright@gmail.com]
-
-Thank you for trusting [AudioLoop].
-
+[Recording rights, consent and AI safety](https://privacy-policy.328064.xyz/audioloop/disclaimer/)
