@@ -1,19 +1,43 @@
-<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Offline Voice Notes Privacy Policy</title>
-<style>
-body { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; background: #fff7f0; color: #2d1e17; font: 1rem/1.65 system-ui, sans-serif; }
-a { color: #9c4217; }
-</style>
-<main>
-<h1>Offline Voice Notes Privacy Policy</h1>
-<p>Offline Voice Notes records audio when you start a recording or enable a recording shortcut. Record on launch is off by default. Android shows microphone use while recording. You can stop recording from the app or its recording notification.</p>
-<p>Recordings, transcripts, editing drafts, the downloaded model, outlines and search queries stay on your device. Speech recognition and summarization run locally. The app has no account, ads or cloud backup. It does not track how you use the recorder or your notes for analytics.</p>
-<p>When you request a transcription model, the app downloads its weights from Hugging Face over HTTPS. Hugging Face and its file-delivery providers receive the network information needed to serve the request, including your IP address and the requested file. The app checks the model size and SHA-256 before installing it. <a href="https://huggingface.co/privacy">Hugging Face privacy policy</a></p>
-<p>When purchases are enabled, Google Play handles payment, purchase status and restoration. The app stores a signed purchase receipt in private storage so unlocked models can run offline. Google Play may collect billing diagnostics. <a href="https://policies.google.com/privacy">Google privacy policy</a></p>
-<p>Exports use the Android document picker. You select the destination, which may include a cloud provider installed on your device. Adding a task to a calendar opens the calendar app you choose with the title and task description. Your calendar and file provider settings govern any subsequent sync.</p>
-<p>Delete individual recordings, texts and editing drafts from their respective tabs. Deleting a recording preserves texts already generated from it. Clearing app storage or uninstalling removes the local library, settings and downloaded models. Files you exported remain at the destinations you selected. For privacy inquiries, contact the developer, MRongM, at <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a>.</p>
-</main>
-</html>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<link rel="canonical" href="https://privacy-policy.328064.xyz/offline-voice-notes/"/>
+<title>Offline Voice Notes privacy policy</title><style>
+:root{color-scheme:light dark;--ink:#232b31;--sheet:#fffdf9;--accent:#9d390e;--rule:#e4dbd2}
+@media(prefers-color-scheme:dark){:root{--ink:#f5f2ea;--sheet:#191c20;--accent:#ffb894;--rule:#454748}}
+*{box-sizing:border-box}body{margin:auto;max-width:49rem;padding:2rem clamp(1.1rem,4vw,3rem) 4rem;
+font:1.04rem/1.7 system-ui,sans-serif;background:var(--sheet);color:var(--ink);overflow-wrap:anywhere}
+header{border-block-start:5px solid var(--accent);padding-top:1.3rem}nav{display:flex;flex-wrap:wrap;gap:.1rem .8rem}
+a,small{color:var(--accent)}nav a{display:inline-block;padding-block:.5rem;font-size:.93rem}
+nav a[aria-current]{font-weight:bold;text-decoration:none;color:var(--ink)}a:focus-visible{outline:3px solid currentColor}
+h1,h2{line-height:1.28;text-wrap:balance}h1{font-size:clamp(1.85rem,4.3vw,2.7rem);margin-bottom:.45rem}
+h2{font-size:1.28rem;margin:0}section,footer{border-block-start:1px solid var(--rule);margin-top:1.7rem;padding-top:1.4rem}
+footer{font-size:.94rem}p{margin-block:.7rem}bdi{unicode-bidi:isolate}
+</style></head><body><header>
+<nav aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-current="page">English</a><a href="zh-cn.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="zh-tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="es.html" lang="es" hreflang="es">Español</a><a href="fr.html" lang="fr" hreflang="fr">Français</a><a href="de.html" lang="de" hreflang="de">Deutsch</a><a href="ja.html" lang="ja" hreflang="ja">日本語</a><a href="ko.html" lang="ko" hreflang="ko">한국어</a><a href="pt-br.html" lang="pt" hreflang="pt">Português</a><a href="ar.html" lang="ar" hreflang="ar">العربية</a></nav>
+<h1>Offline Voice Notes privacy policy</h1><small>Last updated: December 28, 2026</small></header><main>
+<p>MRongM provides Offline Voice Notes. You don’t need an app account. The app has no ads, cloud backup or analytics tracking how you use your notes.</p>
+<section><h2>Recording and local processing</h2>
+<p>The app uses the microphone when you start recording in the app or via a shortcut. Enabling a shortcut does not start a recording. Record on launch is off by default. If you turn it on, opening the app from its launcher icon starts recording. Stop in the app or from the recording notification when available.</p>
+<p>The app keeps recordings, notes, transcripts, drafts, outlines and models in private storage on your device. It transcribes, organizes and searches locally, without uploading recordings, transcripts or search queries. Some devices may pause processing in the background.</p>
+</section>
+<section><h2>Notifications</h2>
+<p>Notifications are optional. The transcription notification shows progress without the recording name or transcript. A reminder you set can show the note title and the first to-do. You can manage notifications in Android settings.</p>
+</section>
+<section><h2>Model downloads</h2>
+<p>If you request a download, <a href="https://huggingface.co/privacy"><bdi>Hugging Face</bdi></a> and its file delivery providers receive your IP address and the requested file path. The app uses HTTPS and verifies file size and SHA-256 before installation. You can also import model files from your device.</p>
+</section>
+<section><h2>Purchases</h2>
+<p>When billing is enabled, opening or returning to the app may automatically check purchase status with <a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>. Only you can start checkout. Google Play handles payment and restoration and may collect billing diagnostics. The app sends a purchase token to Google Play to acknowledge an order and saves a signed receipt locally to check access offline.</p>
+</section>
+<section><h2>Optional AI connector</h2>
+<p>The connector is off by default. After you enable it, your assistant can add text notes without further confirmation and open a search on this device. The connector does not return recordings, transcripts, notes or search results to the assistant. Your assistant provider may process your prompts off the device under its own policy.</p>
+<p>When you share setup instructions, the app you choose receives the instructions and a private key. Anyone with the key can request these two actions. Share it only with a trusted assistant. Turning off access invalidates the key on this device. It does not erase saved notes or the assistant’s own history.</p>
+</section>
+<section><h2>Files and calendar</h2>
+<p>You choose what to import or export and where to save it. If you add a task to your calendar, the calendar app receives the note title, to-do text and any future reminder time you set. Your file or calendar provider controls any subsequent sync.</p>
+</section>
+<section><h2>Retention and deletion</h2>
+<p>You can delete recordings, texts and drafts individually and remove installed models. Deleting a recording keeps the texts generated from it. Clearing app storage or uninstalling removes the local library, settings, models and cached receipt. It does not cancel purchases or remove exported files, calendar entries or records held by other providers.</p>
+</section>
+</main><footer>Privacy questions: <bdi>MRongM · <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a></bdi><br/><bdi>com.mrongm.offlinevoicenotes</bdi></footer></body></html>
