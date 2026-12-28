@@ -1,107 +1,136 @@
 {
   "package": "com.mrongm.cycleledger",
-  "name": {"en": "CycleLedger"},
-  "updated": "2026-12-27",
+  "name": {
+    "en": "CycleLedger"
+  },
+  "updated": "2026-12-28",
   "disclaimer": {
     "en": [
       "CycleLedger stores your income and expense records on this device.",
       "The app does not provide financial, investment or tax advice. Before relying on a report, check your ledger entries, the date range and the filters applied to the report.",
-      "Before uninstalling the app or clearing its data, save a separate copy of any records you need. Android backup may not restore them. After sharing a CSV file, check that it was saved at its destination and protect all copies."
+      "Before uninstalling the app or clearing its data, save a separate copy of any records you need. Android backup may not restore them. After sharing a CSV file, check that it was saved at its destination and protect all copies.",
+      "1.2.0 · For assistants that use a key, confirm once to open the Android share panel for setup. The instructions contain your secret key. Check the recipient and conversation. If the assistant cannot invoke CycleLedger, it should report that no call was made. Opening a review does not mean a change was saved.",
+      "1.2.0 · Check the source and preview before importing. For requests that use a key, the app shows the details and asks you to confirm each addition, edit or permanent deletion. With access enabled on Android 16 or later, system-authorized apps can use AppFunctions to receive financial data directly and add, edit or permanently delete entries without further confirmation in CycleLedger. Data may be processed or retained elsewhere. Never share an access key with anyone you do not trust. Turn access off in Settings to block further requests."
     ],
     "zh-Hans": [
       "CycleLedger 将收支记录保存在本机。",
       "本应用不提供财务、投资或税务建议。使用报表前，请核对账本明细、报表的日期范围和筛选条件。",
-      "卸载应用或清除应用数据前，请另行保存需要保留的记录。Android 备份不一定能恢复这些记录。分享 CSV 文件后，请确认接收方已保存文件，并妥善保管所有副本。"
+      "卸载应用或清除应用数据前，请另行保存需要保留的记录。Android 备份不一定能恢复这些记录。分享 CSV 文件后，请确认接收方已保存文件，并妥善保管所有副本。",
+      "1.2.0 · 为使用密钥的助手进行一次性设置时，确认后才会打开 Android 分享面板。说明包含私密密钥，请核对接收方和对话。助手无法发起调用时，应明确告知未调用账有期。打开确认页不代表变更已保存。",
+      "1.2.0 · 导入前请核对来源和预览。通过密钥请求新增、修改或永久删除记录时，应用会显示明细，经您逐笔确认后才执行。在 Android 16 及以上版本中，开启访问后，获系统授权的应用可通过 AppFunctions 直接读取财务数据、新增、修改或永久删除记录，CycleLedger 不会逐笔要求确认。数据可能在本机以外被处理或保存。请勿向不受信任的人分享密钥。您可在设置中关闭访问以阻止后续请求。"
     ],
     "zh-Hant": [
       "CycleLedger 將收支紀錄儲存在這部裝置上。",
       "本應用程式不提供財務、投資或稅務建議。使用報表前，請核對帳本明細、報表的日期範圍和篩選條件。",
-      "解除安裝或清除應用程式資料前，請另存一份需要保留的紀錄。Android 備份不一定能還原這些紀錄。分享 CSV 檔案後，請確認接收端已儲存檔案，並妥善保管所有副本。"
+      "解除安裝或清除應用程式資料前，請另存一份需要保留的紀錄。Android 備份不一定能還原這些紀錄。分享 CSV 檔案後，請確認接收端已儲存檔案，並妥善保管所有副本。",
+      "1.2.0 · 為使用金鑰的助理進行一次性設定時，確認後才會開啟 Android 分享面板。說明包含私密金鑰，請核對接收者和對話。若助理無法發出請求，應明確告知未呼叫 CycleLedger。開啟確認畫面不代表已儲存變更。",
+      "1.2.0 · 匯入前請核對來源和預覽。使用金鑰要求新增、修改或永久刪除紀錄時，應用程式會顯示明細，經您逐筆確認後才執行。在 Android 16 以上版本中，開啟存取權後，經系統授權的應用程式可透過 AppFunctions 直接讀取財務資料、新增、修改或永久刪除紀錄，CycleLedger 不會逐筆要求確認。資料可能在裝置外處理或儲存。切勿將金鑰提供給不信任的人。您可以在設定中關閉存取權，阻止後續要求。"
     ],
     "es": [
       "CycleLedger guarda tus registros de ingresos y gastos en este dispositivo.",
       "La aplicación no ofrece asesoramiento financiero, fiscal ni de inversión. Antes de basarte en un informe, revisa los movimientos registrados, el intervalo de fechas y los filtros aplicados al informe.",
-      "Antes de desinstalar la aplicación o borrar sus datos, guarda por separado una copia de los registros que necesites. Es posible que la copia de seguridad de Android no permita recuperarlos. Después de compartir un archivo CSV, comprueba que se haya guardado en el destino y protege todas las copias."
+      "Antes de desinstalar la aplicación o borrar sus datos, guarda por separado una copia de los registros que necesites. Es posible que la copia de seguridad de Android no permita recuperarlos. Después de compartir un archivo CSV, comprueba que se haya guardado en el destino y protege todas las copias.",
+      "1.2.0 · Al configurar un asistente que usa una clave, el panel para compartir de Android solo se abre tras tu confirmación. Las instrucciones contienen tu clave secreta. Comprueba el destinatario y la conversación. Si el asistente no puede acceder a CycleLedger, debe indicar que no envió la solicitud. Abrir la pantalla de revisión no significa que se hayan guardado los cambios.",
+      "1.2.0 · Antes de importar, comprueba el origen y la vista previa. Para las solicitudes con clave, la aplicación muestra los detalles y te pide que confirmes cada cambio. Si habilitas el acceso en Android 16 o posterior, las aplicaciones autorizadas por el sistema pueden usar AppFunctions para recibir datos financieros directamente y añadir, modificar o eliminar movimientos de forma permanente sin que CycleLedger te pida otra confirmación. Los datos pueden procesarse o conservarse fuera del dispositivo. Comparte la clave solo con quien sea de confianza. Desactiva el acceso en Ajustes para bloquear nuevas solicitudes."
     ],
     "pt-BR": [
       "O CycleLedger salva seus registros de receitas e despesas neste dispositivo.",
       "O app não oferece orientação financeira, tributária ou de investimentos. Antes de se basear em um relatório, confira os lançamentos, o período e os filtros aplicados ao relatório.",
-      "Antes de desinstalar o app ou limpar os dados dele, guarde uma cópia dos registros necessários em outro local. O backup do Android pode não restaurar esses registros. Depois de compartilhar um arquivo CSV, confira se ele foi salvo no destino e proteja todas as cópias."
+      "Antes de desinstalar o app ou limpar os dados dele, guarde uma cópia dos registros necessários em outro local. O backup do Android pode não restaurar esses registros. Depois de compartilhar um arquivo CSV, confira se ele foi salvo no destino e proteja todas as cópias.",
+      "1.2.0 · Ao configurar um assistente que usa uma chave, o painel de compartilhamento do Android só abre após sua confirmação. As instruções contêm sua chave secreta. Confira o destinatário e a conversa. Se não conseguir abrir o CycleLedger, o assistente deve informar que não enviou a solicitação. Abrir a tela de revisão não significa que a alteração foi salva.",
+      "1.2.0 · Confira a origem e a prévia antes de importar. Para solicitações com chave, o app mostra os detalhes e pede que você confirme cada alteração. Se você ativar o acesso no Android 16 ou mais recente, apps autorizados pelo sistema poderão usar o AppFunctions para receber dados financeiros diretamente e adicionar, alterar ou excluir lançamentos permanentemente sem que o CycleLedger peça nova confirmação. Os dados podem ser processados ou armazenados fora do dispositivo. Compartilhe a chave somente com quem for de confiança. Desative o acesso nas configurações para bloquear novas solicitações."
     ],
     "fr": [
       "CycleLedger enregistre vos recettes et vos dépenses sur cet appareil.",
       "L’application ne fournit aucun conseil en matière de finances, de placement ou de fiscalité. Avant de vous fier à un rapport, vérifiez les opérations enregistrées, la période couverte et les filtres appliqués au rapport.",
-      "Avant de désinstaller l’application ou d’effacer ses données, conservez ailleurs une copie des opérations dont vous avez besoin. La sauvegarde Android ne garantit pas leur restauration. Après avoir partagé un fichier CSV, vérifiez qu’il a bien été enregistré à destination et protégez toutes les copies."
+      "Avant de désinstaller l’application ou d’effacer ses données, conservez ailleurs une copie des opérations dont vous avez besoin. La sauvegarde Android ne garantit pas leur restauration. Après avoir partagé un fichier CSV, vérifiez qu’il a bien été enregistré à destination et protégez toutes les copies.",
+      "1.2.0 · Lors de la configuration d’un assistant qui utilise une clé, le panneau de partage Android ne s’ouvre qu’après votre confirmation. Les instructions contiennent votre clé secrète. Vérifiez le destinataire et la conversation. Si l’assistant ne peut pas appeler CycleLedger, il doit signaler qu’aucune demande n’a été envoyée. L’ouverture de l’écran de vérification ne signifie pas que la modification a été enregistrée.",
+      "1.2.0 · Vérifiez la source et l’aperçu avant d’importer. Pour les demandes avec une clé, l’application affiche les détails et vous demande de confirmer chaque modification. Si vous activez l’accès sous Android 16 ou une version ultérieure, les applications autorisées par le système peuvent utiliser AppFunctions pour recevoir directement des données financières et ajouter, modifier ou supprimer définitivement des opérations sans nouvelle confirmation dans CycleLedger. Les données peuvent être traitées ou conservées hors de l’appareil. Ne communiquez la clé qu’à des personnes de confiance. Désactivez l’accès dans les paramètres pour bloquer les nouvelles demandes."
     ],
     "de": [
       "CycleLedger speichert Ihre Einnahmen und Ausgaben auf diesem Gerät.",
       "Die App bietet keine Finanz-, Anlage- oder Steuerberatung. Bevor Sie sich auf einen Bericht verlassen, prüfen Sie Ihre Buchungen sowie den Zeitraum und die Filter des Berichts.",
-      "Sichern Sie die benötigten Aufzeichnungen separat, bevor Sie die App deinstallieren oder die App-Daten löschen. Eine Android-Sicherung garantiert nicht, dass sich die Daten wiederherstellen lassen. Prüfen Sie nach dem Teilen einer CSV-Datei, ob sie am Zielort gespeichert wurde, und schützen Sie alle Kopien."
+      "Sichern Sie die benötigten Aufzeichnungen separat, bevor Sie die App deinstallieren oder die App-Daten löschen. Eine Android-Sicherung garantiert nicht, dass sich die Daten wiederherstellen lassen. Prüfen Sie nach dem Teilen einer CSV-Datei, ob sie am Zielort gespeichert wurde, und schützen Sie alle Kopien.",
+      "1.2.0 · Wenn Sie einen Assistenten mit Schlüssel einrichten, öffnet sich das Android-Freigabemenü erst nach Ihrer Bestätigung. Die Anleitung enthält Ihren geheimen Schlüssel. Prüfen Sie Empfänger und Chat. Kann der Assistent CycleLedger nicht aufrufen, soll er melden, dass keine Anfrage gesendet wurde. Das Öffnen der Prüfansicht bedeutet nicht, dass eine Änderung gespeichert wurde.",
+      "1.2.0 · Prüfen Sie vor dem Import die Quelle und die Vorschau. Bei Anfragen mit Schlüssel zeigt die App die Details an und bittet Sie, jede Änderung zu bestätigen. Wenn Sie den Zugriff aktivieren, können vom System autorisierte Apps ab Android 16 über AppFunctions Finanzdaten direkt abrufen und Buchungen ohne weitere Bestätigung in CycleLedger hinzufügen, ändern oder dauerhaft löschen. Daten können außerhalb des Geräts verarbeitet oder gespeichert werden. Geben Sie den Schlüssel nur an vertrauenswürdige Empfänger weiter. Deaktivieren Sie den Zugriff in den Einstellungen, um weitere Anfragen zu blockieren."
     ],
     "ja": [
       "CycleLedger は収支の記録をこの端末に保存します。",
       "このアプリは財務、投資、税務に関する助言を行いません。レポートを参考にする前に、帳簿の明細、レポートの対象期間、絞り込み条件をご確認ください。",
-      "アプリのアンインストールやデータの消去を行う前に、必要な記録のコピーを別の場所に保存してください。Android のバックアップから記録を復元できるとは限りません。CSV ファイルを共有した後は、共有先に保存されたことを確認し、すべてのコピーを安全に保管してください。"
+      "アプリのアンインストールやデータの消去を行う前に、必要な記録のコピーを別の場所に保存してください。Android のバックアップから記録を復元できるとは限りません。CSV ファイルを共有した後は、共有先に保存されたことを確認し、すべてのコピーを安全に保管してください。",
+      "1.2.0 · キーを使うアシスタントの初期設定では、確認後にのみ Android の共有画面が開きます。設定手順には秘密のアクセスキーが含まれます。送信先と会話を確認してください。CycleLedger を呼び出せない場合、アシスタントは呼び出しを行わなかったと明示する必要があります。確認画面が開いても、変更が保存されたわけではありません。",
+      "1.2.0 · 読み込み前にファイルの出所とプレビューをご確認ください。キーを使ったリクエストでは、変更のたびにアプリに詳細が表示され、確認が必要です。Android 16 以降でアクセスをオンにすると、システムが許可したアプリは AppFunctions を通じて財務データを直接取得し、CycleLedger での再確認なしに記録を追加、変更、完全に削除できます。データが端末外で処理または保存されることがあります。キーは信頼できる相手だけに共有してください。今後のリクエストを拒否するには設定でアクセスをオフにします。"
     ],
     "ko": [
       "CycleLedger는 수입과 지출 내역을 이 기기에 저장합니다.",
       "이 앱은 재무, 투자 또는 세무 관련 자문을 제공하지 않습니다. 보고서를 참고하기 전에 장부에 입력한 내역과 보고서에 적용된 기간 및 필터를 확인하세요.",
-      "앱을 삭제하거나 앱 데이터를 지우기 전에 필요한 기록의 사본을 다른 곳에 저장하세요. Android 백업으로 기록을 복원하지 못할 수도 있습니다. CSV 파일을 공유한 후에는 파일이 공유 대상에 저장되었는지 확인하고 모든 사본을 안전하게 보관하세요."
+      "앱을 삭제하거나 앱 데이터를 지우기 전에 필요한 기록의 사본을 다른 곳에 저장하세요. Android 백업으로 기록을 복원하지 못할 수도 있습니다. CSV 파일을 공유한 후에는 파일이 공유 대상에 저장되었는지 확인하고 모든 사본을 안전하게 보관하세요.",
+      "1.2.0 · 키를 사용하는 도우미를 처음 설정할 때 사용자가 확인해야 Android 공유 화면이 열립니다. 설정 안내에는 비밀 키가 포함되어 있으므로 받는 사람과 대화방을 확인하세요. 도우미가 CycleLedger를 호출할 수 없다면 호출하지 않았다고 알려야 합니다. 확인 화면이 열렸다고 해서 변경 사항이 저장된 것은 아닙니다.",
+      "1.2.0 · 가져오기 전에 출처와 미리보기를 확인하세요. 키를 사용하는 요청의 경우 앱에서 변경할 때마다 세부 정보를 표시하고 확인을 요청합니다. Android 16 이상에서 접근을 켜면 시스템이 허용한 앱은 AppFunctions를 통해 금융 데이터를 직접 받고 CycleLedger에서 추가 확인 없이 기록을 추가하거나 수정하거나 영구 삭제할 수 있습니다. 데이터가 기기 외부에서 처리되거나 보관될 수 있습니다. 신뢰할 수 있는 상대에게만 키를 공유하세요. 이후 요청을 차단하려면 설정에서 접근을 끄세요."
     ]
   },
   "terms": {
     "en": [
-      "Basic bookkeeping is free. CSV export is optional.",
-      "MRongM provides CycleLedger for Android. A one-time purchase through Google Play unlocks CSV export for life. This is not a subscription, and the price is the one shown at checkout.",
-      "The app unlocks export after verifying your purchase with Google Play. To restore access, sign in to Google Play with the account you used for the purchase and restore purchases in the app. Restoring a purchase does not recover ledger entries, and restoring an Android backup does not unlock export.",
+      "In version 1.1.0, the optional lifetime purchase unlocks CSV export. In version 1.2.0, the same purchase also unlocks CSV import and AI connections. All other app features are free.",
+      "MRongM provides CycleLedger for Android. This is not a subscription. Google Play shows the price at checkout. In versions with these features, existing lifetime CSV export owners pay nothing more. The app checks ownership with Google Play. To restore access, use the original Google Play account and select Restore purchase. This does not restore ledger records. An Android backup does not unlock paid features.",
+      "Choose one of 20 currencies per ledger. Changing currency does not convert existing amounts. The currency in an import must match the ledger. Import requires the CycleLedger Android CSV format. AI access is off by default. You need a compatible assistant; third-party services and fees are not included. Turning access off does not reverse earlier actions.",
+      "If the app detects a loss of access, restoring the purchase will not restore earlier AI permissions or resume a CSV transfer. Start a new transfer or enable access again if needed.",
       "These terms do not limit your statutory rights."
     ],
     "zh-Hans": [
-      "基础记账免费，CSV 导出功能可按需购买。",
-      "CycleLedger 安卓版由 MRongM 提供。通过 Google Play 一次购买即可永久解锁 CSV 导出，无需订阅。价格以结算时显示的金额为准。",
-      "应用通过 Google Play 验证购买后才会解锁导出功能。如需恢复导出权限，请用购买时的账号登录 Google Play，再在应用内恢复购买。恢复购买不会找回账本记录，还原 Android 备份也不会解锁导出功能。",
+      "在 1.1.0 版中，一次购买可永久使用 CSV 导出。在 1.2.0 版中，同一笔购买还可永久使用 CSV 导入和 AI 连接。其他功能免费。",
+      "CycleLedger 安卓版由 MRongM 提供，无需订阅。价格以 Google Play 结算页面为准。在支持这些功能的版本中，已购买 CSV 导出永久使用权的用户无需再次付费。应用通过 Google Play 核验权益。如需恢复使用权，请用原 Google Play 账号登录并选择“恢复购买”。恢复购买不能恢复账本记录，Android 备份也不会解锁付费功能。",
+      "账本可从 20 种货币中选用一种。变更币种不会换算原有金额。导入文件的币种须与账本一致。导入文件须符合 CycleLedger 安卓版 CSV 格式。AI 访问默认关闭，需自备兼容助手。购买不含第三方服务或相关费用，关闭访问也不会撤销此前的操作。",
+      "应用发现权益失效后，恢复购买不会恢复之前的 AI 授权或继续未完成的 CSV 操作。如有需要，请重新操作或再次授权。",
       "本条款不限制你依法享有的权利。"
     ],
     "zh-Hant": [
-      "基本記帳免費，CSV 匯出功能可另行購買。",
-      "CycleLedger 的 Android 版由 MRongM 提供。透過 Google Play 購買一次即可永久解鎖 CSV 匯出功能，無須訂閱。價格以結帳時顯示的金額為準。",
-      "應用程式透過 Google Play 驗證購買紀錄後，才會解鎖匯出功能。如要恢復匯出權限，請使用購買時的帳戶登入 Google Play，再到應用程式內還原購買項目。還原購買項目不會復原帳本紀錄，還原 Android 備份也不會解鎖匯出功能。",
+      "在 1.1.0 版中，一次購買即可永久使用 CSV 匯出功能。在 1.2.0 版中，同一筆購買也可永久使用 CSV 匯入和 AI 連線功能。其他功能免費。",
+      "CycleLedger Android 版由 MRongM 提供，不需訂閱。價格以 Google Play 結帳畫面為準。在支援這些功能的版本中，已購買 CSV 終身匯出功能的使用者無須再次付費。應用程式會透過 Google Play 驗證購買資格。請用原 Google Play 帳戶登入並還原購買項目。還原購買項目無法復原帳本紀錄，Android 備份也不會解鎖付費功能。",
+      "每個帳本可從 20 種貨幣中選用一種。變更幣別不會換算原有金額。匯入檔案的幣別須與帳本一致。匯入檔案須符合 CycleLedger Android 版的 CSV 格式。AI 存取權預設為關閉，請自備相容的助理。購買項目不含第三方服務或相關費用。關閉存取權不會復原先前的操作。",
+      "應用程式偵測到購買權益失效後，還原購買項目不會恢復先前的 AI 授權，也不會繼續未完成的 CSV 操作。如有需要，請重新操作或再次授權。",
       "本條款不限制你依法享有的權利。"
     ],
     "es": [
-      "Registrar ingresos y gastos es gratis. La exportación a CSV es opcional.",
-      "MRongM ofrece CycleLedger para Android. Una compra única a través de Google Play desbloquea de por vida la exportación a CSV. No es una suscripción y el precio aplicable es el que se muestra al pagar.",
-      "La aplicación desbloquea la exportación tras verificar tu compra con Google Play. Para recuperar el acceso, inicia sesión en Google Play con la cuenta que usaste para comprar y restaura las compras en la aplicación. Restaurar una compra no recupera tus registros y restaurar una copia de seguridad de Android no desbloquea la exportación.",
+      "En la versión 1.1.0, una compra opcional desbloquea de por vida la exportación de CSV. En la versión 1.2.0, la misma compra también desbloquea la importación de CSV y las conexiones con IA. Las demás funciones son gratuitas.",
+      "MRongM ofrece CycleLedger para Android. No es una suscripción. Google Play muestra el precio al pagar. En las versiones que incluyen estas funciones, quien ya compró la exportación de CSV de por vida no tiene que volver a pagar. La aplicación verifica la compra con Google Play. Para restaurarla, usa la cuenta original de Google Play y restaura la compra en la aplicación. Esto no recupera movimientos. Una copia de seguridad de Android no desbloquea las funciones de pago.",
+      "Puedes elegir una de las 20 monedas disponibles para el libro. Cambiarla no convierte los importes. La moneda del archivo debe coincidir con la del libro. Para importar se requiere el formato CSV de CycleLedger para Android. El acceso de IA está desactivado de forma predeterminada. Necesitas un asistente compatible. La compra no cubre servicios ni costes de terceros. Desactivar el acceso no deshace las acciones anteriores.",
+      "Si la aplicación detecta que has perdido el acceso, restaurar la compra no restablecerá los permisos de IA anteriores ni reanudará las operaciones con archivos CSV. Si lo necesitas, inicia una nueva operación o vuelve a dar permiso.",
       "Estas condiciones no limitan los derechos que te reconoce la ley."
     ],
     "pt-BR": [
-      "Registrar receitas e despesas é grátis. A exportação em CSV é opcional.",
-      "A MRongM oferece o CycleLedger para Android. Uma única compra pelo Google Play libera a exportação em CSV de forma permanente. Não é uma assinatura e vale o preço exibido na finalização da compra.",
-      "O app libera a exportação depois de verificar a compra com o Google Play. Para recuperar o acesso, entre no Google Play com a conta usada na compra e restaure as compras no app. Restaurar uma compra não recupera seus lançamentos, e restaurar um backup do Android não libera a exportação.",
+      "Na versão 1.1.0, uma compra opcional libera a exportação de CSV para sempre. Na versão 1.2.0, a mesma compra também libera a importação de CSV e as conexões com IA. As demais funções são gratuitas.",
+      "A MRongM oferece o CycleLedger para Android. Não é uma assinatura. O Google Play mostra o preço na finalização da compra. Nas versões com esses recursos, quem já comprou a exportação vitalícia de CSV não paga de novo. O app verifica a compra com o Google Play. Para restaurá-la, use a conta original do Google Play e restaure a compra no app. Isso não recupera lançamentos. O backup do Android não libera recursos pagos.",
+      "Escolha uma das 20 moedas disponíveis para o livro. A troca de moeda não converte os valores. A moeda do arquivo importado deve ser a mesma do livro. A importação exige o formato CSV do CycleLedger para Android. O acesso por IA vem desativado. É preciso ter um assistente compatível. A compra não cobre serviços nem tarifas de terceiros. Desativar o acesso não desfaz ações anteriores.",
+      "Se o app detectar a perda de acesso, restaurar a compra não reativará as permissões de IA anteriores nem retomará as operações com arquivos CSV. Se necessário, inicie outra operação ou conceda a permissão novamente.",
       "Estes termos não limitam os direitos que a lei garante a você."
     ],
     "fr": [
-      "La saisie des recettes et des dépenses est gratuite. L’export au format CSV est facultatif.",
-      "MRongM propose CycleLedger pour Android. Un achat unique sur Google Play débloque définitivement l’export au format CSV. Il ne s’agit pas d’un abonnement et le prix applicable est celui affiché au moment du paiement.",
-      "L’application débloque l’export après avoir vérifié votre achat auprès de Google Play. Pour retrouver l’accès à cette fonction, connectez-vous à Google Play avec le compte utilisé pour l’achat, puis restaurez vos achats dans l’application. Restaurer un achat ne rétablit pas vos écritures, et restaurer une sauvegarde Android ne débloque pas l’export.",
+      "Dans la version 1.1.0, un achat facultatif débloque à vie l’exportation CSV. Dans la version 1.2.0, ce même achat débloque aussi l’importation CSV et les connexions à une IA. Les autres fonctions sont gratuites.",
+      "MRongM propose CycleLedger pour Android. Il ne s’agit pas d’un abonnement. Google Play indique le prix au moment du paiement. Dans les versions intégrant ces fonctions, les personnes ayant déjà acheté l’exportation CSV à vie ne paient rien de plus. L’application vérifie l’achat auprès de Google Play. Pour le restaurer, utilisez le compte Google Play d’origine et restaurez l’achat dans l’application. Cela ne récupère pas vos opérations. Une sauvegarde Android ne débloque pas les fonctions payantes.",
+      "Choisissez une devise parmi les 20 proposées pour le registre. Un changement de devise ne convertit pas les montants. La devise du fichier importé doit correspondre à celle du registre. L’importation nécessite le format CSV de CycleLedger pour Android. L’accès par IA est désactivé par défaut. Vous devez disposer d’un assistant compatible. L’achat ne couvre ni les services ni les frais de tiers. Désactiver l’accès n’annule pas les actions précédentes.",
+      "Si l’application détecte une perte d’accès, restaurer l’achat ne réactive pas les autorisations d’accès de l’IA et ne relance pas les opérations sur les fichiers CSV. Au besoin, recommencez l’opération ou accordez de nouveau l’autorisation.",
       "Ces conditions ne limitent pas les droits que vous confère la loi."
     ],
     "de": [
-      "Einnahmen und Ausgaben erfassen Sie kostenlos. Der CSV-Export ist optional.",
-      "MRongM stellt CycleLedger für Android bereit. Mit einem einmaligen Kauf über Google Play schalten Sie den CSV-Export dauerhaft frei. Es handelt sich nicht um ein Abonnement, und es gilt der beim Bezahlen angezeigte Preis.",
-      "Die App schaltet den Export frei, nachdem sie Ihren Kauf über Google Play überprüft hat. Um den Zugriff wiederherzustellen, melden Sie sich bei Google Play mit dem beim Kauf verwendeten Konto an und stellen Sie Ihre Käufe in der App wieder her. Wenn Sie einen Kauf wiederherstellen, erhalten Sie Ihre Buchungen nicht zurück, und eine wiederhergestellte Android-Sicherung schaltet den Export nicht frei.",
+      "In Version 1.1.0 schaltet ein optionaler Einmalkauf den CSV-Export dauerhaft frei. In Version 1.2.0 umfasst derselbe Kauf auch den CSV-Import und KI-Verbindungen. Alle anderen Funktionen sind kostenlos.",
+      "MRongM bietet CycleLedger für Android an. Es handelt sich nicht um ein Abo. Der Preis wird beim Kauf in Google Play angezeigt. Wer den CSV-Export bereits dauerhaft erworben hat, zahlt in Versionen mit diesen Funktionen nichts zusätzlich. Die App prüft den Kauf über Google Play. Melden Sie sich mit dem ursprünglichen Google Play-Konto an und stellen Sie den Kauf in der App wieder her. Dadurch werden keine Buchungen wiederhergestellt. Ein Android-Backup schaltet keine kostenpflichtigen Funktionen frei.",
+      "Pro Haushaltsbuch ist eine von 20 Währungen wählbar. Beim Wechsel werden Beträge nicht umgerechnet. Die Währung der Importdatei muss mit der des Haushaltsbuchs übereinstimmen. Für den Import ist das CSV-Format von CycleLedger für Android erforderlich. Der KI-Zugriff ist standardmäßig deaktiviert. Sie benötigen einen kompatiblen Assistenten. Dienste und Gebühren Dritter sind nicht enthalten. Das Deaktivieren des Zugriffs macht frühere Aktionen nicht rückgängig.",
+      "Wenn die App feststellt, dass die Kaufberechtigung erloschen ist, werden beim Wiederherstellen des Kaufs weder frühere KI-Berechtigungen reaktiviert noch CSV-Vorgänge fortgesetzt. Starten Sie den Vorgang bei Bedarf neu oder erteilen Sie die Berechtigung erneut.",
       "Diese Bedingungen schränken Ihre gesetzlichen Rechte nicht ein."
     ],
     "ja": [
-      "基本的な記帳は無料です。CSV 出力機能は任意で購入できます。",
-      "Android 版 CycleLedger は MRongM が提供しています。CSV 出力機能は Google Play で一度購入すれば無期限で利用できる買い切り型で、定期購入ではありません。価格は決済時に表示される金額です。",
-      "アプリが Google Play で購入を確認すると、出力機能が使えるようになります。再び使えるようにするには、購入時のアカウントで Google Play にログインし、アプリ内で購入を復元してください。購入を復元しても帳簿の記録は戻らず、Android のバックアップを復元しても出力機能は有効になりません。",
+      "バージョン 1.1.0 では、一度の購入で CSV の書き出しを期限なく利用できます。バージョン 1.2.0 では、同じ購入で CSV の読み込みと AI 連携も利用できます。その他の機能は無料です。",
+      "Android 版 CycleLedger は MRongM が提供しています。定期購入ではありません。価格は Google Play の購入画面でご確認ください。CSV 書き出しの無期限利用権をすでに購入した方は、これらの機能に対応するバージョンで追加料金はかかりません。購入状況は Google Play で確認されます。購入時の Google Play アカウントでログインし、アプリ内で購入を復元してください。購入を復元しても帳簿の記録は戻りません。Android バックアップでは有料機能は有効になりません。",
+      "帳簿には 20 種類の通貨から 1 つを選択できます。通貨を変更しても金額は換算されません。読み込むファイルの通貨は帳簿の通貨と一致する必要があります。読み込みには Android 版 CycleLedger の CSV 形式が必要です。AI のアクセスは初期設定でオフです。対応するアシスタントはご自身でご用意ください。第三者のサービスや料金は購入に含まれません。アクセスをオフにしても以前の操作は取り消されません。",
+      "アプリが利用権の失効を確認した場合、購入を復元しても以前の AI への許可は復元されず、途中の CSV 操作も再開されません。必要に応じて、操作をやり直すか、改めてアクセスを許可してください。",
       "本規約は、法律で認められた利用者の権利を制限するものではありません。"
     ],
     "ko": [
-      "기본 장부 작성은 무료이며 CSV 내보내기 기능은 선택적으로 구매할 수 있습니다.",
-      "Android용 CycleLedger는 MRongM이 제공합니다. CSV 내보내기는 구독 상품이 아니며 Google Play에서 한 번만 구매하면 영구적으로 사용할 수 있습니다. 가격은 결제 시 표시되는 금액을 기준으로 합니다.",
-      "앱에서 Google Play를 통해 구매를 확인하면 내보내기 기능이 활성화됩니다. 이용 권한을 복원하려면 구매할 때 사용한 계정으로 Google Play에 로그인한 뒤 앱에서 구매 내역을 복원하세요. 구매 내역을 복원해도 장부 기록은 복구되지 않으며, Android 백업을 복원해도 내보내기 기능은 활성화되지 않습니다.",
+      "1.1.0 버전에서는 한 번 구매하면 CSV 내보내기를 평생 이용할 수 있습니다. 1.2.0 버전에서는 같은 구매로 CSV 가져오기와 AI 연결도 이용할 수 있습니다. 다른 기능은 모두 무료입니다.",
+      "Android용 CycleLedger는 MRongM이 제공합니다. 구독 상품이 아니며 가격은 Google Play 결제 화면에 표시됩니다. CSV 내보내기 평생 이용권을 이미 구매한 경우 이 기능들을 지원하는 버전에서 추가 비용이 없습니다. 앱은 Google Play를 통해 구매 여부를 확인합니다. 구매 당시의 Google Play 계정으로 로그인한 후 앱에서 구매를 복원하세요. 구매를 복원해도 장부 기록은 복구되지 않으며, Android 백업으로는 유료 기능이 활성화되지 않습니다.",
+      "장부에는 20개 통화 중 하나를 선택할 수 있습니다. 통화를 변경해도 기존 금액은 환산되지 않습니다. 가져올 파일의 통화는 장부와 같아야 합니다. 가져오려면 Android용 CycleLedger의 CSV 형식이 필요합니다. AI 접근은 기본적으로 꺼져 있습니다. 호환되는 도우미는 별도로 준비해야 합니다. 타사 서비스와 요금은 구매에 포함되지 않습니다. 접근을 꺼도 이전 작업은 취소되지 않습니다.",
+      "앱에서 이용 권한이 사라진 것을 확인한 경우 구매를 복원해도 이전 AI 접근 권한은 복원되지 않으며 중단된 CSV 작업도 재개되지 않습니다. 필요한 경우 작업을 다시 시작하거나 접근을 다시 허용하세요.",
       "이 약관은 법률에 따라 보장되는 이용자의 권리를 제한하지 않습니다."
     ]
   }
