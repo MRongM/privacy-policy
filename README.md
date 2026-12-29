@@ -2,6 +2,19 @@
 
 Static privacy policies and related legal documents published by MRongM at [privacy-policy.328064.xyz](https://privacy-policy.328064.xyz/).
 
+## Pre-submission check
+
+Before **each** Play review request, including resubmissions and store-only edits, verify both the privacy policy and the disclaimer against the candidate, in-app disclosures, Play listing and Data safety. Keep evidence for each in the release's `compliance/legal-documents.md`. From the app root run `python3 GooglePlayCompass/scripts/google-play/validate-legal.py` immediately before submission. Missing, failed or unverified checks block submission. A pass is not authorization.
+
+Compass calls this read-only site check. To diagnose the public pages separately, for example:
+
+```sh
+python3 scripts/legal-pages.py --review audioloop --package com.mrongm.audioloop \
+  --disclaimer https://privacy-policy.328064.xyz/audioloop/disclaimer/
+```
+
+It compares anonymous HTTP 200 HTML responses with local privacy and disclaimer pages in every published language. An existing disclaimer cannot be skipped. Where no standalone page exists, Compass must verify the recorded `inline` location or `not-required` rationale and supporting evidence. The site check alone does not verify the release, translation quality, in-app behavior or Play Console.
+
 ## Google Play review videos
 
 Host review demos here on **GitHub Pages**, not YouTube. These videos are public evidence for Play review, not store preview videos. Follow the [repository rules](AGENTS.md) before publishing.
