@@ -4,15 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="TaskChime 隐私政策">
-  <title>TaskChime 隐私政策</title>
+  <title>念事（TaskChime）隐私政策</title>
+  <link rel="canonical" href="https://privacy-policy.328064.xyz/taskchime/zh-cn.html">
+  <link rel="alternate" hreflang="x-default" href="https://privacy-policy.328064.xyz/taskchime/">
+  <link rel="alternate" hreflang="en" href="https://privacy-policy.328064.xyz/taskchime/">
+  <link rel="alternate" hreflang="zh-CN" href="https://privacy-policy.328064.xyz/taskchime/zh-cn.html">
+  <link rel="alternate" hreflang="es-419" href="https://privacy-policy.328064.xyz/taskchime/es-419.html">
   <link rel="stylesheet" href="../privacy.css">
 </head>
 <body>
   <div class="shell">
     <header>
       <div class="mark"><span class="prompt">&gt;_</span> MRongM · 隐私文档</div>
-      <h1>TaskChime 隐私政策</h1>
-      <p class="summary">1.1.0 版 · 2026 年 12 月 26 日更新 · <a href="./" hreflang="en">English</a> · <a href="es-419.html" hreflang="es-419">Español</a></p>
+      <h1>念事（TaskChime）隐私政策</h1>
+      <p class="summary">1.2.0 版（4） · <time datetime="2026-12-29">2026 年 12 月 29 日</time>更新 · <code>com.mrongm.taskchime</code></p>
+      <nav aria-label="语言"><a href="./" lang="en" hreflang="en">English</a><a href="zh-cn.html" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a><a href="es-419.html" lang="es-419" hreflang="es-419">Español (Latinoamérica)</a></nav>
     </header>
     <main>
       <h2>数据收集与共享</h2>
@@ -21,9 +27,13 @@
       <p>TaskChime 通过 Android 系统文件选择器导入和导出 CSV（逗号分隔）、SCSV（分号分隔）和 JSON 备份。ICS 日历文件仅支持导入。应用在本机解析所选文件并显示预览，待你确认后保存。应用不会订阅日历或长期保留文件访问授权。备份文件包含每条提醒的 ID、标题、播报内容、日期、时间、重复规则、启用状态、完成状态、强提醒和闹铃开关，不含应用设置、购买信息或内部播报记录。</p>
       <p>导出的文件是明文，任何能访问文件的人都能读取其内容。请选用可信的保存位置。文件服务商可能依据自身政策存储或同步文件。TaskChime 无法删除由服务商管理的副本。</p>
       <h2>可选的 AI 与自动化调用</h2>
-      <p>“允许 AI 连接”默认关闭。开启后，其他应用可以向新建提醒页面发送标题、播报内容、日期、时间和重复规则。此 Intent 不会返回已有提醒。在 Android 16 及以上版本，获得系统授权的助手还可以查询提醒列表，获取 ID、标题、日期、时间、重复规则、启用状态和完成状态。列表不含播报内容。你在新建请求中提供的播报内容可能已由助手接收。</p>
-      <p>在所有支持的 Android 版本上，助手链接都可以打开预览。只有你选择分享后，接收应用才会获得预览中的标题、日期、时间、重复规则、状态和版本引用，不含播报内容。分享接入说明不会发送任何提醒。</p>
-      <p>助手服务商可能依据其隐私政策，在自己的服务器上处理你的指令和返回的数据。新建、改期、完成或删除提醒都需要你在 TaskChime 内确认。你可以随时在设置中关闭后续访问。关闭开关不会删除助手已经处理的数据，请通过相应服务商管理历史记录。TaskChime 不录音。</p>
+      <p><strong>1.2.0 版：</strong>“允许 AI 连接”默认关闭。在设置中开启即授权助手新建、查询、改期、完成和永久删除提醒。新建请求、通过有效版本引用链接发起的更改和 AppFunctions 写入，无需再次确认即可生效。通过链接按标题改期、完成或删除时，必须有且仅有一条完全匹配的提醒，并由你在本机确认。更改对整条提醒生效，包括所有重复次数。</p>
+      <p>在 Android 8 及以上版本，接入说明含可重复使用的私密访问密钥，不含提醒。每次建立连接时仅向可信助手分享一次。请妥善保管接入说明和链接。访问开启期间，持有密钥的人可在你的设备上通过链接发起上述五种操作。新建专用 Android Intent 也需要此密钥，不会返回提醒数据。</p>
+      <p>通过链接查询时，标题、时间安排和状态只在本机的 TaskChime 中显示。列表不含播报内容、提醒 ID、版本引用或密钥，也不会发送给助手或其他应用。你无需转发链接或结果，也无需填写提醒编号或引用。</p>
+      <p>在 Android 16 及以上版本，开启 AI 访问后，获系统授权的助手使用 AppFunctions 时无需链接密钥，可直接收到列表，其中含提醒 ID、标题、日期、时间、重复规则、启用状态和完成状态，不含播报内容或密钥。每次更改成功后，助手会收到操作状态和提醒 ID。你在新建请求中提供的播报内容可能已由助手接收。</p>
+      <p>关闭开关只会暂停访问，密钥仍保留在本机。重新开启沿用原密钥，旧链接可能重新生效，但不会恢复中断的请求。要关闭访问并永久作废原密钥及使用它的所有链接，请选择“撤销连接”。暂停期间也可以撤销。</p>
+      <p><strong>如果你仍在使用 1.1.0 版：</strong>AI 访问为可选功能，每次新建或更改提醒均需在应用内确认。新建专用 Intent 打开填写页面，不会返回提醒。只有你选择分享列表预览后，接收应用才会获得预览中的标题、日期、时间、重复规则、状态和版本引用，不含播报内容。在 Android 16 及以上版本，获授权的助手也能通过 AppFunctions 直接收到上述提醒列表。从这种逐条确认的旧模式升级后，需重新开启 AI 访问。</p>
+      <p>助手服务商可能依据其隐私政策，在自己的服务器上处理接入说明、指令和返回的数据。暂停访问或撤销连接不会删除助手已经处理的数据。请通过相应服务商管理历史记录。TaskChime 不录音。</p>
       <h2>购买与恢复购买</h2>
       <p>以前购买的完整版永久有效，无需订阅、重复购买或补差价。</p>
       <p>提醒免费且不限数量。一次购买即可永久解锁文件导入、导出和 AI 连接器。购买不会自动开启助手访问权限。Google Play 按照 Google 的条款和隐私政策处理付款、购买验证、确认和恢复。购买或恢复时需要连接 Google Play。TaskChime 从 Google Play 接收带签名的购买详情和购买标识，在本机保存已验证的购买凭据，以便离线保留购买权益。应用不索取银行卡信息，也不会把提醒文本发送给 Google Play。</p>
@@ -31,12 +41,13 @@
       <h2>设备功能和权限</h2>
       <p>应用在设备上使用精确闹钟、通知、临时前台播报、闹钟音频路由（<code>MODIFY_AUDIO_SETTINGS</code>）、限时唤醒锁和调度恢复功能。普通权限 <code>VIBRATE</code> 用于在播报开始时短振两次。振动默认开启，可在设置中关闭。振动遵循系统闹钟策略，停止播报时同步停止。</p>
       <p>Android 语音引擎负责安装和管理文字转语音所用的声音。TaskChime 选择与应用语言匹配、已安装的离线语音。语音引擎适用其提供商的隐私政策。</p>
+      <p>附近的人可能听见播报内容；未填写播报内容时，应用会朗读标题。普通提醒的通知可能同时显示标题和播报内容。保存敏感信息前，请检查设备的通知及锁屏显示设置。</p>
       <h2>保留与删除</h2>
       <p>你可以在应用中逐条删除提醒。卸载应用时，Android 会移除应用私有数据。应用已停用自动备份。导出文件、助手历史和 Google Play 交易记录单独保存，请通过各自的服务商管理或删除。</p>
       <h2>联系发布者</h2>
       <p>TaskChime 由 MRongM（Long Jiang）发布。有关隐私的问题请发送至 <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a>。</p>
     </main>
-    <footer><a href="../">返回隐私文档</a></footer>
+    <footer><a href="disclaimer/zh-cn.html" hreflang="zh-Hans">免责声明</a> · <a href="terms/zh-cn.html" hreflang="zh-Hans">用户协议</a> · <a href="../">返回隐私文档</a></footer>
   </div>
 </body>
 </html>

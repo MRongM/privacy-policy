@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="TaskChime privacy policy.">
   <title>TaskChime Privacy Policy</title>
+  <link rel="canonical" href="https://privacy-policy.328064.xyz/taskchime/">
+  <link rel="alternate" hreflang="x-default" href="https://privacy-policy.328064.xyz/taskchime/">
+  <link rel="alternate" hreflang="en" href="https://privacy-policy.328064.xyz/taskchime/">
+  <link rel="alternate" hreflang="zh-CN" href="https://privacy-policy.328064.xyz/taskchime/zh-cn.html">
+  <link rel="alternate" hreflang="es-419" href="https://privacy-policy.328064.xyz/taskchime/es-419.html">
   <link rel="stylesheet" href="../privacy.css">
 </head>
 <body>
@@ -12,7 +17,8 @@
     <header>
       <div class="mark"><span class="prompt">&gt;_</span> MRongM · document registry</div>
       <h1>TaskChime Privacy Policy</h1>
-      <p class="summary">Version 1.1.0 · Updated December 26, 2026 · <a href="zh-cn.html" hreflang="zh-CN">简体中文</a> · <a href="es-419.html" hreflang="es-419">Español</a></p>
+      <p class="summary">Version 1.2.0 (4) · Updated <time datetime="2026-12-29">December 29, 2026</time> · <code>com.mrongm.taskchime</code></p>
+      <nav aria-label="Language"><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="zh-cn.html" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="es-419.html" lang="es-419" hreflang="es-419">Español (Latinoamérica)</a></nav>
     </header>
     <main>
       <h2>Data collection and sharing</h2>
@@ -21,9 +27,13 @@
       <p>TaskChime uses Android's document picker to import and export backups in CSV (comma-separated), SCSV (semicolon-separated) or JSON. ICS calendar files can only be imported. TaskChime parses the selected file on your device and shows a preview before saving. It does not subscribe to a calendar or keep a persistent file grant. Each backup contains each reminder's ID, title, spoken note, date, time, repeat rule, enabled and completed status, and strong reminder and alarm tone settings. It excludes app-wide settings, purchase information and internal delivery history.</p>
       <p>Exports are plain text. The selected storage provider can store or sync the file under its own policy. Anyone with access to the exported file can read it. Choose a trusted location. TaskChime cannot delete copies managed by that provider.</p>
       <h2>Optional AI and automation requests</h2>
-      <p><strong>Allow AI requests</strong> is off by default. When enabled, another app can send a title, note, date, time and repeat rule to a new-reminder screen. This Intent does not return existing reminders. On Android 16 or later an authorized assistant can also request a list of IDs, titles, dates, times, repeat rules and enabled and completed status. The list excludes spoken notes. A note you include in a creation request may already be known to the assistant.</p>
-      <p>On all supported Android versions, assistant links can open a preview. If you choose to share it, the selected app receives the displayed titles, dates, times, repeat rules, statuses and revision references, not spoken notes. Sharing setup instructions sends no reminders.</p>
-      <p>The assistant may process your instructions and returned information on its own servers under its privacy policy. Each creation, rescheduling, completion or deletion requires confirmation in TaskChime. You can disable future access in Settings. Turning the switch off does not remove data previously processed by the assistant. Manage that history with your provider. TaskChime does not record speech.</p>
+      <p><strong>Version 1.2.0:</strong> <strong>Allow AI requests</strong> is off by default. Turning it on in Settings authorizes assistants to create, list, reschedule, complete and permanently delete reminders. Creation, changes using a link with a current revision reference and AppFunctions writes can take effect without further confirmation. A link requesting a change by title requires one exact match and your confirmation on the device. Changes affect the entire reminder, including all repeats.</p>
+      <p>On Android 8 and later, setup instructions contain a reusable private access key, not your reminders. Share them only once per connection and only with a trusted assistant. Keep the instructions and links private. Anyone with the key can request all five operations through links on your device while access is enabled. The create-only Android Intent also requires this key and returns no reminder data.</p>
+      <p>List links show titles, schedules and status only in TaskChime on your device. They do not show spoken notes, IDs, revision references or keys. TaskChime does not send the list to the assistant or another app. You do not need to relay links, results, IDs or references.</p>
+      <p>On Android 16 and later, system-authorized assistants can use AppFunctions without a link key when AI access is enabled. They receive lists directly, including reminder IDs, titles, dates, times, repeat rules, enabled and completed status, but not spoken notes or keys. After each successful change, they receive the status and reminder ID. A note you include in a creation request may already be known to the assistant.</p>
+      <p>Turning the switch off pauses access and keeps the key on your device. Turning it back on reuses that key, so old links can work again. Interrupted requests do not resume. Choose <strong>Revoke connection</strong>, even while paused, to turn off access and permanently invalidate the key and all links that use it.</p>
+      <p><strong>If you still use version 1.1.0:</strong> AI access is optional. TaskChime asks you to confirm each creation or change. The creation Intent opens a form and returns no reminders. If you share a list preview, the app you choose receives the displayed titles, dates, times, repeat rules, statuses and revision references, not spoken notes. On Android 16 and later, authorized assistants can also receive reminder lists directly through AppFunctions as described above. You must enable access again after upgrading from this review-only mode.</p>
+      <p>The assistant provider may process your setup instructions, requests and returned information on its servers under its own privacy policy. Pausing or revoking access does not erase previously shared data. Manage that history with your provider. TaskChime does not record speech.</p>
       <h2>Optional purchase and restoration</h2>
       <p>Existing full-version purchases remain valid. There is no subscription or extra charge for previous buyers.</p>
       <p>Reminders are free and unlimited. One optional purchase permanently unlocks file import, file export and AI connectors. Purchasing does not turn on assistant access. Google Play processes payments, purchase verification, acknowledgement, and restoration under Google's terms and privacy policy. Buying or restoring requires connectivity to Google Play. TaskChime receives signed purchase details and purchase identifiers from Google Play and stores verified purchase evidence locally to retain the entitlement offline. The app does not ask for payment card details or send reminder text to Google Play.</p>
@@ -31,12 +41,13 @@
       <h2>Device capabilities</h2>
       <p>The app uses Android exact alarms, notifications, temporary foreground playback, alarm-output routing (<code>MODIFY_AUDIO_SETTINGS</code>), bounded wake locks and scheduling restoration. The normal <code>VIBRATE</code> permission allows two short pulses when speech starts. Vibration is on by default. Turn it off in Settings. It follows system alarm policies and stops with speech. These capabilities work on the device.</p>
       <p>Text-to-speech voices are installed and managed by the Android speech engine. TaskChime selects an installed offline voice matching the app language. The speech engine provider's own privacy policy applies to that engine.</p>
+      <p>Other people nearby may hear the spoken note or, if it is blank, the title. Standard reminder notifications can show both. Check your device’s notification and lock screen settings before saving sensitive text.</p>
       <h2>Retention and deletion</h2>
       <p>You can delete individual reminders in the app. Android removes app-private data when you uninstall TaskChime. Automatic app backup is disabled. Exported files, assistant histories and Google Play transaction records are independent of this storage. Delete or manage them with their respective providers.</p>
       <h2>Contact</h2>
       <p>TaskChime is published by MRongM (Long Jiang). For privacy questions, email <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a>.</p>
     </main>
-    <footer><a href="../">Back to privacy documents</a></footer>
+    <footer><a href="disclaimer/" hreflang="en">Disclaimer</a> · <a href="terms/" hreflang="en">Terms of use</a> · <a href="../">Back to privacy documents</a></footer>
   </div>
 </body>
 </html>
