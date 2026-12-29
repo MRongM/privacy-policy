@@ -2,6 +2,16 @@
 
 Static privacy policies and related legal documents published by MRongM at [privacy-policy.328064.xyz](https://privacy-policy.328064.xyz/).
 
+## Google Play review videos
+
+Host review demos here on **GitHub Pages**, not YouTube. These videos are public evidence for Play review, not store preview videos. Follow the [repository rules](AGENTS.md) before publishing.
+
+1. Match the app's package and existing policy URL to `docs/<slug>/`. Add only the verified final MP4 as `docs/<slug>/<feature>-<versionCode>.mp4`. Check the picture, audio and metadata for private information. Keep raw captures and logs out of the site.
+2. Use a new filename for a new cut. Keep existing URLs live. A video-only change needs no edits to policy pages or the site index. With permission to publish the video, check the exact diff and wait for Pages to deploy the approved commit.
+3. Open `https://privacy-policy.328064.xyz/<slug>/<feature>-<versionCode>.mp4` while signed out. Check playback, a complete HTTP 200 download with `Content-Type: video/mp4`, and a SHA-256 match with the local file. Give the verified URL to the app's release owner, not a GitHub file viewer URL.
+
+Example: `docs/offline-voice-notes/foreground-transcription-18.mp4` → [Offline Voice Notes · local transcription](https://privacy-policy.328064.xyz/offline-voice-notes/foreground-transcription-18.mp4).
+
 ## Safety notices and terms of use
 
 These are site routes, not deployment receipts. Use the language picker on each page. English is the default. The nine editions are `en`, `zh-Hans`, `zh-Hant`, `es`, `pt-BR`, `fr`, `de`, `ja`, `ko`; TaskChime also has `es-419`. A link marked “English” leads to the English version when the related document has no matching translation.
