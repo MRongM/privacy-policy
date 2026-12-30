@@ -3,7 +3,7 @@
   "name": {
     "en": "CycleLedger"
   },
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "disclaimer": {
     "en": [
       "CycleLedger stores your income and expense records on this device. If access is enabled on a supported Android 16 or later device, system-authorized apps can use AppFunctions to receive financial data directly and add, edit or permanently delete entries without your key or further confirmation in CycleLedger. Data may be processed or kept off this device.",
@@ -12,8 +12,9 @@
       "For assistants that use a key, confirm once to open the Android share panel for setup. The instructions contain your secret key. Check the recipient and conversation. If the assistant cannot invoke CycleLedger, it should report that no call was made. Opening a review does not mean a change was saved.",
       "Check the source and preview before importing a CSV. Share setup only with a trusted assistant. Anyone with the reusable key can submit requests while access is enabled. For keyed requests, check the details and confirm or cancel each addition, edit or permanent deletion.",
       "In 1.2.0, you can choose where to share keyed query results. Turning access off in Settings invalidates the key.",
-      "Only if you have 1.2.1 installed: keyed results appear only in CycleLedger, not in the assistant. Turning access off pauses both methods and cancels pending reviews. Turning it back on reuses the same valid key.",
-      "In 1.2.1, if a key is exposed, select Revoke connection in Settings and confirm, even while paused. This disables both methods and permanently invalidates all links using that key. It cannot undo changes or erase external copies."
+      "Only if you have 1.2.1 / 1.2.2 installed: keyed results appear only in CycleLedger, not in the assistant. Turning access off pauses both methods and cancels pending reviews. Turning it back on reuses the same valid key.",
+      "In 1.2.1 / 1.2.2, if a key is exposed, select Revoke connection in Settings and confirm, even while paused. This disables both methods and permanently invalidates all links using that key. It cannot undo changes or erase external copies.",
+      "In 1.2.2, check the ledger before retrying. An assistant that omits the original request ID may add a duplicate entry."
     ],
     "zh-Hans": [
       "CycleLedger 将收支记录保存在本机。 在支持此功能的 Android 16 及以上版本设备上，开启访问后，获系统授权的应用可通过 AppFunctions 直接接收财务数据、新增、修改或永久删除记录，不需要您的密钥，CycleLedger 也不会逐笔要求确认。数据可能在本机以外被处理或保存。",
@@ -22,8 +23,9 @@
       "为使用密钥的助手进行一次性设置时，确认后才会打开 Android 分享面板。说明包含私密密钥，请核对接收方和对话。助手无法发起调用时，应明确告知未调用账有期。打开确认页不代表变更已保存。",
       "导入 CSV 前请核对来源和预览。请只向可信的助手分享设置说明。开启访问期间，任何持有这把可复用密钥的人都能发起请求。通过密钥请求新增、修改或永久删除记录时，请核对明细，逐笔确认或取消。",
       "在 1.2.0 版中，您可选择将带密钥的查询结果分享给谁。在设置中关闭访问会使密钥失效。",
-      "仅当您安装了 1.2.1 版时：带密钥的请求结果只在 CycleLedger 内显示，不回传给助手。关闭开关仅暂停两种访问方式，并取消待确认的请求。重新开启会沿用仍有效的原密钥。",
-      "在 1.2.1 版中，若密钥泄露，请在设置中选择并确认“撤销连接”，暂停期间也可操作。这会关闭两种访问方式，使使用该密钥的所有链接永久失效，但不能撤销已完成的更改或删除外部副本。"
+      "仅当您安装了 1.2.1 / 1.2.2 版时：带密钥的请求结果只在 CycleLedger 内显示，不回传给助手。关闭开关仅暂停两种访问方式，并取消待确认的请求。重新开启会沿用仍有效的原密钥。",
+      "在 1.2.1 / 1.2.2 版中，若密钥泄露，请在设置中选择并确认“撤销连接”，暂停期间也可操作。这会关闭两种访问方式，使使用该密钥的所有链接永久失效，但不能撤销已完成的更改或删除外部副本。",
+      "使用 1.2.2 版时，请在重试前核对账本。助手未提供原请求编号时，可能重复记账。"
     ],
     "zh-Hant": [
       "CycleLedger 將收支紀錄儲存在這部裝置上。 在支援此功能的 Android 16 以上版本裝置上，開啟存取權後，經系統授權的應用程式可透過 AppFunctions 直接接收財務資料、新增、修改或永久刪除紀錄，不需要您的金鑰，CycleLedger 也不會逐筆要求確認。資料可能在裝置外處理或儲存。",
@@ -32,8 +34,9 @@
       "為使用金鑰的助理進行一次性設定時，確認後才會開啟 Android 分享面板。說明包含私密金鑰，請核對接收者和對話。若助理無法發出請求，應明確告知未呼叫 CycleLedger。開啟確認畫面不代表已儲存變更。",
       "匯入 CSV 前請核對來源和預覽。請只向信任的助理分享設定說明。開啟存取權期間，任何持有這把可重複使用的金鑰的人都能發出要求。使用金鑰要求新增、修改或永久刪除紀錄時，請核對明細，逐筆確認或取消。",
       "在 1.2.0 版中，您可以選擇要將使用金鑰查詢的結果分享給誰。在設定中關閉存取權會使金鑰失效。",
-      "僅在您已安裝 1.2.1 版時適用：使用金鑰發出的要求，結果只會在 CycleLedger 內顯示，不會傳回助理。關閉開關只會暫停兩種存取方式，並取消待確認的要求。重新開啟時會沿用仍有效的原本金鑰。",
-      "在 1.2.1 版中，若金鑰外洩，請在設定中選取並確認「撤銷連線」，暫停期間也能操作。這會關閉兩種存取方式，讓使用該金鑰的所有連結永久失效，但無法復原已完成的變更或刪除外部副本。"
+      "僅在您已安裝 1.2.1 / 1.2.2 版時適用：使用金鑰發出的要求，結果只會在 CycleLedger 內顯示，不會傳回助理。關閉開關只會暫停兩種存取方式，並取消待確認的要求。重新開啟時會沿用仍有效的原本金鑰。",
+      "在 1.2.1 / 1.2.2 版中，若金鑰外洩，請在設定中選取並確認「撤銷連線」，暫停期間也能操作。這會關閉兩種存取方式，讓使用該金鑰的所有連結永久失效，但無法復原已完成的變更或刪除外部副本。",
+      "使用 1.2.2 版時，請在重試前核對帳本。助理未提供原請求編號時，可能重複記帳。"
     ],
     "es": [
       "CycleLedger guarda tus registros de ingresos y gastos en este dispositivo. Si habilitas el acceso en un dispositivo compatible con Android 16 o posterior, las aplicaciones autorizadas por el sistema pueden usar AppFunctions para recibir datos financieros directamente y añadir, modificar o eliminar movimientos de forma permanente sin tu clave ni otra confirmación en CycleLedger. Los datos pueden procesarse o conservarse fuera del dispositivo.",
@@ -42,8 +45,9 @@
       "Al configurar un asistente que usa una clave, el panel para compartir de Android solo se abre tras tu confirmación. Las instrucciones contienen tu clave secreta. Comprueba el destinatario y la conversación. Si el asistente no puede acceder a CycleLedger, debe indicar que no envió la solicitud. Abrir la pantalla de revisión no significa que se hayan guardado los cambios.",
       "Comprueba el origen y la vista previa antes de importar un CSV. Comparte las instrucciones solo con un asistente de confianza. Cualquiera que tenga la clave reutilizable puede enviar solicitudes mientras el acceso esté activo. Para cada solicitud con clave, revisa los detalles y confirma o cancela la adición, la modificación o la eliminación permanente.",
       "En la versión 1.2.0, puedes elegir con quién compartir los resultados de las consultas con clave. Al desactivar el acceso en Ajustes, la clave queda invalidada.",
-      "Solo si tienes instalada la versión 1.2.1: los resultados de las solicitudes con clave solo se muestran en CycleLedger, no se envían al asistente. Desactivar el acceso suspende ambas vías y cancela las solicitudes pendientes de confirmación. Al reactivarlo, se usa la misma clave si sigue siendo válida.",
-      "En la versión 1.2.1, si se filtra la clave, selecciona «Revocar conexión» en Ajustes y confirma, incluso si el acceso está en pausa. Se desactivan ambas vías y todos los enlaces que usan esa clave quedan invalidados para siempre. No se deshacen los cambios ni se borran las copias externas."
+      "Solo si tienes instalada la versión 1.2.1 / 1.2.2: los resultados de las solicitudes con clave solo se muestran en CycleLedger, no se envían al asistente. Desactivar el acceso suspende ambas vías y cancela las solicitudes pendientes de confirmación. Al reactivarlo, se usa la misma clave si sigue siendo válida.",
+      "En la versión 1.2.1 / 1.2.2, si se filtra la clave, selecciona «Revocar conexión» en Ajustes y confirma, incluso si el acceso está en pausa. Se desactivan ambas vías y todos los enlaces que usan esa clave quedan invalidados para siempre. No se deshacen los cambios ni se borran las copias externas.",
+      "En la versión 1.2.2, revisa el registro antes de volver a intentarlo. Si el asistente omite el identificador original de la solicitud, puede duplicar el asiento."
     ],
     "pt-BR": [
       "O CycleLedger salva seus registros de receitas e despesas neste dispositivo. Se você ativar o acesso em um dispositivo compatível com Android 16 ou mais recente, apps autorizados pelo sistema poderão usar o AppFunctions para receber dados financeiros diretamente e adicionar, editar ou excluir lançamentos permanentemente sem sua chave nem outra confirmação no CycleLedger. Os dados podem ser processados ou armazenados fora do dispositivo.",
@@ -52,8 +56,9 @@
       "Ao configurar um assistente que usa uma chave, o painel de compartilhamento do Android só abre após sua confirmação. As instruções contêm sua chave secreta. Confira o destinatário e a conversa. Se não conseguir abrir o CycleLedger, o assistente deve informar que não enviou a solicitação. Abrir a tela de revisão não significa que a alteração foi salva.",
       "Confira a origem e a prévia antes de importar um CSV. Compartilhe as instruções apenas com um assistente de confiança. Qualquer pessoa com a chave reutilizável pode enviar solicitações enquanto o acesso estiver ativo. Nas solicitações com chave, confira os detalhes e confirme ou cancele cada inclusão, edição ou exclusão permanente.",
       "Na versão 1.2.0, você pode escolher com quem compartilhar os resultados das consultas com chave. Desativar o acesso nas configurações invalida a chave.",
-      "Somente se a versão 1.2.1 estiver instalada: os resultados das solicitações com chave aparecem apenas no CycleLedger e não são enviados ao assistente. Desativar o acesso pausa as duas formas de acesso e cancela as solicitações que aguardam confirmação. Ao reativá-lo, a mesma chave é usada se ainda for válida.",
-      "Na versão 1.2.1, se a chave vazar, selecione “Revogar conexão” nas configurações e confirme, mesmo durante a pausa. Isso desativa as duas formas de acesso e invalida permanentemente todos os links que usam essa chave. As alterações feitas não são desfeitas e as cópias externas não são apagadas."
+      "Somente se a versão 1.2.1 / 1.2.2 estiver instalada: os resultados das solicitações com chave aparecem apenas no CycleLedger e não são enviados ao assistente. Desativar o acesso pausa as duas formas de acesso e cancela as solicitações que aguardam confirmação. Ao reativá-lo, a mesma chave é usada se ainda for válida.",
+      "Na versão 1.2.1 / 1.2.2, se a chave vazar, selecione “Revogar conexão” nas configurações e confirme, mesmo durante a pausa. Isso desativa as duas formas de acesso e invalida permanentemente todos os links que usam essa chave. As alterações feitas não são desfeitas e as cópias externas não são apagadas.",
+      "Na versão 1.2.2, confira os lançamentos antes de tentar de novo. Se o assistente omitir o ID original da solicitação, poderá duplicar um lançamento."
     ],
     "fr": [
       "CycleLedger enregistre vos recettes et vos dépenses sur cet appareil. Si vous activez l’accès sur un appareil compatible sous Android 16 ou une version ultérieure, les applications autorisées par le système peuvent utiliser AppFunctions pour recevoir directement des données financières et ajouter, modifier ou supprimer définitivement des opérations sans votre clé ni nouvelle confirmation dans CycleLedger. Les données peuvent être traitées ou conservées hors de l’appareil.",
@@ -62,8 +67,9 @@
       "Lors de la configuration d’un assistant qui utilise une clé, le panneau de partage Android ne s’ouvre qu’après votre confirmation. Les instructions contiennent votre clé secrète. Vérifiez le destinataire et la conversation. Si l’assistant ne peut pas appeler CycleLedger, il doit signaler qu’aucune demande n’a été envoyée. L’ouverture de l’écran de vérification ne signifie pas que la modification a été enregistrée.",
       "Vérifiez la source et l’aperçu avant d’importer un fichier CSV. Ne partagez les instructions qu’avec un assistant de confiance. Toute personne disposant de la clé réutilisable peut envoyer des demandes tant que l’accès est activé. Pour les demandes avec clé, vérifiez les détails et confirmez ou annulez chaque ajout, modification ou suppression définitive.",
       "Dans la version 1.2.0, vous pouvez choisir avec qui partager les résultats des requêtes avec clé. Désactiver l’accès dans les paramètres invalide la clé.",
-      "Uniquement si la version 1.2.1 est installée : les résultats des demandes avec clé ne s’affichent que dans CycleLedger et ne sont pas transmis à l’assistant. Désactiver l’accès suspend les deux modes d’accès et annule les demandes en attente de confirmation. La même clé est réutilisée à la réactivation si elle est toujours valide.",
-      "Dans la version 1.2.1, si la clé est divulguée, choisissez « Révoquer la connexion » dans les paramètres et confirmez, même si l’accès est suspendu. Les deux modes d’accès sont désactivés et tous les liens utilisant cette clé sont définitivement invalidés. Les modifications effectuées ne sont pas annulées et les copies externes ne sont pas effacées."
+      "Uniquement si la version 1.2.1 / 1.2.2 est installée : les résultats des demandes avec clé ne s’affichent que dans CycleLedger et ne sont pas transmis à l’assistant. Désactiver l’accès suspend les deux modes d’accès et annule les demandes en attente de confirmation. La même clé est réutilisée à la réactivation si elle est toujours valide.",
+      "Dans la version 1.2.1 / 1.2.2, si la clé est divulguée, choisissez « Révoquer la connexion » dans les paramètres et confirmez, même si l’accès est suspendu. Les deux modes d’accès sont désactivés et tous les liens utilisant cette clé sont définitivement invalidés. Les modifications effectuées ne sont pas annulées et les copies externes ne sont pas effacées.",
+      "Dans la version 1.2.2, vérifiez les écritures avant de réessayer. Sans l’identifiant initial de la demande, l’assistant risque de créer un doublon."
     ],
     "de": [
       "CycleLedger speichert Ihre Einnahmen und Ausgaben auf diesem Gerät. Wenn Sie den Zugriff auf einem unterstützten Gerät ab Android 16 aktivieren, können vom System autorisierte Apps über AppFunctions Finanzdaten direkt abrufen und Buchungen hinzufügen, ändern oder dauerhaft löschen. Dafür brauchen sie weder Ihren Schlüssel noch eine weitere Bestätigung in CycleLedger. Daten können außerhalb des Geräts verarbeitet oder gespeichert werden.",
@@ -72,8 +78,9 @@
       "Wenn Sie einen Assistenten mit Schlüssel einrichten, öffnet sich das Android-Freigabemenü erst nach Ihrer Bestätigung. Die Anleitung enthält Ihren geheimen Schlüssel. Prüfen Sie Empfänger und Chat. Kann der Assistent CycleLedger nicht aufrufen, soll er melden, dass keine Anfrage gesendet wurde. Das Öffnen der Prüfansicht bedeutet nicht, dass eine Änderung gespeichert wurde.",
       "Prüfen Sie vor dem CSV-Import die Quelle und die Vorschau. Teilen Sie die Anleitung nur mit einem vertrauenswürdigen Assistenten. Bei aktiviertem Zugriff können alle, die den wiederverwendbaren Schlüssel haben, Anfragen stellen. Prüfen Sie bei Anfragen mit Schlüssel die Details. Bestätigen Sie jedes Hinzufügen, Ändern oder endgültige Löschen einzeln oder brechen Sie den Vorgang ab.",
       "In Version 1.2.0 können Sie auswählen, mit wem Sie die Ergebnisse von Abfragen mit Schlüssel teilen. Wenn Sie den Zugriff in den Einstellungen deaktivieren, wird der Schlüssel ungültig.",
-      "Nur wenn Sie Version 1.2.1 installiert haben: Ergebnisse von Anfragen mit Schlüssel werden nur in CycleLedger angezeigt und nicht an den Assistenten zurückgesendet. Das Ausschalten pausiert beide Zugriffswege und verwirft noch nicht bestätigte Anfragen. Beim erneuten Einschalten wird derselbe Schlüssel verwendet, sofern er noch gültig ist.",
-      "Falls der Schlüssel in falsche Hände gerät, wählen Sie in Version 1.2.1 in den Einstellungen „Verbindung widerrufen“ und bestätigen Sie den Widerruf. Das geht auch während einer Pause. Beide Zugriffswege werden deaktiviert und alle Links mit diesem Schlüssel dauerhaft ungültig. Änderungen werden nicht rückgängig gemacht und externe Kopien nicht gelöscht."
+      "Nur wenn Sie Version 1.2.1 / 1.2.2 installiert haben: Ergebnisse von Anfragen mit Schlüssel werden nur in CycleLedger angezeigt und nicht an den Assistenten zurückgesendet. Das Ausschalten pausiert beide Zugriffswege und verwirft noch nicht bestätigte Anfragen. Beim erneuten Einschalten wird derselbe Schlüssel verwendet, sofern er noch gültig ist.",
+      "Falls der Schlüssel in falsche Hände gerät, wählen Sie in Version 1.2.1 / 1.2.2 in den Einstellungen „Verbindung widerrufen“ und bestätigen Sie den Widerruf. Das geht auch während einer Pause. Beide Zugriffswege werden deaktiviert und alle Links mit diesem Schlüssel dauerhaft ungültig. Änderungen werden nicht rückgängig gemacht und externe Kopien nicht gelöscht.",
+      "Prüfen Sie in Version 1.2.2 vor einem erneuten Versuch das Kassenbuch. Ohne die ursprüngliche Anfrage-ID kann der Assistent einen Eintrag doppelt anlegen."
     ],
     "ja": [
       "CycleLedger は収支の記録をこの端末に保存します。 Android 16 以降の対応端末でアクセスをオンにすると、システムが許可したアプリは AppFunctions を通じて財務データを直接取得し、記録を追加、編集、完全に削除できます。アクセスキーは不要で、CycleLedger での再確認もありません。データが端末外で処理または保存されることがあります。",
@@ -82,8 +89,9 @@
       "キーを使うアシスタントの初期設定では、確認後にのみ Android の共有画面が開きます。設定手順には秘密のアクセスキーが含まれます。送信先と会話を確認してください。CycleLedger を呼び出せない場合、アシスタントは呼び出しを行わなかったと明示する必要があります。確認画面が開いても、変更が保存されたわけではありません。",
       "CSV の読み込み前にファイルの出所とプレビューをご確認ください。設定手順は信頼できるアシスタントだけに共有してください。アクセスがオンの間は、繰り返し使えるこのキーを持つ人なら誰でもリクエストを送信できます。キーを使ったリクエストでは、追加、編集、完全な削除のたびに詳細を確認し、承認するかキャンセルしてください。",
       "バージョン 1.2.0 では、キーを使った照会結果の共有先を選べます。設定でアクセスをオフにすると、キーは無効になります。",
-      "バージョン 1.2.1 をインストールしている場合のみ、キーを使ったリクエストの結果は CycleLedger 内だけに表示され、アシスタントには返されません。スイッチをオフにすると、両方のアクセス方法が一時停止し、確認待ちのリクエストは取り消されます。再びオンにすると、元のキーが有効であれば引き続き使われます。",
-      "バージョン 1.2.1 でキーが漏れた場合は、設定で「連携を解除」を選び、解除を確定してください。一時停止中でも解除できます。両方のアクセス方法がオフになり、そのキーを使うリンクはすべて永久に無効になります。完了した変更は元に戻らず、外部のコピーも削除されません。"
+      "バージョン 1.2.1 / 1.2.2 をインストールしている場合のみ、キーを使ったリクエストの結果は CycleLedger 内だけに表示され、アシスタントには返されません。スイッチをオフにすると、両方のアクセス方法が一時停止し、確認待ちのリクエストは取り消されます。再びオンにすると、元のキーが有効であれば引き続き使われます。",
+      "バージョン 1.2.1 / 1.2.2 でキーが漏れた場合は、設定で「連携を解除」を選び、解除を確定してください。一時停止中でも解除できます。両方のアクセス方法がオフになり、そのキーを使うリンクはすべて永久に無効になります。完了した変更は元に戻らず、外部のコピーも削除されません。",
+      "バージョン 1.2.2 では、再試行する前に帳簿を確認してください。アシスタントが元のリクエスト ID を省略すると、同じ取引が二重に記録されることがあります。"
     ],
     "ko": [
       "CycleLedger는 수입과 지출 내역을 이 기기에 저장합니다. Android 16 이상을 실행하는 지원 기기에서 접근을 켜면 시스템이 허용한 앱은 AppFunctions를 통해 금융 데이터를 직접 받고 기록을 추가하거나 수정하거나 영구 삭제할 수 있습니다. 이때 키나 CycleLedger에서의 추가 확인은 필요하지 않습니다. 데이터가 기기 외부에서 처리되거나 보관될 수 있습니다.",
@@ -92,14 +100,15 @@
       "키를 사용하는 도우미를 처음 설정할 때 사용자가 확인해야 Android 공유 화면이 열립니다. 설정 안내에는 비밀 키가 포함되어 있으므로 받는 사람과 대화방을 확인하세요. 도우미가 CycleLedger를 호출할 수 없다면 호출하지 않았다고 알려야 합니다. 확인 화면이 열렸다고 해서 변경 사항이 저장된 것은 아닙니다.",
       "CSV를 가져오기 전에 출처와 미리보기를 확인하세요. 설정 안내는 신뢰할 수 있는 도우미에게만 공유하세요. 접근이 켜져 있는 동안에는 재사용 가능한 이 키를 가진 사람은 누구나 요청을 보낼 수 있습니다. 키를 사용하는 요청은 추가, 수정 또는 영구 삭제할 때마다 세부 정보를 검토한 후 확인하거나 취소하세요.",
       "1.2.0 버전에서는 키를 사용한 조회 결과를 누구와 공유할지 선택할 수 있습니다. 설정에서 접근을 끄면 키가 무효화됩니다.",
-      "1.2.1 버전을 설치한 경우에만 해당합니다. 키를 사용한 요청의 결과는 CycleLedger에만 표시되고 도우미에게 전송되지 않습니다. 스위치를 끄면 두 가지 접근 방식이 모두 일시 중지되고 확인 대기 중인 요청이 취소됩니다. 다시 켜면 기존 키가 유효한 경우 그대로 사용됩니다.",
-      "1.2.1 버전에서 키가 유출된 경우 설정에서 ‘연결 해제’를 선택하고 확인하세요. 일시 중지 중에도 해제할 수 있습니다. 두 가지 접근 방식이 모두 꺼지고 해당 키를 사용하는 모든 링크가 영구적으로 무효화됩니다. 이미 적용된 변경 사항은 취소되지 않으며 외부 사본도 삭제되지 않습니다."
+      "1.2.1 / 1.2.2 버전을 설치한 경우에만 해당합니다. 키를 사용한 요청의 결과는 CycleLedger에만 표시되고 도우미에게 전송되지 않습니다. 스위치를 끄면 두 가지 접근 방식이 모두 일시 중지되고 확인 대기 중인 요청이 취소됩니다. 다시 켜면 기존 키가 유효한 경우 그대로 사용됩니다.",
+      "1.2.1 / 1.2.2 버전에서 키가 유출된 경우 설정에서 ‘연결 해제’를 선택하고 확인하세요. 일시 중지 중에도 해제할 수 있습니다. 두 가지 접근 방식이 모두 꺼지고 해당 키를 사용하는 모든 링크가 영구적으로 무효화됩니다. 이미 적용된 변경 사항은 취소되지 않으며 외부 사본도 삭제되지 않습니다.",
+      "1.2.2 버전에서는 다시 시도하기 전에 장부를 확인하세요. 도우미가 원래 요청 ID를 생략하면 거래가 중복 기록될 수 있습니다."
     ]
   },
   "terms": {
     "en": [
       "In version 1.1.0, the optional lifetime purchase unlocks CSV export. In version 1.2.0, the same purchase also unlocks CSV import and AI connections. All other app features are free.",
-      "If you have 1.2.1 installed, the same purchase covers the same features as in 1.2.0. Keyed results stay in CycleLedger; AppFunctions can return data directly. Pausing keeps the key. Confirming revocation invalidates it. A new keyed connection requires new setup.",
+      "If you have 1.2.1 / 1.2.2 installed, the same purchase covers the same features as in 1.2.0. Keyed results stay in CycleLedger; AppFunctions can return data directly. Pausing keeps the key. Confirming revocation invalidates it. A new keyed connection requires new setup.",
       "MRongM provides CycleLedger for Android. This is not a subscription. Google Play shows the price at checkout. In versions with these features, existing lifetime CSV export owners pay nothing more. The app checks ownership with Google Play. To restore access, use the original Google Play account and select Restore purchase. This does not restore ledger records. An Android backup does not unlock paid features.",
       "Choose one of 20 currencies per ledger. Changing currency does not convert existing amounts. The currency in an import must match the ledger. Import requires the CycleLedger Android CSV format. AI access is off by default. You need a compatible assistant; third-party services and fees are not included. Turning access off does not reverse earlier actions.",
       "If the app detects a loss of access, restoring the purchase will not restore earlier AI permissions or resume a CSV transfer. Start a new transfer or enable access again if needed.",
@@ -107,7 +116,7 @@
     ],
     "zh-Hans": [
       "在 1.1.0 版中，一次购买可永久使用 CSV 导出。在 1.2.0 版中，同一笔购买还可永久使用 CSV 导入和 AI 连接。其他功能免费。",
-      "如果您安装了 1.2.1 版，同一笔购买涵盖的功能与 1.2.0 版相同。带密钥的请求结果只在 CycleLedger 内显示，AppFunctions 仍可直接回传数据。暂停会保留密钥，确认撤销后密钥失效。重新建立密钥连接需重新设置。",
+      "如果您安装了 1.2.1 / 1.2.2 版，同一笔购买涵盖的功能与 1.2.0 版相同。带密钥的请求结果只在 CycleLedger 内显示，AppFunctions 仍可直接回传数据。暂停会保留密钥，确认撤销后密钥失效。重新建立密钥连接需重新设置。",
       "CycleLedger 安卓版由 MRongM 提供，无需订阅。价格以 Google Play 结算页面为准。在支持这些功能的版本中，已购买 CSV 导出永久使用权的用户无需再次付费。应用通过 Google Play 核验权益。如需恢复使用权，请用原 Google Play 账号登录并选择“恢复购买”。恢复购买不能恢复账本记录，Android 备份也不会解锁付费功能。",
       "账本可从 20 种货币中选用一种。变更币种不会换算原有金额。导入文件的币种须与账本一致。导入文件须符合 CycleLedger 安卓版 CSV 格式。AI 访问默认关闭，需自备兼容助手。购买不含第三方服务或相关费用，关闭访问也不会撤销此前的操作。",
       "应用发现权益失效后，恢复购买不会恢复之前的 AI 授权或继续未完成的 CSV 操作。如有需要，请重新操作或再次授权。",
@@ -115,7 +124,7 @@
     ],
     "zh-Hant": [
       "在 1.1.0 版中，一次購買即可永久使用 CSV 匯出功能。在 1.2.0 版中，同一筆購買也可永久使用 CSV 匯入和 AI 連線功能。其他功能免費。",
-      "如果您已安裝 1.2.1 版，同一筆購買涵蓋的功能與 1.2.0 版相同。使用金鑰發出的要求，結果只會在 CycleLedger 內顯示，AppFunctions 仍可直接傳回資料。暫停會保留金鑰，確認撤銷後金鑰即失效。要再次透過金鑰連線，須重新設定。",
+      "如果您已安裝 1.2.1 / 1.2.2 版，同一筆購買涵蓋的功能與 1.2.0 版相同。使用金鑰發出的要求，結果只會在 CycleLedger 內顯示，AppFunctions 仍可直接傳回資料。暫停會保留金鑰，確認撤銷後金鑰即失效。要再次透過金鑰連線，須重新設定。",
       "CycleLedger Android 版由 MRongM 提供，不需訂閱。價格以 Google Play 結帳畫面為準。在支援這些功能的版本中，已購買 CSV 終身匯出功能的使用者無須再次付費。應用程式會透過 Google Play 驗證購買資格。請用原 Google Play 帳戶登入並還原購買項目。還原購買項目無法復原帳本紀錄，Android 備份也不會解鎖付費功能。",
       "每個帳本可從 20 種貨幣中選用一種。變更幣別不會換算原有金額。匯入檔案的幣別須與帳本一致。匯入檔案須符合 CycleLedger Android 版的 CSV 格式。AI 存取權預設為關閉，請自備相容的助理。購買項目不含第三方服務或相關費用。關閉存取權不會復原先前的操作。",
       "應用程式偵測到購買權益失效後，還原購買項目不會恢復先前的 AI 授權，也不會繼續未完成的 CSV 操作。如有需要，請重新操作或再次授權。",
@@ -123,7 +132,7 @@
     ],
     "es": [
       "En la versión 1.1.0, una compra opcional desbloquea de por vida la exportación de CSV. En la versión 1.2.0, la misma compra también desbloquea la importación de CSV y las conexiones con IA. Las demás funciones son gratuitas.",
-      "Si tienes instalada la versión 1.2.1, la misma compra incluye las mismas funciones que en la 1.2.0. Los resultados de las solicitudes con clave permanecen en CycleLedger; AppFunctions puede devolver datos directamente. La clave se conserva al suspender el acceso y queda invalidada al confirmar la revocación. Para volver a conectarte con clave, debes repetir la configuración.",
+      "Si tienes instalada la versión 1.2.1 / 1.2.2, la misma compra incluye las mismas funciones que en la 1.2.0. Los resultados de las solicitudes con clave permanecen en CycleLedger; AppFunctions puede devolver datos directamente. La clave se conserva al suspender el acceso y queda invalidada al confirmar la revocación. Para volver a conectarte con clave, debes repetir la configuración.",
       "MRongM ofrece CycleLedger para Android. No es una suscripción. Google Play muestra el precio al pagar. En las versiones que incluyen estas funciones, quien ya compró la exportación de CSV de por vida no tiene que volver a pagar. La aplicación verifica la compra con Google Play. Para restaurarla, usa la cuenta original de Google Play y restaura la compra en la aplicación. Esto no recupera movimientos. Una copia de seguridad de Android no desbloquea las funciones de pago.",
       "Puedes elegir una de las 20 monedas disponibles para el libro. Cambiarla no convierte los importes. La moneda del archivo debe coincidir con la del libro. Para importar se requiere el formato CSV de CycleLedger para Android. El acceso de IA está desactivado de forma predeterminada. Necesitas un asistente compatible. La compra no cubre servicios ni costes de terceros. Desactivar el acceso no deshace las acciones anteriores.",
       "Si la aplicación detecta que has perdido el acceso, restaurar la compra no restablecerá los permisos de IA anteriores ni reanudará las operaciones con archivos CSV. Si lo necesitas, inicia una nueva operación o vuelve a dar permiso.",
@@ -131,7 +140,7 @@
     ],
     "pt-BR": [
       "Na versão 1.1.0, uma compra opcional libera a exportação de CSV para sempre. Na versão 1.2.0, a mesma compra também libera a importação de CSV e as conexões com IA. As demais funções são gratuitas.",
-      "Se a versão 1.2.1 estiver instalada, a mesma compra inclui os mesmos recursos da versão 1.2.0. Os resultados das solicitações com chave ficam no CycleLedger; o AppFunctions pode retornar dados diretamente. A pausa mantém a chave. Confirmar a revogação a invalida. Uma nova conexão com chave exige uma nova configuração.",
+      "Se a versão 1.2.1 / 1.2.2 estiver instalada, a mesma compra inclui os mesmos recursos da versão 1.2.0. Os resultados das solicitações com chave ficam no CycleLedger; o AppFunctions pode retornar dados diretamente. A pausa mantém a chave. Confirmar a revogação a invalida. Uma nova conexão com chave exige uma nova configuração.",
       "A MRongM oferece o CycleLedger para Android. Não é uma assinatura. O Google Play mostra o preço na finalização da compra. Nas versões com esses recursos, quem já comprou a exportação vitalícia de CSV não paga de novo. O app verifica a compra com o Google Play. Para restaurá-la, use a conta original do Google Play e restaure a compra no app. Isso não recupera lançamentos. O backup do Android não libera recursos pagos.",
       "Escolha uma das 20 moedas disponíveis para o livro. A troca de moeda não converte os valores. A moeda do arquivo importado deve ser a mesma do livro. A importação exige o formato CSV do CycleLedger para Android. O acesso por IA vem desativado. É preciso ter um assistente compatível. A compra não cobre serviços nem tarifas de terceiros. Desativar o acesso não desfaz ações anteriores.",
       "Se o app detectar a perda de acesso, restaurar a compra não reativará as permissões de IA anteriores nem retomará as operações com arquivos CSV. Se necessário, inicie outra operação ou conceda a permissão novamente.",
@@ -139,7 +148,7 @@
     ],
     "fr": [
       "Dans la version 1.1.0, un achat facultatif débloque à vie l’exportation CSV. Dans la version 1.2.0, ce même achat débloque aussi l’importation CSV et les connexions à une IA. Les autres fonctions sont gratuites.",
-      "Si la version 1.2.1 est installée, le même achat couvre les mêmes fonctionnalités que dans la version 1.2.0. Les résultats des demandes avec clé restent dans CycleLedger ; AppFunctions peut renvoyer des données directement. La suspension conserve la clé. La confirmation de la révocation l’invalide. Toute nouvelle connexion avec clé doit être configurée à nouveau.",
+      "Si la version 1.2.1 / 1.2.2 est installée, le même achat couvre les mêmes fonctionnalités que dans la version 1.2.0. Les résultats des demandes avec clé restent dans CycleLedger ; AppFunctions peut renvoyer des données directement. La suspension conserve la clé. La confirmation de la révocation l’invalide. Toute nouvelle connexion avec clé doit être configurée à nouveau.",
       "MRongM propose CycleLedger pour Android. Il ne s’agit pas d’un abonnement. Google Play indique le prix au moment du paiement. Dans les versions intégrant ces fonctions, les personnes ayant déjà acheté l’exportation CSV à vie ne paient rien de plus. L’application vérifie l’achat auprès de Google Play. Pour le restaurer, utilisez le compte Google Play d’origine et restaurez l’achat dans l’application. Cela ne récupère pas vos opérations. Une sauvegarde Android ne débloque pas les fonctions payantes.",
       "Choisissez une devise parmi les 20 proposées pour le registre. Un changement de devise ne convertit pas les montants. La devise du fichier importé doit correspondre à celle du registre. L’importation nécessite le format CSV de CycleLedger pour Android. L’accès par IA est désactivé par défaut. Vous devez disposer d’un assistant compatible. L’achat ne couvre ni les services ni les frais de tiers. Désactiver l’accès n’annule pas les actions précédentes.",
       "Si l’application détecte une perte d’accès, restaurer l’achat ne réactive pas les autorisations d’accès de l’IA et ne relance pas les opérations sur les fichiers CSV. Au besoin, recommencez l’opération ou accordez de nouveau l’autorisation.",
@@ -147,7 +156,7 @@
     ],
     "de": [
       "In Version 1.1.0 schaltet ein optionaler Einmalkauf den CSV-Export dauerhaft frei. In Version 1.2.0 umfasst derselbe Kauf auch den CSV-Import und KI-Verbindungen. Alle anderen Funktionen sind kostenlos.",
-      "Wenn Sie Version 1.2.1 installiert haben, umfasst derselbe Kauf dieselben Funktionen wie in Version 1.2.0. Ergebnisse von Anfragen mit Schlüssel bleiben in CycleLedger. AppFunctions kann Daten direkt zurückgeben. Bei einer Pause bleibt der Schlüssel erhalten. Sobald Sie den Widerruf bestätigen, wird er ungültig. Eine neue Verbindung mit Schlüssel müssen Sie neu einrichten.",
+      "Wenn Sie Version 1.2.1 / 1.2.2 installiert haben, umfasst derselbe Kauf dieselben Funktionen wie in Version 1.2.0. Ergebnisse von Anfragen mit Schlüssel bleiben in CycleLedger. AppFunctions kann Daten direkt zurückgeben. Bei einer Pause bleibt der Schlüssel erhalten. Sobald Sie den Widerruf bestätigen, wird er ungültig. Eine neue Verbindung mit Schlüssel müssen Sie neu einrichten.",
       "MRongM bietet CycleLedger für Android an. Es handelt sich nicht um ein Abo. Der Preis wird beim Kauf in Google Play angezeigt. Wer den CSV-Export bereits dauerhaft erworben hat, zahlt in Versionen mit diesen Funktionen nichts zusätzlich. Die App prüft den Kauf über Google Play. Melden Sie sich mit dem ursprünglichen Google Play-Konto an und stellen Sie den Kauf in der App wieder her. Dadurch werden keine Buchungen wiederhergestellt. Ein Android-Backup schaltet keine kostenpflichtigen Funktionen frei.",
       "Pro Haushaltsbuch ist eine von 20 Währungen wählbar. Beim Wechsel werden Beträge nicht umgerechnet. Die Währung der Importdatei muss mit der des Haushaltsbuchs übereinstimmen. Für den Import ist das CSV-Format von CycleLedger für Android erforderlich. Der KI-Zugriff ist standardmäßig deaktiviert. Sie benötigen einen kompatiblen Assistenten. Dienste und Gebühren Dritter sind nicht enthalten. Das Deaktivieren des Zugriffs macht frühere Aktionen nicht rückgängig.",
       "Wenn die App feststellt, dass die Kaufberechtigung erloschen ist, werden beim Wiederherstellen des Kaufs weder frühere KI-Berechtigungen reaktiviert noch CSV-Vorgänge fortgesetzt. Starten Sie den Vorgang bei Bedarf neu oder erteilen Sie die Berechtigung erneut.",
@@ -155,7 +164,7 @@
     ],
     "ja": [
       "バージョン 1.1.0 では、一度の購入で CSV の書き出しを期限なく利用できます。バージョン 1.2.0 では、同じ購入で CSV の読み込みと AI 連携も利用できます。その他の機能は無料です。",
-      "バージョン 1.2.1 をインストールしている場合も、同じ購入でバージョン 1.2.0 と同じ機能を利用できます。キーを使ったリクエストの結果は CycleLedger 内にとどまりますが、AppFunctions はデータを直接返すことができます。一時停止してもキーは保持され、連携の解除を確定すると無効になります。キーを使って再度連携するには、新たに設定が必要です。",
+      "バージョン 1.2.1 / 1.2.2 をインストールしている場合も、同じ購入でバージョン 1.2.0 と同じ機能を利用できます。キーを使ったリクエストの結果は CycleLedger 内にとどまりますが、AppFunctions はデータを直接返すことができます。一時停止してもキーは保持され、連携の解除を確定すると無効になります。キーを使って再度連携するには、新たに設定が必要です。",
       "Android 版 CycleLedger は MRongM が提供しています。定期購入ではありません。価格は Google Play の購入画面でご確認ください。CSV 書き出しの無期限利用権をすでに購入した方は、これらの機能に対応するバージョンで追加料金はかかりません。購入状況は Google Play で確認されます。購入時の Google Play アカウントでログインし、アプリ内で購入を復元してください。購入を復元しても帳簿の記録は戻りません。Android バックアップでは有料機能は有効になりません。",
       "帳簿には 20 種類の通貨から 1 つを選択できます。通貨を変更しても金額は換算されません。読み込むファイルの通貨は帳簿の通貨と一致する必要があります。読み込みには Android 版 CycleLedger の CSV 形式が必要です。AI のアクセスは初期設定でオフです。対応するアシスタントはご自身でご用意ください。第三者のサービスや料金は購入に含まれません。アクセスをオフにしても以前の操作は取り消されません。",
       "アプリが利用権の失効を確認した場合、購入を復元しても以前の AI への許可は復元されず、途中の CSV 操作も再開されません。必要に応じて、操作をやり直すか、改めてアクセスを許可してください。",
@@ -163,7 +172,7 @@
     ],
     "ko": [
       "1.1.0 버전에서는 한 번 구매하면 CSV 내보내기를 평생 이용할 수 있습니다. 1.2.0 버전에서는 같은 구매로 CSV 가져오기와 AI 연결도 이용할 수 있습니다. 다른 기능은 모두 무료입니다.",
-      "1.2.1 버전을 설치한 경우에도 같은 구매로 1.2.0 버전과 동일한 기능을 이용할 수 있습니다. 키를 사용한 요청의 결과는 CycleLedger에만 표시되지만 AppFunctions는 데이터를 직접 반환할 수 있습니다. 일시 중지하면 키가 유지되고 연결 해제를 확인하면 키가 무효화됩니다. 키로 다시 연결하려면 새로 설정해야 합니다.",
+      "1.2.1 / 1.2.2 버전을 설치한 경우에도 같은 구매로 1.2.0 버전과 동일한 기능을 이용할 수 있습니다. 키를 사용한 요청의 결과는 CycleLedger에만 표시되지만 AppFunctions는 데이터를 직접 반환할 수 있습니다. 일시 중지하면 키가 유지되고 연결 해제를 확인하면 키가 무효화됩니다. 키로 다시 연결하려면 새로 설정해야 합니다.",
       "Android용 CycleLedger는 MRongM이 제공합니다. 구독 상품이 아니며 가격은 Google Play 결제 화면에 표시됩니다. CSV 내보내기 평생 이용권을 이미 구매한 경우 이 기능들을 지원하는 버전에서 추가 비용이 없습니다. 앱은 Google Play를 통해 구매 여부를 확인합니다. 구매 당시의 Google Play 계정으로 로그인한 후 앱에서 구매를 복원하세요. 구매를 복원해도 장부 기록은 복구되지 않으며, Android 백업으로는 유료 기능이 활성화되지 않습니다.",
       "장부에는 20개 통화 중 하나를 선택할 수 있습니다. 통화를 변경해도 기존 금액은 환산되지 않습니다. 가져올 파일의 통화는 장부와 같아야 합니다. 가져오려면 Android용 CycleLedger의 CSV 형식이 필요합니다. AI 접근은 기본적으로 꺼져 있습니다. 호환되는 도우미는 별도로 준비해야 합니다. 타사 서비스와 요금은 구매에 포함되지 않습니다. 접근을 꺼도 이전 작업은 취소되지 않습니다.",
       "앱에서 이용 권한이 사라진 것을 확인한 경우 구매를 복원해도 이전 AI 접근 권한은 복원되지 않으며 중단된 CSV 작업도 재개되지 않습니다. 필요한 경우 작업을 다시 시작하거나 접근을 다시 허용하세요.",

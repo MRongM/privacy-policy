@@ -1,77 +1,91 @@
 {
   "package": "com.mrongm.taskchime",
-  "name": {"en": "TaskChime", "zh-Hans": "念事", "zh-Hant": "念事"},
-  "updated": "2026-12-29",
+  "name": {
+    "en": "TaskChime",
+    "zh-Hans": "念事",
+    "zh-Hant": "念事"
+  },
+  "updated": "2026-12-30",
   "disclaimer": {
     "en": [
       "Reminders can be late or silent. For anything that affects safety, use an independent backup alert.",
       "Check alarm and notification permissions, the alarm volume and the installed offline voice. Test playback on your device. Changing the system alarm volume also affects other alarms.",
       "Without exact alarm access, automatic reminders cannot be scheduled. Power saving can delay them. Playback stops at the ten-minute deadline measured from the scheduled time. TaskChime marks a standard alert as handled before speech starts to avoid duplicates. If the app stops then, you may hear nothing and the alert may not replay.",
-      "Version 1.1.0 asks you to confirm every AI change. In 1.2.0, once you enable AI access, an assistant can create reminders without asking again. It can also change or permanently delete them without another prompt using links that refer to the current revision or authorized AppFunctions. A link requesting a change by title requires one exact match and your confirmation. Changes affect all repeats.",
-      "Share setup instructions only with a trusted assistant. In 1.2.0, the instructions and command links contain a reusable key. Pausing keeps it. If exposed, revoke the connection in Settings to invalidate the key and old links. Check results in TaskChime and keep a separate copy of important reminders."
+      "A new installation of 1.2.1 starts in English. Check that an offline voice matches the app language. If Android blocks the playback service from starting, TaskChime may retry once within the original ten-minute window. You may still miss the reminder.",
+      "Version 1.1.0 asks you to confirm every AI change. In 1.2.0 / 1.2.1, once you enable AI access, an assistant can create reminders without asking again. It can also change or permanently delete them without another prompt using links that refer to the current revision or authorized AppFunctions. A link requesting a change by title requires one exact match and your confirmation. Changes affect all repeats.",
+      "Share setup instructions only with a trusted assistant. In 1.2.0 / 1.2.1, the instructions and command links contain a reusable key. Pausing keeps it. If exposed, revoke the connection in Settings to invalidate the key and old links. Check results in TaskChime and keep a separate copy of important reminders."
     ],
     "zh-Hans": [
       "提醒可能延迟或没有声音。涉及人身安全的事项，请另设独立提醒。",
       "请核对闹钟和通知权限、闹钟音量及已安装的离线语音，并在设备上试听。调整系统闹钟音量也会影响其他闹钟。",
       "没有精确闹钟权限，应用就无法安排自动提醒。省电设置可能导致延迟。播报最迟在预定时间的 10 分钟后结束。为避免重复触发，应用会在播报前将本次普通提醒记为已处理。如果此时应用中断，你可能听不到声音，应用也可能不会重播。",
-      "1.1.0 版的 AI 更改需要逐条确认。1.2.0 版开启 AI 访问后，助手可直接新建提醒，也可通过有效版本引用链接或获授权的 AppFunctions 直接更改甚至永久删除提醒。链接按标题更改时，需有唯一完全匹配的提醒，并由你在本机确认。更改会影响所有重复次数。",
-      "接入说明只分享给可信的助手。1.2.0 版的接入说明和指令链接都含可重复使用的密钥。暂停访问会保留密钥。如有泄露，请在设置中撤销连接，使密钥及旧链接失效。请在念事中核对结果，并另行备份重要提醒。"
+      "全新安装 1.2.1 版时默认使用英语，请确认已安装与应用语言匹配的离线语音。如果 Android 阻止播放服务启动，念事可能在原定的十分钟内延后重试一次，仍可能漏报。",
+      "1.1.0 版的 AI 更改需要逐条确认。1.2.0 / 1.2.1 版开启 AI 访问后，助手可直接新建提醒，也可通过有效版本引用链接或获授权的 AppFunctions 直接更改甚至永久删除提醒。链接按标题更改时，需有唯一完全匹配的提醒，并由你在本机确认。更改会影响所有重复次数。",
+      "接入说明只分享给可信的助手。1.2.0 / 1.2.1 版的接入说明和指令链接都含可重复使用的密钥。暂停访问会保留密钥。如有泄露，请在设置中撤销连接，使密钥及旧链接失效。请在念事中核对结果，并另行备份重要提醒。"
     ],
     "zh-Hant": [
       "提醒可能延遲或沒有聲音。涉及人身安全的事項，請另外設定獨立的提醒。",
       "請確認鬧鐘與通知權限、鬧鐘音量及已安裝的離線語音，並在裝置上試聽。調整系統鬧鐘音量也會影響其他鬧鐘。",
       "沒有精確鬧鐘權限，應用程式就無法排定自動提醒。省電設定可能導致延遲。朗讀最晚會在預定時間的 10 分鐘後結束。為避免重複觸發，應用程式會在朗讀前將這次一般提醒標記為已處理。若此時應用程式中斷，你可能聽不到聲音，也不一定會重新播放。",
-      "1.1.0 版的 AI 變更需要逐筆確認。1.2.0 版啟用 AI 存取後，助理可直接新增提醒，也能透過含有效版本參照的連結或經授權的 AppFunctions 直接變更甚至永久刪除提醒。透過連結依標題變更時，必須只有一筆完全相符的提醒，並由你在裝置上確認。變更會影響所有重複項目。",
-      "設定說明只分享給信任的助理。1.2.0 版的設定說明和指令連結都含有可重複使用的金鑰。暫停存取會保留金鑰。如有外洩，請在設定中撤銷連線，讓金鑰和舊連結失效。請在念事中核對結果，並另行備份重要提醒。"
+      "全新安裝 1.2.1 版時預設使用英語，請確認已安裝符合應用程式語言的離線語音。如果 Android 阻止播放服務啟動，念事可能在原定的十分鐘內延後重試一次，仍可能漏掉提醒。",
+      "1.1.0 版的 AI 變更需要逐筆確認。1.2.0 / 1.2.1 版啟用 AI 存取後，助理可直接新增提醒，也能透過含有效版本參照的連結或經授權的 AppFunctions 直接變更甚至永久刪除提醒。透過連結依標題變更時，必須只有一筆完全相符的提醒，並由你在裝置上確認。變更會影響所有重複項目。",
+      "設定說明只分享給信任的助理。1.2.0 / 1.2.1 版的設定說明和指令連結都含有可重複使用的金鑰。暫停存取會保留金鑰。如有外洩，請在設定中撤銷連線，讓金鑰和舊連結失效。請在念事中核對結果，並另行備份重要提醒。"
     ],
     "es": [
       "Los recordatorios pueden llegar tarde o no sonar. Para asuntos que afecten a la seguridad, configura un aviso independiente de respaldo.",
       "Comprueba los permisos de alarmas y notificaciones, el volumen de las alarmas y la voz sin conexión instalada. Prueba la reproducción en el dispositivo. Cambiar el volumen de las alarmas del sistema también afecta a otras alarmas.",
       "Sin permiso para programar alarmas exactas, la aplicación no puede programar avisos automáticos. El ahorro de batería puede retrasarlos. La reproducción termina como máximo 10 minutos después de la hora prevista. Para evitar duplicados, la aplicación marca cada aviso normal como procesado antes de leerlo. Si se detiene en ese momento, puede que no oigas el aviso ni se vuelva a reproducir.",
-      "La versión 1.1.0 pide confirmación para cada cambio de la IA. En la 1.2.0, si activas el acceso de la IA, el asistente puede crear recordatorios sin pedirte otra confirmación. También puede modificarlos o eliminarlos definitivamente de ese modo mediante enlaces con una referencia de versión vigente o mediante AppFunctions con autorización. Un cambio por título mediante un enlace exige una única coincidencia exacta y tu confirmación. Los cambios afectan a todas las repeticiones.",
-      "Comparte las instrucciones de configuración solo con un asistente de confianza. En la versión 1.2.0, las instrucciones y los enlaces de comandos incluyen una clave reutilizable. Al pausar el acceso se conserva la clave. Si se divulga, revoca la conexión en los ajustes para invalidar la clave y los enlaces anteriores. Comprueba el resultado en TaskChime y guarda una copia aparte de los recordatorios importantes."
+      "Al instalar la versión 1.2.1 por primera vez, la aplicación se inicia en inglés. Comprueba que haya una voz sin conexión en el idioma de la aplicación. Si Android impide iniciar el servicio de reproducción, TaskChime puede volver a intentarlo una vez dentro de los diez minutos originales. Aun así, podrías no oír el aviso.",
+      "La versión 1.1.0 pide confirmación para cada cambio de la IA. En la 1.2.0 / 1.2.1, si activas el acceso de la IA, el asistente puede crear recordatorios sin pedirte otra confirmación. También puede modificarlos o eliminarlos definitivamente de ese modo mediante enlaces con una referencia de versión vigente o mediante AppFunctions con autorización. Un cambio por título mediante un enlace exige una única coincidencia exacta y tu confirmación. Los cambios afectan a todas las repeticiones.",
+      "Comparte las instrucciones de configuración solo con un asistente de confianza. En la versión 1.2.0 / 1.2.1, las instrucciones y los enlaces de comandos incluyen una clave reutilizable. Al pausar el acceso se conserva la clave. Si se divulga, revoca la conexión en los ajustes para invalidar la clave y los enlaces anteriores. Comprueba el resultado en TaskChime y guarda una copia aparte de los recordatorios importantes."
     ],
     "es-419": [
       "Los recordatorios pueden retrasarse o no sonar. Si está en juego tu seguridad, programa otra alerta por separado.",
       "Revisa los permisos de alarmas y notificaciones, el volumen de las alarmas y la voz sin conexión instalada. Prueba el audio en tu dispositivo. Si cambias el volumen de las alarmas del sistema, también se verán afectadas las demás alarmas.",
       "Sin permiso para usar alarmas exactas, la app no puede programar avisos automáticos. El ahorro de batería puede retrasarlos. La lectura termina a más tardar 10 minutos después de la hora programada. Para evitar duplicados, la app marca cada aviso normal como procesado antes de leerlo. Si la app se detiene en ese momento, es posible que no escuches el aviso y que no vuelva a reproducirse.",
-      "La versión 1.1.0 te pide confirmar cada cambio de la IA. En la 1.2.0, si habilitas el acceso de la IA, el asistente puede crear recordatorios sin otra confirmación. También puede modificarlos o borrarlos definitivamente sin volver a preguntarte si usa enlaces con una referencia de versión vigente o tiene autorización para usar AppFunctions. Si un enlace solicita un cambio por título, debe haber una sola coincidencia exacta y debes confirmarlo. Los cambios afectan a todas las repeticiones.",
-      "Comparte las instrucciones de configuración solo con un asistente de confianza. En la versión 1.2.0, las instrucciones y los enlaces de comandos incluyen una clave reutilizable. Si pausas el acceso, se conserva la clave. Si se filtra, revoca la conexión en Configuración para invalidar la clave y los enlaces anteriores. Revisa el resultado en TaskChime y guarda una copia aparte de los recordatorios importantes."
+      "Al instalar la versión 1.2.1 por primera vez, el idioma inicial es el inglés. Revisa que tengas una voz sin conexión en el idioma de la app. Si Android bloquea el inicio del servicio de reproducción, TaskChime puede volver a intentarlo una vez dentro de los diez minutos originales. Es posible que aun así no escuches el aviso.",
+      "La versión 1.1.0 te pide confirmar cada cambio de la IA. En la 1.2.0 / 1.2.1, si habilitas el acceso de la IA, el asistente puede crear recordatorios sin otra confirmación. También puede modificarlos o borrarlos definitivamente sin volver a preguntarte si usa enlaces con una referencia de versión vigente o tiene autorización para usar AppFunctions. Si un enlace solicita un cambio por título, debe haber una sola coincidencia exacta y debes confirmarlo. Los cambios afectan a todas las repeticiones.",
+      "Comparte las instrucciones de configuración solo con un asistente de confianza. En la versión 1.2.0 / 1.2.1, las instrucciones y los enlaces de comandos incluyen una clave reutilizable. Si pausas el acceso, se conserva la clave. Si se filtra, revoca la conexión en Configuración para invalidar la clave y los enlaces anteriores. Revisa el resultado en TaskChime y guarda una copia aparte de los recordatorios importantes."
     ],
     "pt-BR": [
       "Os lembretes podem atrasar ou não tocar. Se a sua segurança estiver em jogo, configure um alerta de reserva independente.",
       "Confira as permissões de alarmes e notificações, o volume dos alarmes e a voz offline instalada. Teste a reprodução no aparelho. Mudar o volume dos alarmes do sistema também afeta outros alarmes.",
       "Sem permissão para usar alarmes exatos, o app não consegue agendar avisos automáticos. A economia de bateria pode atrasá-los. A leitura termina no máximo 10 minutos após o horário marcado. Para evitar duplicidade, o app marca cada aviso padrão como processado antes da leitura. Se o app parar nesse momento, talvez você não ouça o aviso e ele não toque de novo.",
-      "A versão 1.1.0 pede confirmação para cada alteração feita pela IA. Na 1.2.0, ao ativar o acesso da IA, você permite que o assistente crie lembretes sem nova confirmação. Ele também pode alterá-los ou excluí-los permanentemente sem perguntar de novo por meio de links com uma referência de versão atual ou com autorização para usar AppFunctions. Uma alteração por título via link exige uma única correspondência exata e sua confirmação. As alterações afetam todas as repetições.",
-      "Compartilhe as instruções de configuração apenas com um assistente de confiança. Na versão 1.2.0, as instruções e os links de comando contêm uma chave reutilizável. Pausar o acesso mantém a chave. Se ela vazar, revogue a conexão nas configurações para invalidar a chave e os links antigos. Confira o resultado no TaskChime e guarde uma cópia dos lembretes importantes em outro local."
+      "Na primeira instalação da versão 1.2.1, o app inicia em inglês. Confira se há uma voz offline para o idioma do app. Se o Android impedir o início do serviço de reprodução, o TaskChime poderá tentar de novo uma vez dentro do prazo original de dez minutos. Mesmo assim, o lembrete pode não tocar.",
+      "A versão 1.1.0 pede confirmação para cada alteração feita pela IA. Na 1.2.0 / 1.2.1, ao ativar o acesso da IA, você permite que o assistente crie lembretes sem nova confirmação. Ele também pode alterá-los ou excluí-los permanentemente sem perguntar de novo por meio de links com uma referência de versão atual ou com autorização para usar AppFunctions. Uma alteração por título via link exige uma única correspondência exata e sua confirmação. As alterações afetam todas as repetições.",
+      "Compartilhe as instruções de configuração apenas com um assistente de confiança. Na versão 1.2.0 / 1.2.1, as instruções e os links de comando contêm uma chave reutilizável. Pausar o acesso mantém a chave. Se ela vazar, revogue a conexão nas configurações para invalidar a chave e os links antigos. Confira o resultado no TaskChime e guarde uma cópia dos lembretes importantes em outro local."
     ],
     "fr": [
       "Les rappels peuvent être tardifs ou silencieux. Si votre sécurité en dépend, prévoyez une autre alerte indépendante.",
       "Vérifiez les autorisations des alarmes et notifications, le volume des alarmes et la voix hors ligne installée. Testez la lecture sur votre appareil. Modifier le volume des alarmes du système affecte aussi les autres alarmes.",
       "Sans autorisation de programmer des alarmes exactes, l’application ne peut pas planifier d’alertes automatiques. Le mode économie d’énergie peut les retarder. La lecture s’arrête au plus tard 10 minutes après l’heure prévue. Pour éviter les doublons, l’application marque chaque alerte standard comme traitée avant la lecture. Si elle s’arrête à ce moment-là, vous risquez de ne rien entendre et l’alerte peut ne pas être rejouée.",
-      "La version 1.1.0 demande confirmation à chaque modification par l’IA. Dans la version 1.2.0, si vous activez l’accès de l’IA, l’assistant peut créer des rappels sans nouvelle confirmation. Il peut aussi les modifier ou les supprimer définitivement sans vous redemander votre accord via un lien qui référence la version actuelle ou via AppFunctions s’il y est autorisé. Une modification demandée par titre via un lien exige une seule correspondance exacte et votre confirmation. Les changements concernent toutes les répétitions.",
-      "Ne partagez les instructions de configuration qu’avec un assistant de confiance. Dans la version 1.2.0, ces instructions et les liens de commande contiennent une clé réutilisable. La mise en pause conserve cette clé. En cas de divulgation, révoquez la connexion dans les paramètres pour invalider la clé et les anciens liens. Vérifiez le résultat dans TaskChime et gardez une copie séparée des rappels importants."
+      "Lors d’une nouvelle installation de la version 1.2.1, la langue initiale est l’anglais. Vérifiez qu’une voix hors connexion est disponible dans la langue de l’application. Si Android bloque le démarrage du service de lecture, TaskChime peut faire un seul nouvel essai dans le délai initial de dix minutes. Vous risquez malgré tout de manquer le rappel.",
+      "La version 1.1.0 demande confirmation à chaque modification par l’IA. Dans la version 1.2.0 / 1.2.1, si vous activez l’accès de l’IA, l’assistant peut créer des rappels sans nouvelle confirmation. Il peut aussi les modifier ou les supprimer définitivement sans vous redemander votre accord via un lien qui référence la version actuelle ou via AppFunctions s’il y est autorisé. Une modification demandée par titre via un lien exige une seule correspondance exacte et votre confirmation. Les changements concernent toutes les répétitions.",
+      "Ne partagez les instructions de configuration qu’avec un assistant de confiance. Dans la version 1.2.0 / 1.2.1, ces instructions et les liens de commande contiennent une clé réutilisable. La mise en pause conserve cette clé. En cas de divulgation, révoquez la connexion dans les paramètres pour invalider la clé et les anciens liens. Vérifiez le résultat dans TaskChime et gardez une copie séparée des rappels importants."
     ],
     "de": [
       "Erinnerungen können verspätet oder ohne Ton ankommen. Richten Sie für sicherheitsrelevante Termine einen zweiten, unabhängigen Alarm ein.",
       "Prüfen Sie die Berechtigungen für Alarme und Benachrichtigungen, die Weckerlautstärke und die installierte Offline-Stimme. Testen Sie die Wiedergabe auf Ihrem Gerät. Wenn Sie die Weckerlautstärke des Systems ändern, wirkt sich das auch auf andere Wecker aus.",
       "Ohne die Berechtigung für exakte Alarme kann die App keine automatischen Erinnerungen planen. Der Energiesparmodus kann sie verzögern. Die Wiedergabe endet spätestens 10 Minuten nach dem geplanten Zeitpunkt. Um doppelte Auslösungen zu vermeiden, markiert die App eine normale Benachrichtigung vor dem Vorlesen als verarbeitet. Wird die App dann beendet, hören Sie möglicherweise nichts und die Wiedergabe wird unter Umständen nicht wiederholt.",
-      "In Version 1.1.0 bestätigen Sie jede KI-Änderung. Wenn Sie in Version 1.2.0 den KI-Zugriff aktivieren, kann ein Assistent ohne weitere Bestätigung Erinnerungen erstellen. Über Links mit Verweis auf die aktuelle Fassung oder mit Berechtigung für AppFunctions kann er sie auch ohne Rückfrage ändern oder endgültig löschen. Eine Änderung per Link anhand des Titels erfordert genau einen exakten Treffer und Ihre Bestätigung. Änderungen gelten für alle Wiederholungen.",
-      "Geben Sie die Einrichtungsanleitung nur an einen vertrauenswürdigen Assistenten weiter. In Version 1.2.0 enthalten die Anleitung und die Befehlslinks einen wiederverwendbaren Schlüssel. Beim Pausieren bleibt er erhalten. Gelangt er in falsche Hände, widerrufen Sie die Verbindung in den Einstellungen, um den Schlüssel und alte Links ungültig zu machen. Prüfen Sie das Ergebnis in TaskChime und sichern Sie wichtige Erinnerungen separat."
+      "Bei einer Neuinstallation von Version 1.2.1 ist Englisch voreingestellt. Prüfen Sie, ob eine Offline-Stimme für die App-Sprache installiert ist. Wenn Android den Start des Wiedergabedienstes blockiert, kann TaskChime innerhalb der ursprünglichen zehn Minuten einen weiteren Versuch unternehmen. Die Erinnerung kann trotzdem ausbleiben.",
+      "In Version 1.1.0 bestätigen Sie jede KI-Änderung. Wenn Sie in Version 1.2.0 / 1.2.1 den KI-Zugriff aktivieren, kann ein Assistent ohne weitere Bestätigung Erinnerungen erstellen. Über Links mit Verweis auf die aktuelle Fassung oder mit Berechtigung für AppFunctions kann er sie auch ohne Rückfrage ändern oder endgültig löschen. Eine Änderung per Link anhand des Titels erfordert genau einen exakten Treffer und Ihre Bestätigung. Änderungen gelten für alle Wiederholungen.",
+      "Geben Sie die Einrichtungsanleitung nur an einen vertrauenswürdigen Assistenten weiter. In Version 1.2.0 / 1.2.1 enthalten die Anleitung und die Befehlslinks einen wiederverwendbaren Schlüssel. Beim Pausieren bleibt er erhalten. Gelangt er in falsche Hände, widerrufen Sie die Verbindung in den Einstellungen, um den Schlüssel und alte Links ungültig zu machen. Prüfen Sie das Ergebnis in TaskChime und sichern Sie wichtige Erinnerungen separat."
     ],
     "ja": [
       "リマインダーが遅れたり、音が鳴らなかったりする場合があります。安全に関わる予定には、別の方法でも通知を設定してください。",
       "アラームと通知の権限、アラーム音量、インストール済みのオフライン音声を確認し、端末で試聴してください。システムのアラーム音量を変更すると、他のアラームにも影響します。",
       "正確なアラームの権限がないと、自動通知を設定できません。省電力設定で通知が遅れる場合があります。読み上げは遅くとも予定時刻の 10 分後に終了します。重複を防ぐため、通常のリマインダーは読み上げ前にその回の通知を処理済みにします。その時点でアプリが終了すると、音声が流れず、再生もやり直されないことがあります。",
-      "バージョン 1.1.0 では、AI による変更のたびに確認が必要です。1.2.0 では AI のアクセスを有効にすると、アシスタントは再確認なしでリマインダーを作成できます。最新の版を指定するリンクや許可された AppFunctions を使うと、再確認なしで変更や完全な削除もできます。リンクでタイトルを指定して変更するには、完全に一致する項目が 1 件だけあり、利用者が確認する必要があります。変更はすべての繰り返しに適用されます。",
-      "設定手順は信頼できるアシスタントにのみ共有してください。1.2.0 の設定手順と操作用リンクには再利用可能なキーが含まれます。アクセスを一時停止してもキーは残ります。漏えいした場合は、設定で接続を取り消し、キーと以前のリンクを無効にしてください。結果は TaskChime で確認し、重要なリマインダーは別途保存してください。"
+      "1.2.1 を新規インストールした場合、初期言語は英語です。アプリの言語に合うオフライン音声があるか確認してください。Android が再生サービスの起動を制限した場合、TaskChime は予定時刻から 10 分以内に一度だけ再試行することがあります。それでも通知音声が流れない場合があります。",
+      "バージョン 1.1.0 では、AI による変更のたびに確認が必要です。1.2.0 / 1.2.1 では AI のアクセスを有効にすると、アシスタントは再確認なしでリマインダーを作成できます。最新の版を指定するリンクや許可された AppFunctions を使うと、再確認なしで変更や完全な削除もできます。リンクでタイトルを指定して変更するには、完全に一致する項目が 1 件だけあり、利用者が確認する必要があります。変更はすべての繰り返しに適用されます。",
+      "設定手順は信頼できるアシスタントにのみ共有してください。1.2.0 / 1.2.1 の設定手順と操作用リンクには再利用可能なキーが含まれます。アクセスを一時停止してもキーは残ります。漏えいした場合は、設定で接続を取り消し、キーと以前のリンクを無効にしてください。結果は TaskChime で確認し、重要なリマインダーは別途保存してください。"
     ],
     "ko": [
       "알림이 늦거나 소리가 나지 않을 수 있습니다. 안전과 관련된 일정에는 별도의 수단으로도 알림을 설정하세요.",
       "알람 및 알림 권한, 알람 음량, 설치된 오프라인 음성을 확인하고 기기에서 미리 들어 보세요. 시스템 알람 음량을 변경하면 다른 알람에도 영향을 줍니다.",
       "정확한 알람 권한이 없으면 자동 알림을 예약할 수 없습니다. 절전 모드에서는 알림이 늦어질 수 있습니다. 읽어 주기는 늦어도 예정 시각에서 10분이 지나면 끝납니다. 중복을 방지하기 위해 일반 알림은 읽기 전에 해당 회차를 처리한 것으로 기록합니다. 이때 앱이 종료되면 소리가 나지 않고 다시 재생되지 않을 수도 있습니다.",
-      "1.1.0 버전에서는 AI가 변경할 때마다 확인이 필요합니다. 1.2.0 버전에서 AI 액세스를 허용하면 어시스턴트가 다시 묻지 않고 알림을 만들 수 있습니다. 최신 버전을 참조하는 링크나 허가된 AppFunctions를 통해 추가 확인 없이 알림을 변경하거나 영구 삭제할 수도 있습니다. 링크에서 제목으로 변경을 요청하면 정확히 일치하는 알림이 하나만 있어야 하며 사용자가 확인해야 합니다. 변경 사항은 모든 반복 일정에 적용됩니다.",
-      "설정 안내는 신뢰하는 어시스턴트에게만 공유하세요. 1.2.0 버전의 설정 안내와 명령 링크에는 재사용할 수 있는 키가 포함되어 있습니다. 액세스를 일시중지해도 키는 유지됩니다. 키가 노출되면 설정에서 연결을 해제하여 키와 이전 링크를 무효화하세요. TaskChime에서 결과를 확인하고 중요한 알림은 별도로 보관하세요."
+      "1.2.1 버전을 새로 설치하면 기본 언어는 영어입니다. 앱 언어에 맞는 오프라인 음성이 설치되어 있는지 확인하세요. Android에서 재생 서비스 시작을 차단하면 TaskChime이 원래 예정 시각부터 10분 이내에 한 번 더 시도할 수 있습니다. 그래도 알림이 들리지 않을 수 있습니다.",
+      "1.1.0 버전에서는 AI가 변경할 때마다 확인이 필요합니다. 1.2.0 / 1.2.1 버전에서 AI 액세스를 허용하면 어시스턴트가 다시 묻지 않고 알림을 만들 수 있습니다. 최신 버전을 참조하는 링크나 허가된 AppFunctions를 통해 추가 확인 없이 알림을 변경하거나 영구 삭제할 수도 있습니다. 링크에서 제목으로 변경을 요청하면 정확히 일치하는 알림이 하나만 있어야 하며 사용자가 확인해야 합니다. 변경 사항은 모든 반복 일정에 적용됩니다.",
+      "설정 안내는 신뢰하는 어시스턴트에게만 공유하세요. 1.2.0 / 1.2.1 버전의 설정 안내와 명령 링크에는 재사용할 수 있는 키가 포함되어 있습니다. 액세스를 일시중지해도 키는 유지됩니다. 키가 노출되면 설정에서 연결을 해제하여 키와 이전 링크를 무효화하세요. TaskChime에서 결과를 확인하고 중요한 알림은 별도로 보관하세요."
     ]
   },
   "terms": {

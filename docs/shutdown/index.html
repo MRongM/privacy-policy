@@ -3,9 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="One-tap Shutdown · Privacy policy · MRongM · 2026-10-28" />
-    <title>One-tap Shutdown · Privacy policy</title>
+    <meta name="description" content="Power Menu (One-tap Shutdown) · Privacy policy · MRongM · 2026-12-30" />
+    <title>Power Menu (One-tap Shutdown) · Privacy policy</title>
     <link rel="canonical" href="https://privacy-policy.328064.xyz/shutdown/" />
+    <link rel="alternate" hreflang="x-default" href="https://privacy-policy.328064.xyz/shutdown/" />
     <link rel="alternate" hreflang="en" href="https://privacy-policy.328064.xyz/shutdown/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://privacy-policy.328064.xyz/shutdown/zh-cn.html" />
     <link rel="stylesheet" href="../privacy.css" />
@@ -15,37 +16,48 @@
     <a class="skip-link" href="#policy">Skip to policy</a>
     <div class="shell">
       <header>
-        <div class="mark"><span class="power-mark" aria-hidden="true">⏻</span> One-tap Shutdown · MRongM</div>
+        <div class="mark"><span class="power-mark" aria-hidden="true">⏻</span> Power Menu (One-tap Shutdown) · MRongM</div>
         <h1>Privacy policy</h1>
-        <p class="summary">A local Android utility for shutdown and restart. No app account, advertising, analytics, or app-operated server receives your personal data.</p>
+        <p class="summary">Power Menu opens Android’s power menu. You choose whether to shut down or restart. The optional AI connector can open the menu, but cannot choose for you. Advanced restart requires separate privileges and confirmation.</p>
         <nav aria-label="Policy language">
           <a href="./" aria-current="page">English</a>
           <a href="zh-cn.html" lang="zh-Hans">简体中文</a>
         </nav>
       </header>
       <main id="policy">
-        <p class="meta"><strong>Effective date and last updated:</strong> 2026-10-28 · <strong>Developer:</strong> MRongM</p>
+        <p class="meta"><strong>Last updated:</strong> 2026-12-30 · <strong>Developer:</strong> MRongM</p>
 
         <section>
           <h2>1. Scope and app behavior</h2>
-          <p>This policy applies to <strong>One-tap Shutdown</strong>, also named <strong>一键关机</strong> in Simplified Chinese, published by <strong>MRongM</strong>, with Android package <code>com.mrongm.shutdown</code>. It describes the app’s behavior, local technical information, and the separate processing involved when you use external websites or contact the developer.</p>
+          <p>This policy applies to <strong>Power Menu (One-tap Shutdown)</strong>, also named <strong>电源菜单（一键关机）</strong> in Simplified Chinese, published by <strong>MRongM</strong>, with Android package <code>com.mrongm.shutdown</code>. It describes the app’s behavior, local technical information, and the separate processing involved when you use external websites or contact the developer.</p>
           <p>In version 1.1 and earlier, the app provides shutdown and restart controls. After you authorize it through Shizuku and explicitly choose a power action, the app executes that action immediately through a local service. Your phone’s existing power button and system power menu remain usable.</p>
         </section>
 
         <section>
-          <h2>Power Menu 1.2 and accessibility</h2>
-          <p>Starting with version 1.2, Power Menu opens the Android system power menu only when you request it; you choose whether to shut down or restart in that menu. It uses an accessibility service that receives window-change events but ignores them, does not read screen content, and does not collect, store, transmit, or share personal data. The app presents an explanation and asks for your consent before opening accessibility settings. You can disable the service in those settings.</p>
+          <h2>Accessibility and service reconnection</h2>
+          <p>Starting with 1.2, the standard power menu uses Android’s accessibility service. The app explains its purpose and asks for your consent before directing you to setup. You can decline. Only you can enable or disable the service in Android settings. The app saves your acknowledgment locally and checks whether its own service is enabled and connected.</p>
+          <p>The service opens the system power menu on request. It ignores window state events, cannot retrieve window content and does not store or send those events. It does not choose a power action or grant privileges. You can dismiss the menu without selecting anything.</p>
+          <p><strong>In 1.3.1, Android may reconnect an already enabled service after a restart, even before the first unlock.</strong> Reconnection does not grant access, read preferences or connector keys, open the menu or repeat a past request. Timing depends on the device. If you request the menu while the service is reconnecting, try again when it is ready.</p>
         </section>
 
         <section>
           <h2>2. Data access, collection, and sharing</h2>
-          <p>The app does not collect, upload, sell, or share personal data through its app functions. It has no app accounts, advertisements, in-app purchases, analytics SDKs, remote crash reporting, or app-operated backend database. It does not access contacts, photos, messages, device location, or advertising identifiers.</p>
+          <p>Power Menu 1.3.1 does not request Internet access or upload your data to MRongM. It has no app accounts, advertising, analytics SDKs, remote crash reporting or developer-operated backend. It does not access contacts, photos, messages, location or advertising identifiers. If you enable an assistant or use an external service, that provider may receive information as described below.</p>
           <p>Version 1.1 and earlier does not request Internet, storage, or accessibility permissions. It checks whether the specific Shizuku package <code>moe.shizuku.privileged.api</code> is installed and reads local authorization and service connection status. This targeted package query is not a scan, collection, or upload of your installed-app inventory.</p>
-          <p>One-tap Shutdown is a paid app distributed through Google Play. Google Play processes the store purchase under its own terms and privacy practices. The app itself does not receive your payment-card number or payment details and has no in-app purchase or payment SDK.</p>
+          <p>Power Menu is a paid app distributed through Google Play. Google Play processes the store purchase under its own terms and privacy practices. The app itself does not receive your payment-card number or payment details and has no in-app purchases, subscriptions or payment SDK.</p>
+        </section>
+
+        <section>
+          <h2>Optional AI connector</h2>
+          <p>The connector is off by default. Each time you enable it, the app creates a new private access key and a separate session identifier in local storage. If you share setup instructions, the recipient receives links containing the reusable key. <strong>Anyone with one link can make all four requests while the connector is on:</strong> open accessibility settings, open the power menu, request shutdown or request restart. Power Menu does not ask you to approve each request. Do not post the links, forward them or open them in a browser.</p>
+          <p>On supported devices running Android 16 or later, system-authorized assistants can also make these requests through AppFunctions without a link key. They receive a one-time action to bring the request to the foreground, not the device status or the result of a power operation. A shutdown or restart request opens the standard menu or its setup. You must still grant any required permission and select the power action in Android.</p>
+          <p>Share setup only with an assistant you trust. The assistant handles any voice input and conversation outside Power Menu. Its provider may process or keep your requests, instructions and key on its servers under its own privacy policy.</p>
+          <p><strong>Turn the connector off to revoke access.</strong> This disables both methods and invalidates the old key, links and unused foreground actions. Turning it on again creates a different key. It does not change the assistant’s separate system permissions. Turning it off cannot dismiss an already opened menu or erase copies held by others. Manage those copies with the recipient.</p>
         </section>
 
         <section>
           <h2>3. Local authorization and power commands</h2>
+          <p><strong>Advanced restart.</strong> The standard power menu does not require root or Shizuku. On versions offering advanced restart, the app can check local privilege and service status and send a fixed request to reboot into Recovery or Bootloader. This requires separate authorization through root or Shizuku. You can cancel before confirming. Once confirmed, the request is sent immediately and the device may restart without another prompt. The AI connector cannot use this feature. Revoke privileges in your root manager or Shizuku. Each tool manages its own authorization records and data.</p>
           <p>Purchasing the app does not grant Android or Shizuku permissions and does not install or activate Shizuku. For version 1.1 and earlier, you still need to complete the separate Shizuku installation, activation, and authorization steps.</p>
           <p>In version 1.1 and earlier, Shizuku is a separate app that you install and activate. Shizuku authorization grants privileged local execution as root or Android shell. This app’s implementation uses that capability only for fixed shutdown and restart actions and does not access your contacts, photos, or location. The service checks that it runs as root (UID 0) or Android shell (UID 2000), then executes the fixed shutdown or restart command you selected. The app does not offer arbitrary user-entered commands.</p>
           <p>In version 1.1 and earlier, on a device without root, Shizuku must be activated again after each device boot, using a computer with ADB or the phone’s wireless debugging feature. Once activation succeeds, the USB connection can be disconnected. Rooted devices can start Shizuku using root. Activation, debugging, and Shizuku’s own permissions are controlled by Android and Shizuku.</p>
@@ -54,7 +66,8 @@
         <section>
           <h2>4. Local information, retention, and deletion</h2>
           <p>Technical status, the selected power operation, service UID, and error details may appear in local Android diagnostic logs or app error messages. The app does not send these diagnostics to a server or maintain a separate user database. Android manages system-log access, retention, and clearing. Your app-language preference is saved by Android; the app does not upload it.</p>
-          <p>You can disable the version 1.2 accessibility service in Android settings, or revoke an older version’s authorization in Shizuku. Uninstalling the app removes its app-local state under Android’s normal app-removal behavior. Android manages system-held preferences and diagnostics. Uninstalling this app does not uninstall Shizuku, revoke permissions granted to other apps, or delete information already held by independent services.</p>
+          <p>The app keeps its acknowledgment and language initialization settings locally until you clear app storage or uninstall. It removes the active connector key and session when you turn the connector off. In 1.3.1, Android app backup is disabled. Clearing storage or uninstalling normally removes app-local data; it does not remove independent services or their records.</p>
+          <p>Turn off accessibility for Power Menu in Android settings and manage root or Shizuku permissions separately. Switching off the AI connector does not turn off accessibility or revoke these privileges.</p>
           <p>There is no app account or server-side app personal database to delete. For deletion requests concerning support emails, see section 7.</p>
         </section>
 
@@ -67,6 +80,7 @@
 
         <section>
           <h2>6. Security</h2>
+          <p>Save your work before a power action. If the power button is broken, check that you can turn the device back on or leave the selected restart mode. See <a href="disclaimer/" hreflang="en">shutdown and restart risks</a>. If a connector link is exposed, turn off the connector immediately. Never include private links in support messages.</p>
           <p>In version 1.1 and earlier, power actions remain on your device and require Shizuku authorization. Because these actions can immediately shut down or restart the phone, use them only when you intend to do so, and keep Android and Shizuku updated. Local diagnostic information is subject to Android’s protections. No device or software environment can be guaranteed absolutely secure.</p>
         </section>
 
@@ -81,7 +95,7 @@
           <p>This policy may be updated if the app’s behavior or applicable requirements change. The date at the top identifies this revision. Material changes will be reflected in this policy and the app or store listing when required.</p>
         </section>
       </main>
-      <footer>One-tap Shutdown · Privacy policy · MRongM</footer>
+      <footer>Power Menu (One-tap Shutdown) · Privacy policy · MRongM</footer>
     </div>
   </body>
 </html>

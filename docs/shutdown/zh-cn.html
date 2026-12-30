@@ -3,9 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="一键关机 · 隐私政策 · MRongM · 2026-10-28" />
-    <title>一键关机 · 隐私政策</title>
+    <meta name="description" content="电源菜单（一键关机）· 隐私政策 · MRongM · 2026-12-30" />
+    <title>电源菜单（一键关机）· 隐私政策</title>
     <link rel="canonical" href="https://privacy-policy.328064.xyz/shutdown/zh-cn.html" />
+    <link rel="alternate" hreflang="x-default" href="https://privacy-policy.328064.xyz/shutdown/" />
     <link rel="alternate" hreflang="en" href="https://privacy-policy.328064.xyz/shutdown/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://privacy-policy.328064.xyz/shutdown/zh-cn.html" />
     <link rel="stylesheet" href="../privacy.css" />
@@ -15,37 +16,48 @@
     <a class="skip-link" href="#policy">跳至政策正文</a>
     <div class="shell">
       <header>
-        <div class="mark"><span class="power-mark" aria-hidden="true">⏻</span> 一键关机 · MRongM</div>
+        <div class="mark"><span class="power-mark" aria-hidden="true">⏻</span> 电源菜单（一键关机）· MRongM</div>
         <h1>隐私政策</h1>
-        <p class="summary">在 Android 设备本地执行关机与重启的工具。无应用账号、广告或分析功能，也无接收个人数据的应用服务端。</p>
+        <p class="summary">电源菜单可打开 Android 系统电源菜单，由您选择是否关机或重启。可选的 AI 连接器能打开菜单，但不能替您选择。高级重启需单独授权并确认。</p>
         <nav aria-label="政策语言">
           <a href="./" lang="en">English</a>
           <a href="zh-cn.html" aria-current="page">简体中文</a>
         </nav>
       </header>
       <main id="policy">
-        <p class="meta"><strong>生效及最后更新日期:</strong> 2026-10-28 · <strong>开发者:</strong> MRongM</p>
+        <p class="meta"><strong>更新日期：</strong> 2026-12-30 · <strong>开发者：</strong> MRongM</p>
 
         <section>
           <h2>1. 适用范围与应用用途</h2>
-          <p>本政策适用于由 <strong>MRongM</strong> 发布的 <strong>一键关机 / One-tap Shutdown</strong> Android 应用，软件包名为 <code>com.mrongm.shutdown</code>。本政策说明应用行为、本地技术信息，以及使用外部网站或联系开发者时产生的独立信息处理。</p>
+          <p>本政策适用于由 <strong>MRongM</strong> 发布的 <strong>电源菜单（一键关机）/ Power Menu (One-tap Shutdown)</strong> Android 应用，软件包名为 <code>com.mrongm.shutdown</code>。本政策说明应用行为、本地技术信息，以及使用外部网站或联系开发者时产生的独立信息处理。</p>
           <p>1.1 及更早版本提供关机和重启按钮。只有在您通过 Shizuku 授权本应用并明确选择电源操作后，应用才会通过本地服务立即执行对应操作。手机原有电源键和系统电源菜单仍可正常使用。</p>
         </section>
 
         <section>
-          <h2>电源菜单 1.2 与无障碍服务</h2>
-          <p>从 1.2 版本起，电源菜单仅在您主动操作时打开 Android 系统电源菜单，由您在系统菜单中选择关机或重启。应用使用无障碍服务，该服务会收到窗口变化事件但会忽略它们，不读取屏幕内容，也不收集、存储、传输或分享个人数据。应用会在打开无障碍设置前展示说明并征求您的同意；您可以在系统设置中关闭该服务。</p>
+          <h2>无障碍服务与重连</h2>
+          <p>从 1.2 版起，常规电源菜单使用 Android 无障碍服务。引导您前往设置前，应用会说明用途并征求您的同意，您可以拒绝。只有您本人能在 Android 设置中启用或关闭此服务。应用在本机保存您已同意说明的记录，并检查本应用的服务是否已启用、已连接。</p>
+          <p>服务按请求打开系统电源菜单，忽略窗口状态变化事件，无法获取窗口内容，也不保存或发送这些事件。服务不会选择电源操作或授予权限。您可以直接退出菜单，不执行任何操作。</p>
+          <p><strong>在 1.3.1 版中，设备重启后，Android 可能在首次解锁前重新连接已启用的服务。</strong>重连不等于授权。重连时，服务不会读取偏好或连接器密钥、打开菜单或补执行之前的请求。重连时间因设备而异。如果在重连过程中请求打开菜单，请在连接就绪后重新发起。</p>
         </section>
 
         <section>
           <h2>2. 数据访问、收集与分享</h2>
-          <p>本应用的应用功能不收集、上传、出售或分享个人数据。应用没有账号、广告、应用内购买、分析 SDK、远程崩溃上报或应用后台数据库，不访问联系人、照片、短信、设备位置或广告标识符。</p>
+          <p>电源菜单 1.3.1 版不申请联网权限，不向 MRongM 上传您的数据。应用没有自建账号、广告、分析 SDK、远程崩溃上报或开发者运营的后台服务，不访问联系人、照片、短信、位置或广告标识符。如果您启用助手或使用外部服务，相关提供方可能会收到信息，详见下文。</p>
           <p>1.1 及更早版本不请求网络、存储或无障碍权限。应用只检查指定的 Shizuku 软件包 <code>moe.shizuku.privileged.api</code> 是否已安装，并读取本地授权与服务连接状态。这种精确软件包查询不等于扫描、收集或上传已安装应用清单。</p>
-          <p>一键关机是通过 Google Play 提供的付费应用。商店购买由 Google Play 按其自身条款与隐私实践处理；本应用本身不会收到您的银行卡号或支付详情，也没有应用内购买或支付 SDK。</p>
+          <p>电源菜单是通过 Google Play 提供的付费应用。商店购买由 Google Play 按其自身条款与隐私实践处理；本应用本身不会收到您的银行卡号或支付详情，也没有应用内购买、订阅或支付 SDK。</p>
+        </section>
+
+        <section>
+          <h2>可选的 AI 连接器</h2>
+          <p>连接器默认关闭。每次开启时，应用都会在本机生成并保存新的私密访问密钥和独立的会话标识。如果您分享接入说明，接收方将获得含有可重复使用密钥的链接。<strong>开启期间，持有任意一条链接的人都能发起全部四项请求：</strong>打开无障碍设置、打开电源菜单、请求关机或请求重启。应用不会逐次向您确认。请勿公开、转发这些链接或在浏览器中打开。</p>
+          <p>在支持此功能的 Android 16 及以上版本设备上，经系统授权的助手还可以通过 AppFunctions 发起同样的请求，无需链接密钥。助手收到的是一次性打开前台界面的操作，不会收到设备状态或电源操作结果。请求关机或重启只会打开常规电源菜单或引导设置。所需的系统授权及电源操作选择仍须由您本人在 Android 中完成。</p>
+          <p>请只向可信的助手分享接入说明。语音输入和对话由助手在本应用之外处理。助手提供方可能依据其隐私政策在服务器上处理或保留您的请求、接入说明和密钥。</p>
+          <p><strong>关闭连接器即可撤销访问。</strong>两种方式都会停用，旧密钥、旧链接和尚未使用的前台操作都会失效。重新开启会生成不同的密钥，不会更改系统单独授予助手的权限。关闭连接器无法关闭已经打开的菜单，也不能删除其他人保存的副本。请联系接收方管理这些副本。</p>
         </section>
 
         <section>
           <h2>3. 本地授权与电源命令</h2>
+          <p><strong>高级重启。</strong>常规电源菜单无需 Root 或 Shizuku。在提供高级重启功能的版本中，应用可检查本机权限和服务状态，并发送固定的重启请求以进入 Recovery（恢复模式）或 Bootloader（引导加载程序模式）。这需要通过 Root 或 Shizuku 单独授权。确认前可以取消；确认后会立即发送请求，设备可能不再询问就重启。AI 连接器不能使用此功能。您可以在 Root 管理器或 Shizuku 中撤销权限。这些工具自行管理其授权记录和数据。</p>
           <p>购买本应用不会授予 Android 或 Shizuku 权限，也不会安装或激活 Shizuku。使用 1.1 及更早版本时，您仍需单独完成 Shizuku 的安装、激活与授权步骤。</p>
           <p>在 1.1 及更早版本中，Shizuku 是您另行安装和激活的应用。Shizuku 授权提供以 root 或 Android shell 身份进行特权本地执行的能力。本应用的实现仅将该能力用于固定的关机和重启操作，不访问您的联系人、照片或位置。服务验证自身以 root（UID 0）或 Android shell（UID 2000）身份运行后，执行您选择的固定关机或重启命令。本应用不提供任意用户输入命令功能。</p>
           <p>使用 1.1 及更早版本时，非 root 设备每次开机后都需要通过电脑 ADB 或手机无线调试重新激活 Shizuku；激活成功后可断开 USB 连接。已 root 的设备可使用 root 启动 Shizuku。激活、调试与 Shizuku 自身权限由 Android 和 Shizuku 管理。</p>
@@ -54,7 +66,8 @@
         <section>
           <h2>4. 本地信息、留存与删除</h2>
           <p>技术状态、选定的电源操作、服务 UID 和错误详情可能出现在 Android 本地诊断日志或应用错误提示中。本应用不将这些诊断信息发送到服务器，也不建立独立的用户数据库。系统日志的访问、留存和清理由 Android 管理。应用语言偏好由 Android 保存，本应用不会上传该偏好。</p>
-          <p>您可以在 Android 设置中关闭 1.2 版本的无障碍服务，或在 Shizuku 中撤销旧版本的授权。卸载应用会按 Android 通常的应用移除行为清理应用自身的本地状态；系统保存的偏好和诊断信息由 Android 管理。卸载本应用不会卸载 Shizuku、撤销其他应用获得的权限，或删除独立服务已保存的信息。</p>
+          <p>应用在本机保存您已同意无障碍说明的记录和语言初始化设置，直到您清除应用存储空间或卸载应用。关闭连接器会移除当前密钥和会话。1.3.1 版已禁用 Android 应用备份。清除存储空间或卸载应用通常会移除本应用的本地数据，不会移除其他服务或其记录。</p>
+          <p>请在 Android 设置中关闭本应用的无障碍服务，并单独管理 Root 或 Shizuku 授权。关闭 AI 连接器不会关闭无障碍服务，也不会撤销这些特权。</p>
           <p>本应用没有可删除的账号或服务端个人数据库。支持邮件的删除请求请参阅第 7 节。</p>
         </section>
 
@@ -67,6 +80,7 @@
 
         <section>
           <h2>6. 安全</h2>
+          <p>操作前请先保存工作。如果电源键损坏，请确认您能重新开机或退出所选重启模式。详见<a href="disclaimer/zh-cn.html" hreflang="zh-Hans">关机和重启风险提示</a>。如果连接器链接泄露，请立即关闭连接器。请勿在支持邮件中附上私密链接。</p>
           <p>1.1 及更早版本的电源操作在设备本地执行，并且需要 Shizuku 授权。由于操作可立即关机或重启，请仅在确有意图时使用，并及时更新 Android 和 Shizuku。本地诊断信息受 Android 的保护机制约束。任何设备或软件环境都无法保证绝对安全。</p>
         </section>
 
@@ -81,7 +95,7 @@
           <p>如果应用行为或适用要求发生变化，本政策可能更新。页面顶部日期标识本次修订；重要变更会按要求反映在本政策以及应用或应用商店页面中。</p>
         </section>
       </main>
-      <footer>一键关机 · 隐私政策 · MRongM</footer>
+      <footer>电源菜单（一键关机）· 隐私政策 · MRongM</footer>
     </div>
   </body>
 </html>

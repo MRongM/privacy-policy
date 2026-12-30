@@ -24,7 +24,7 @@
       <header>
         <div class="mark">Power Menu (One-tap Shutdown) · MRongM</div>
         <h1>Disclaimer</h1>
-        <p class="summary">Updated: <time datetime="2026-12-27">2026-12-27</time> · <code>com.mrongm.shutdown</code></p>
+        <p class="summary">Updated: <time datetime="2026-12-30">2026-12-30</time> · <code>com.mrongm.shutdown</code></p>
         <nav aria-label="Language">
           <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
           <a href="zh-cn.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
@@ -40,8 +40,10 @@
       <main>
         <p class="meta"><strong>Save your work before shutting down or restarting. Unsaved changes may be lost.</strong></p>
         <p>The app can’t turn your phone back on. If the power button is broken, make sure you have another way to turn the phone on before shutting it down. In the standard Android power menu, you choose whether to shut down or restart. In version 1.1 and earlier, once you’ve granted access through Shizuku, tapping either button in the app starts the action immediately, without asking again.</p>
-        <p>If your version offers advanced restart, first check how to exit Recovery or Bootloader on your device, especially if any buttons are broken. Once you’ve granted access via root or Shizuku, confirming your choice immediately restarts the phone in the selected mode.</p>
-        <p>If your version offers an AI connector, share the setup instructions only with an assistant you trust. They contain a private link. The assistant can open the power menu, but you still have to choose shut down or restart yourself in Android.</p>
+        <p>Before using advanced restart, check that your device supports the selected mode and learn how to exit Recovery or Bootloader, especially if any buttons are broken. With root or Shizuku access, confirming can restart the device immediately. If unsure, cancel.</p>
+        <p>Only you can enable the accessibility service in Android settings. It opens the system menu without reading screen content. In 1.3.1, Android may reconnect an enabled service before the first unlock after a restart. This does not open the menu or repeat a request. If the service is reconnecting, try again when it is ready.</p>
+        <p>The optional AI connector is off by default. Share setup only with a trusted assistant. Each private link contains a reusable key. Anyone with it, or a system-authorized assistant using AppFunctions, can open accessibility setup or the power menu without another prompt in the app. They cannot grant permission, select a power action or use advanced restart.</p>
+        <p>If a link is exposed, turn off the connector. This revokes access and invalidates old links and unused foreground actions. Turning it back on creates a new key. It does not erase copies held by others or disable accessibility, root or Shizuku. Manage those permissions separately.</p>
       </main>
       <footer>
         <p><a href="../" hreflang="en">Privacy policy</a></p>

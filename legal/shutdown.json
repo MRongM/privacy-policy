@@ -5,61 +5,79 @@
     "zh-Hans": "电源菜单（一键关机）",
     "zh-Hant": "電源選單（一鍵關機）"
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "disclaimer": {
     "en": [
       "Save your work before shutting down or restarting. Unsaved changes may be lost.",
       "The app can’t turn your phone back on. If the power button is broken, make sure you have another way to turn the phone on before shutting it down. In the standard Android power menu, you choose whether to shut down or restart. In version 1.1 and earlier, once you’ve granted access through Shizuku, tapping either button in the app starts the action immediately, without asking again.",
-      "If your version offers advanced restart, first check how to exit Recovery or Bootloader on your device, especially if any buttons are broken. Once you’ve granted access via root or Shizuku, confirming your choice immediately restarts the phone in the selected mode.",
-      "If your version offers an AI connector, share the setup instructions only with an assistant you trust. They contain a private link. The assistant can open the power menu, but you still have to choose shut down or restart yourself in Android."
+      "Before using advanced restart, check that your device supports the selected mode and learn how to exit Recovery or Bootloader, especially if any buttons are broken. With root or Shizuku access, confirming can restart the device immediately. If unsure, cancel.",
+      "Only you can enable the accessibility service in Android settings. It opens the system menu without reading screen content. In 1.3.1, Android may reconnect an enabled service before the first unlock after a restart. This does not open the menu or repeat a request. If the service is reconnecting, try again when it is ready.",
+      "The optional AI connector is off by default. Share setup only with a trusted assistant. Each private link contains a reusable key. Anyone with it, or a system-authorized assistant using AppFunctions, can open accessibility setup or the power menu without another prompt in the app. They cannot grant permission, select a power action or use advanced restart.",
+      "If a link is exposed, turn off the connector. This revokes access and invalidates old links and unused foreground actions. Turning it back on creates a new key. It does not erase copies held by others or disable accessibility, root or Shizuku. Manage those permissions separately."
     ],
     "zh-Hans": [
       "关机或重启可能导致未保存的内容丢失。请先保存正在处理的内容。",
       "本应用无法让已关机的手机开机。如果电源键损坏，关机前请确认有其他方法能重新开机。使用常规电源菜单时，由你在 Android 系统菜单中选择关机或重启。使用 1.1 及更早版本时，授予 Shizuku 权限后，点按应用内的关机或重启按钮就会立即执行，不会再次确认。",
-      "如果你的版本提供高级重启，请先查清这台设备如何退出 Recovery（恢复模式）或 Bootloader（引导加载程序模式），尤其是在实体按键损坏的情况下。通过 Root 或 Shizuku 授权后，一旦确认，手机就会立即重启进入所选模式。",
-      "如果你的版本提供 AI 连接器，连接说明中含有私密链接，请只分享给你信任的助手。助手可以打开电源菜单，但最终仍需你本人在 Android 系统中选择关机或重启。"
+      "使用高级重启前，请先确认设备支持所选模式，并了解如何退出 Recovery（恢复模式）或 Bootloader（引导加载程序模式），尤其是在实体按键损坏的情况下。通过 Root 或 Shizuku 授权后，一旦确认，设备可能立即重启。没有把握请取消。",
+      "无障碍服务须由你在 Android 设置中启用。该服务用于打开系统菜单，不读取屏幕内容。使用 1.3.1 版时，设备重启后，Android 可能在首次解锁前重新连接已启用的服务。重连不会打开菜单或重复之前的请求。如果服务正在重连，请等连接就绪后重新发起请求。",
+      "可选的 AI 连接器默认关闭。请只向可信的助手分享接入说明，每条私密链接都含有可重复使用的密钥。持有密钥的人或经系统授权使用 AppFunctions 的助手均可打开无障碍设置或电源菜单，应用不会逐次确认。他们不能替你授权、选择电源操作或使用高级重启。",
+      "如果链接泄露，请关闭连接器以撤销访问。旧链接和未使用的前台操作随即失效，重新开启会生成新密钥。关闭连接器不会删除其他人保留的副本，也不会关闭无障碍服务或撤销 Root、Shizuku 授权。请单独管理这些权限。"
     ],
     "zh-Hant": [
       "關機或重新啟動可能會遺失尚未儲存的內容。請先儲存手邊的工作。",
       "本應用程式無法讓已關機的手機開機。如果電源鍵損壞，關機前請確認有其他方法能重新開機。使用一般電源選單時，由你在 Android 系統選單中選擇關機或重新啟動。使用 1.1 或更早的版本時，透過 Shizuku 授權後，輕觸應用程式內的關機或重新啟動按鈕就會立即執行，不會再次要求確認。",
-      "如果你的版本提供進階重新啟動功能，請先確認這部裝置如何離開 Recovery（復原模式）或 Bootloader（開機載入程式模式），尤其是實體按鍵損壞時。透過 Root 或 Shizuku 授權後，一旦確認，手機就會立即重新啟動並進入所選模式。",
-      "如果你的版本提供 AI 連接器，連線說明中含有私人連結，請只分享給你信任的助理。助理可以開啟電源選單，但最後仍須由你本人在 Android 系統中選擇關機或重新啟動。"
+      "使用進階重新啟動功能前，請先確認裝置支援所選模式，並了解如何離開 Recovery（復原模式）或 Bootloader（開機載入程式模式），尤其是實體按鍵損壞時。透過 Root 或 Shizuku 授權後，一旦確認，裝置可能立即重新啟動。沒有把握時請取消。",
+      "無障礙服務必須由你在 Android 設定中啟用。這項服務用來開啟系統選單，不會讀取螢幕內容。使用 1.3.1 版時，裝置重新啟動後，Android 可能在首次解鎖前重新連上已啟用的服務。重新連線不會開啟選單或重複先前的要求。若服務正在重新連線，請等連線就緒後再試一次。",
+      "選用的 AI 連接器預設為關閉。請只與信任的助理分享設定說明，每個私人連結都含有可重複使用的金鑰。持有金鑰的人，或經系統授權使用 AppFunctions 的助理，都能直接開啟無障礙設定或電源選單，應用程式不會逐一要求確認。他們不能代你授權、選擇電源操作或使用進階重新啟動功能。",
+      "若連結外洩，請關閉連接器以撤銷存取權。舊連結和未使用的前景操作隨即失效，重新開啟時會產生新金鑰。關閉連接器不會刪除他人保留的副本，也不會關閉無障礙服務或撤銷 Root、Shizuku 授權。請分別管理這些權限。"
     ],
     "es": [
       "Guarda tu trabajo antes de apagar o reiniciar el teléfono. Podrías perder los cambios que no hayas guardado.",
       "La aplicación no puede volver a encender el teléfono. Si el botón de encendido no funciona, asegúrate de tener otra forma de encenderlo antes de apagarlo. En el menú de encendido de Android, tú eliges si apagar o reiniciar el teléfono. En la versión 1.1 y las anteriores, una vez que concedes el permiso mediante Shizuku, la acción se ejecuta en cuanto tocas el botón correspondiente en la aplicación, sin pedirte confirmación.",
-      "Si tu versión ofrece el reinicio avanzado, averigua primero cómo salir del modo Recovery o Bootloader en tu dispositivo, sobre todo si algún botón no funciona. Una vez que concedes acceso mediante root o Shizuku, el teléfono se reinicia de inmediato en el modo elegido al confirmar tu selección.",
-      "Si tu versión permite conectar un asistente de IA, comparte las instrucciones de conexión solo con un asistente de confianza. Contienen un enlace privado. El asistente puede abrir el menú de encendido, pero tú debes elegir en Android si apagar o reiniciar el teléfono."
+      "Antes de usar el reinicio avanzado, comprueba que tu dispositivo admita el modo elegido y averigua cómo salir de Recovery o Bootloader, sobre todo si algún botón no funciona. Con acceso root o mediante Shizuku, el dispositivo puede reiniciarse de inmediato al confirmar. Si tienes dudas, cancela.",
+      "Solo tú puedes activar el servicio de accesibilidad en los ajustes de Android. El servicio abre el menú del sistema sin leer el contenido de la pantalla. En la versión 1.3.1, Android puede volver a conectar el servicio ya activado antes del primer desbloqueo tras reiniciar. Esto no abre el menú ni repite solicitudes. Si se está restableciendo la conexión, vuelve a intentarlo cuando esté lista.",
+      "El conector de IA es opcional y está desactivado de forma predeterminada. Comparte las instrucciones solo con asistentes de confianza. Cada enlace privado incluye una clave reutilizable. Cualquiera que la tenga y los asistentes que el sistema autorice a usar AppFunctions podrán abrir los ajustes de accesibilidad o el menú de encendido sin otra confirmación en la aplicación. No pueden conceder permisos, apagar o reiniciar el teléfono por ti ni usar el reinicio avanzado.",
+      "Si se filtra un enlace, desactiva el conector. Así revocas el acceso e invalidas los enlaces anteriores y las acciones en primer plano aún sin usar. Al reactivarlo se genera una clave nueva. Desactivarlo no borra las copias de terceros ni desactiva la accesibilidad, root o Shizuku. Gestiona esos permisos por separado."
     ],
     "pt-BR": [
       "Salve seu trabalho antes de desligar ou reiniciar o celular. Você pode perder as alterações que não salvou.",
       "O app não consegue ligar o celular depois que ele é desligado. Se o botão liga/desliga estiver com defeito, verifique se há outra forma de ligar o celular antes de desligá-lo. No menu de energia padrão do Android, você escolhe se quer desligar ou reiniciar o celular. Na versão 1.1 e nas anteriores, depois que você concede a permissão pelo Shizuku, basta tocar no botão correspondente no app para executar a ação imediatamente, sem nova confirmação.",
-      "Se a sua versão oferecer a reinicialização avançada, verifique primeiro como sair do modo Recovery ou Bootloader no seu aparelho, principalmente se algum botão estiver com defeito. Depois de autorizar o acesso via root ou Shizuku, assim que você confirmar a escolha, o celular será reiniciado no modo selecionado.",
-      "Se a sua versão permitir a conexão com um assistente de IA, compartilhe as instruções de conexão apenas com um assistente de confiança. Elas contêm um link privado. O assistente pode abrir o menu de energia, mas é você quem precisa escolher no Android se quer desligar ou reiniciar o celular."
+      "Antes de usar a reinicialização avançada, confira se o aparelho é compatível com o modo escolhido e veja como sair do Recovery ou Bootloader, principalmente se algum botão estiver com defeito. Com acesso via root ou Shizuku, o aparelho pode reiniciar assim que você confirmar. Na dúvida, cancele.",
+      "Só você pode ativar o serviço de acessibilidade nas configurações do Android. Ele abre o menu do sistema sem ler o conteúdo da tela. Na versão 1.3.1, o Android pode reconectar o serviço já ativado antes do primeiro desbloqueio após a reinicialização. Isso não abre o menu nem repete solicitações. Se o serviço estiver se reconectando, tente de novo quando a conexão estiver pronta.",
+      "O conector de IA é opcional e vem desativado. Compartilhe as instruções apenas com assistentes de confiança. Cada link privado contém uma chave reutilizável. Quem tiver a chave e os assistentes autorizados pelo sistema a usar o AppFunctions podem abrir as configurações de acessibilidade ou o menu de energia sem nova confirmação no app. Eles não podem conceder permissões, escolher uma ação de energia por você nem usar a reinicialização avançada.",
+      "Se um link vazar, desative o conector. Isso revoga o acesso e invalida os links antigos e as ações em primeiro plano ainda não usadas. Ao reativá-lo, o app gera uma nova chave. Desativar o conector não apaga cópias de terceiros nem desativa a acessibilidade, o root ou o Shizuku. Gerencie essas permissões separadamente."
     ],
     "fr": [
       "Enregistrez votre travail avant d’éteindre ou de redémarrer le téléphone. Vous risquez de perdre les modifications non enregistrées.",
       "L’application ne peut pas rallumer votre téléphone. Si le bouton Marche/Arrêt est défectueux, vérifiez que vous avez un autre moyen de le rallumer avant de l’éteindre. Dans le menu d’alimentation standard d’Android, vous choisissez d’éteindre ou de redémarrer le téléphone. Dans la version 1.1 et les versions antérieures, une fois l’autorisation accordée via Shizuku, l’action s’exécute dès que vous appuyez sur le bouton correspondant dans l’application, sans nouvelle demande de confirmation.",
-      "Si votre version propose le redémarrage avancé, vérifiez d’abord comment quitter le mode Recovery ou Bootloader sur votre appareil, surtout si un bouton est défectueux. Une fois l’accès autorisé via le mode root ou Shizuku, le téléphone redémarre dans le mode choisi dès que vous confirmez votre choix.",
-      "Si votre version permet de connecter un assistant IA, ne partagez les instructions de connexion qu’avec un assistant de confiance. Elles contiennent un lien privé. L’assistant peut ouvrir le menu d’alimentation, mais c’est à vous de choisir dans Android d’éteindre ou de redémarrer le téléphone."
+      "Avant un redémarrage avancé, vérifiez que votre appareil prend en charge le mode choisi et que vous savez comment quitter le mode Recovery ou Bootloader, surtout si un bouton est défectueux. Avec une autorisation via le mode root ou Shizuku, l’appareil peut redémarrer dès votre confirmation. En cas de doute, annulez.",
+      "Vous seul pouvez activer le service d’accessibilité dans les paramètres Android. Il ouvre le menu système sans lire le contenu de l’écran. Dans la version 1.3.1, après un redémarrage, Android peut reconnecter le service déjà activé avant le premier déverrouillage. Cela n’ouvre pas le menu et ne répète aucune demande. Si la reconnexion est en cours, réessayez une fois le service prêt.",
+      "Le connecteur IA est facultatif et désactivé par défaut. Ne communiquez les instructions qu’à un assistant de confiance. Chaque lien privé contient une clé réutilisable. Les détenteurs de la clé et les assistants autorisés par le système à utiliser AppFunctions peuvent ouvrir les paramètres d’accessibilité ou le menu d’alimentation sans nouvelle confirmation dans l’application. Ils ne peuvent pas accorder d’autorisation, choisir une action à votre place ni utiliser le redémarrage avancé.",
+      "En cas de divulgation d’un lien, désactivez le connecteur. Cela révoque l’accès et invalide les anciens liens et les actions de premier plan non utilisées. La réactivation génère une nouvelle clé. La désactivation n’efface pas les copies détenues par des tiers et ne désactive ni l’accessibilité, ni le mode root, ni Shizuku. Gérez ces autorisations séparément."
     ],
     "de": [
       "Speichere deine Arbeit, bevor du dein Smartphone ausschaltest oder neu startest. Ungespeicherte Änderungen können verloren gehen.",
       "Die App kann dein Smartphone nicht wieder einschalten. Wenn die Ein-/Aus-Taste defekt ist, prüfe vor dem Ausschalten, ob du es auf andere Weise wieder einschalten kannst. Im normalen Ein/Aus-Menü von Android wählst du selbst, ob du das Gerät ausschalten oder neu starten möchtest. In Version 1.1 und früher gilt nach der Freigabe über Shizuku: Tippst du in der App auf die entsprechende Schaltfläche, wird die Aktion sofort und ohne Rückfrage ausgeführt.",
-      "Falls deine Version erweiterte Neustartoptionen bietet, informiere dich zuerst, wie du auf deinem Gerät den Recovery- oder Bootloader-Modus wieder verlässt. Das ist besonders wichtig, wenn eine Taste defekt ist. Hast du den Zugriff über Root oder Shizuku erlaubt, startet das Smartphone direkt im gewählten Modus neu, sobald du die Auswahl bestätigst.",
-      "Falls deine Version die Verbindung mit einem KI-Assistenten unterstützt, gib die Verbindungsanleitung nur an einen Assistenten weiter, dem du vertraust. Sie enthält einen privaten Link. Der Assistent kann das Ein/Aus-Menü öffnen. Ob du das Smartphone ausschalten oder neu starten möchtest, musst du aber selbst in Android auswählen."
+      "Prüfe vor einem erweiterten Neustart, ob dein Gerät den gewählten Modus unterstützt und wie du den Recovery- oder Bootloader-Modus wieder verlässt. Das ist besonders wichtig, wenn eine Taste defekt ist. Bei erteiltem Root- oder Shizuku-Zugriff kann das Gerät nach deiner Bestätigung sofort neu starten. Brich im Zweifel ab.",
+      "Nur du kannst den Bedienungshilfedienst in den Android-Einstellungen aktivieren. Er öffnet das Systemmenü, ohne Bildschirminhalte zu lesen. In Version 1.3.1 kann Android den bereits aktivierten Dienst nach einem Neustart noch vor dem ersten Entsperren wieder verbinden. Dabei wird weder das Menü geöffnet noch eine Anfrage wiederholt. Warte in diesem Fall, bis der Dienst bereit ist, und versuche es dann erneut.",
+      "Die optionale KI-Verbindung ist standardmäßig ausgeschaltet. Gib die Anleitung nur an einen vertrauenswürdigen Assistenten weiter. Jeder private Link enthält einen wiederverwendbaren Schlüssel. Wer ihn hat, kann ebenso wie ein vom System für AppFunctions autorisierter Assistent ohne weitere Bestätigung in der App die Einstellungen für Bedienungshilfen oder das Ein/Aus-Menü öffnen. Niemand kann darüber Berechtigungen erteilen, das Gerät für dich ausschalten oder neu starten oder den erweiterten Neustart nutzen.",
+      "Gelangt ein Link in falsche Hände, schalte die KI-Verbindung aus. Das entzieht den Zugriff und macht alte Links sowie noch nicht genutzte Vordergrundaktionen ungültig. Beim erneuten Einschalten wird ein neuer Schlüssel erzeugt. Das Ausschalten löscht keine Kopien bei Dritten und deaktiviert weder die Bedienungshilfe noch Root oder Shizuku. Verwalte diese Berechtigungen separat."
     ],
     "ja": [
       "電源を切る前や再起動する前に、作業内容を保存してください。保存していない変更は失われることがあります。",
       "このアプリでスマートフォンの電源を入れることはできません。電源ボタンが故障している場合は、電源を切る前に、別の方法で電源を入れられることを確認してください。Android 標準の電源メニューでは、電源を切るか再起動するかをご自身で選びます。バージョン 1.1 以前では、Shizuku で権限を許可した後、アプリ内の電源オフまたは再起動のボタンをタップすると、再確認なしで直ちに実行されます。",
-      "お使いのバージョンに高度な再起動機能がある場合は、まず、お使いの端末で Recovery（リカバリーモード）や Bootloader（ブートローダーモード）を終了する方法を確認してください。物理ボタンが故障している場合は特に注意が必要です。Root または Shizuku で権限を許可した後、選択を確定すると、端末は直ちに再起動して選択したモードに入ります。",
-      "お使いのバージョンに AI 連携機能がある場合、接続手順には非公開のリンクが含まれているため、信頼できるアシスタントにのみ共有してください。アシスタントは電源メニューを開けますが、電源を切るか再起動するかは、最後に Android 上でご自身で選択する必要があります。"
+      "高度な再起動を使う前に、端末が選んだモードに対応しているか、Recovery（リカバリーモード）や Bootloader（ブートローダーモード）を終了するにはどうすればよいかを確認してください。物理ボタンが故障している場合は特に注意が必要です。Root または Shizuku で権限を許可した後、操作を確定すると端末がすぐに再起動する場合があります。不明な場合はキャンセルしてください。",
+      "ユーザー補助サービスを有効にできるのは Android の設定で操作するご本人だけです。このサービスは画面の内容を読み取らずにシステムメニューを開きます。1.3.1 では、再起動後、初めてロックを解除する前に、すでに有効なサービスに Android が再接続する場合があります。再接続でメニューが開いたり、以前のリクエストが再実行されたりすることはありません。再接続中の場合は、接続完了後にもう一度お試しください。",
+      "任意の AI 連携機能は初期設定でオフです。設定手順は信頼できるアシスタントにのみ共有してください。各非公開リンクには再利用できるキーが含まれます。キーを持つ人や、システムから AppFunctions の使用を許可されたアシスタントは、アプリ内での再確認なしにユーザー補助の設定や電源メニューを開けます。権限の付与、電源操作の選択、高度な再起動はできません。",
+      "リンクが漏れた場合は AI 連携をオフにしてください。アクセスが取り消され、以前のリンクと未使用のフォアグラウンド操作は無効になります。再びオンにすると新しいキーが作成されます。オフにしても他の人が保存したコピーは消えず、ユーザー補助、Root、Shizuku は無効になりません。これらの権限は個別に管理してください。"
     ],
     "ko": [
       "전원을 끄거나 다시 시작하기 전에 작업 내용을 저장하세요. 저장하지 않은 변경 사항은 사라질 수 있습니다.",
       "이 앱으로는 전원이 꺼진 휴대전화를 켤 수 없습니다. 전원 버튼이 고장 났다면 전원을 끄기 전에 다른 방법으로 다시 켤 수 있는지 확인하세요. Android 기본 전원 메뉴에서는 전원을 끌지 다시 시작할지 직접 선택합니다. 버전 1.1 이하에서는 Shizuku로 권한을 허용한 후 앱에서 해당 버튼을 누르면 추가 확인 없이 즉시 실행됩니다.",
-      "사용 중인 버전에 고급 재시작 기능이 있다면 먼저 기기에서 Recovery(복구 모드) 또는 Bootloader(부트로더 모드)를 종료하는 방법을 확인하세요. 특히 물리 버튼이 고장 났을 때는 이 확인이 중요합니다. 루트(Root) 권한을 부여하거나 Shizuku로 접근을 허용한 후 선택을 확정하면 휴대전화가 즉시 다시 시작되어 선택한 모드로 들어갑니다.",
-      "사용 중인 버전에서 AI 어시스턴트 연결을 지원한다면 연결 안내에 비공개 링크가 포함되어 있으므로 신뢰할 수 있는 어시스턴트에게만 공유하세요. 어시스턴트가 전원 메뉴를 열 수는 있지만, 전원을 끌지 다시 시작할지는 Android에서 직접 선택해야 합니다."
+      "고급 재시작을 사용하기 전에 기기가 선택한 모드를 지원하는지 확인하고 Recovery(복구 모드) 또는 Bootloader(부트로더 모드)를 종료하는 방법을 알아두세요. 물리 버튼이 고장 났다면 특히 주의하세요. 루트 권한을 부여하거나 Shizuku로 접근을 허용하면 확인 즉시 기기가 다시 시작될 수 있습니다. 확실하지 않으면 취소하세요.",
+      "접근성 서비스는 Android 설정에서 직접 켜야 합니다. 이 서비스는 화면 내용을 읽지 않고 시스템 메뉴를 엽니다. 1.3.1 버전에서는 기기를 다시 시작한 후 처음 잠금을 해제하기 전에도 Android가 이미 켜진 서비스에 다시 연결할 수 있습니다. 이때 메뉴가 열리거나 이전 요청이 반복되지는 않습니다. 다시 연결하는 중이라면 연결이 완료된 후 다시 시도하세요.",
+      "선택 사항인 AI 커넥터는 기본적으로 꺼져 있습니다. 설정 안내는 신뢰하는 도우미에게만 공유하세요. 각 비공개 링크에는 재사용할 수 있는 키가 들어 있습니다. 키를 가진 사람이나 시스템에서 AppFunctions 사용을 허용한 도우미는 앱에서 다시 확인하지 않고도 접근성 설정이나 전원 메뉴를 열 수 있습니다. 대신 권한을 부여하거나 전원 동작을 선택하거나 고급 재시작을 사용할 수는 없습니다.",
+      "링크가 유출되면 커넥터를 끄세요. 접근 권한이 취소되고 이전 링크와 아직 사용하지 않은 포그라운드 작업이 무효화됩니다. 다시 켜면 새 키가 생성됩니다. 커넥터를 꺼도 다른 사람이 보관한 사본은 삭제되지 않으며 접근성 서비스, 루트 권한, Shizuku는 비활성화되지 않습니다. 해당 권한은 따로 관리하세요."
     ]
   }
 }
