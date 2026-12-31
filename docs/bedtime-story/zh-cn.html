@@ -6,6 +6,9 @@
     <meta name="description" content="MRongM 发布的睡前故事机隐私政策。" />
     <title>睡前故事机隐私政策</title>
     <link rel="canonical" href="https://privacy-policy.328064.xyz/bedtime-story/zh-cn.html" />
+    <link rel="alternate" hreflang="en" href="https://privacy-policy.328064.xyz/bedtime-story/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://privacy-policy.328064.xyz/bedtime-story/zh-cn.html" />
+    <link rel="alternate" hreflang="x-default" href="https://privacy-policy.328064.xyz/bedtime-story/" />
     <link rel="stylesheet" href="../privacy.css" />
   </head>
   <body>
@@ -13,43 +16,63 @@
     <div class="shell">
       <header>
         <div class="mark"><span class="prompt">&gt;_</span> 睡前故事机 · MRongM</div>
-        <h1>隐私政策</h1>
-        <p class="summary">睡前故事机供家长和照护者创作、保存和朗读睡前故事。</p>
+        <h1>睡前故事机隐私政策</h1>
+        <p class="summary">睡前故事机（Bedtime Story Machine）供家长和照护者创作、保存和朗读睡前故事。故事库保存在设备上。哪些数据会发到设备外，取决于所用版本和您选择的操作。</p>
         <nav aria-label="隐私政策语言">
-          <a href="./" lang="en">English</a>
-          <a href="zh-cn.html" aria-current="page">简体中文</a>
+          <a href="./" lang="en" hreflang="en">English</a>
+          <a href="zh-cn.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
         </nav>
       </header>
       <main id="policy">
-        <p class="meta">更新于 2026 年 11 月 23 日 · 开发者 MRongM</p>
+        <p class="meta"><time datetime="2026-12-31">更新于 2026 年 12 月 31 日</time> · Android 0.3.3（7）· 1.0.3（12）· <code>com.mrongm.bedtimestory</code></p>
+        <section>
+          <h2>创作故事</h2>
+          <p><strong>0.3.3（7）版：</strong>您请求使用内置云端写作时，服务会将年龄段、语言、时长和您提供的故事偏好发送给 OpenAI。请求不包含儿童档案中的姓名，但您自己填入偏好的私人信息仍可能被发送。</p>
+          <p><strong>1.0.3（12）版：</strong>您可以在设备上自己写故事，或请手机助理代写。本版没有内置云端写作或续写入口。发给手机助理的请求不经过我们的故事生成服务。</p>
+          <p>请由成年人先通读全文，确认适龄后再读给孩子听。不要在请求、故事或链接中填写姓名、住址等身份信息，也不要上传孩子的声音。</p>
+        </section>
+        <section>
+          <h2>1.0.3 版可选的手机助理</h2>
+          <p>建立连接时，所选助理应用会收到一次接入说明和连接标记，有时会与首次写作请求一同收到。接入说明不含儿童档案或音频。更新后，已有授权可能继续有效。即使打开了带有预填消息的助理，也不代表助理已发送或接受请求。</p>
+          <p>分享前请核对预览。所选应用会收到您原样输入的主题、语言及投递信息。「附带故事定调」对每个助理默认关闭，并分别记住您的选择。开启后，可附带年龄段、兴趣、回避话题、风格、时长、主题方向、节奏和用语。应用不会自动附上昵称、自定义标签、旧构想或录音。助理服务商可能按照自己的政策在设备外处理消息和草稿。</p>
+          <p>助理无法通过此连接浏览故事库、档案或录音。已授权的工具可投递标题、正文和语言供您审核，只能查自己的请求状态，不能读取您的修改。单向链接只打开本机预览或状态页，不向外发送回执。取消该预览不留下待审稿。由您决定是否保存。保存不会上传故事或启动朗读。</p>
+          <p>应用在本机按助理保存应用及签名标识、权限、设置和连接标记。工具投递的待审稿 24 小时后失效。为防止重复保存，回执含请求和内容的摘要指纹、参考编号、时间与状态，7 天后到期。过期记录在下次访问时清理。这些记录和待审稿不参与 Android 系统备份。</p>
+          <p>在设置中暂停某位助理会取消其待审稿。断开连接还会移除该助理的权限和回执，保留已失效连接标记的摘要指纹以拒绝旧链接。两项操作均不会删除已保存的故事，也无法撤回消息。请在故事库中删除已保存的故事，并联系助理服务商删除其副本。</p>
+        </section>
+        <section>
+          <h2>朗读与录音</h2>
+          <p>1.0.3 版的本机朗读会把正文交给已安装的 Android 语音引擎，使用标为离线的音色生成 WAV 文件，不把正文发送到我们的云端服务。</p>
+          <p>选择云端朗读时，我们的服务会收到当前故事正文（含修改）、语言和音色选择，用于生成 MP3。预设英文音色的正文交给 ElevenLabs 处理；预设普通话音色及本人录制音色的正文交给科大讯飞（iFLYTEK）处理。</p>
+          <p>麦克风权限用于您主动录制声音样本。请仅使用本人的声音。确认并上传样本后，科大讯飞会收到录音用于音色训练。我们的服务保存您填写的音色名称、录入语言、训练任务编号及音色编号，不长期保存录音文件。您可在 Android 设置中撤销麦克风权限。在应用内停用音色或删除账号后，服务会停用该音色，并记录需要向科大讯飞提交的清除请求。此操作不会删除已保存到设备上的音频。</p>
+        </section>
         <section>
           <h2>账号与订阅</h2>
           <p>登录时，服务器验证 Google ID Token，保存账号标识、可获得的已验证邮箱和登录会话标识的哈希值，用于登录和账号管理。我们把购买令牌交给 Google Play 校验订阅并核对购买所属账号，为此保存购买令牌、订阅状态、有效期和订单标识。支付信息由 Google Play 处理。</p>
+          <p>Google Play 结算服务可能向 Google 发送设备型号、Android 版本、应用版本及技术错误等购买诊断信息。Google Play 确认新订阅时，服务会通过 Gmail 通知开发者核查服务额度，通知包含可获得的已验证登录邮箱。</p>
+          <p>演示登录无需 Google 身份或购买。应用通过 HTTPS 发送随机安装标识，服务使用其哈希值区分独立的演示账号、举报和音色。演示会话有效期为 24 小时。服务每天检查并删除已无有效会话的演示账号，通常在上次演示登录后 48 小时内完成。</p>
         </section>
         <section>
-          <h2>故事与朗读</h2>
-          <p>生成故事时，服务通过 Codex 将年龄段、语言、所选时长和故事偏好发送给 OpenAI。孩子档案中的姓名保存在应用内。可选的故事偏好会按填写内容发送，请在其中填写故事相关信息。生成朗读时，所选故事正文和语言会发送给 ElevenLabs，包括您手动输入或编辑的文字。如果使用录音生成的音色，ElevenLabs 还会收到对应音色标识。</p>
-          <p>故事库、孩子档案和设置由应用保存在设备上。开启 Android 备份后，故事文本和设置可能由系统备份。下载的朗读音频、麦克风录音和本地登录会话存放在应用的非备份目录中。</p>
-        </section>
-        <section>
-          <h2>录音与自定义音色</h2>
-          <p>麦克风权限用于您主动录制声音样本。您也可以选择现有音频文件。确认拥有声音使用权并选择上传后，服务会把样本转交 ElevenLabs 创建自定义朗读音色。应用数据库保存生成的音色标识。您可以在应用内移除自定义音色，也可以在 Android 设置中撤销麦克风权限或清除应用数据，包括应用保存的本地录音。您选择的原始音频文件由设备单独管理。</p>
+          <h2>举报内容</h2>
+          <p>您主动举报 AI 内容时，开发者会收到与账号关联的故事编号、标题、正文、举报类型和提交时间，用于排查问题及改进过滤。朗读举报还含音色类别，以及可获得的播放位置。举报不含音频文件、原始录音或儿童档案。服务会清理超过 90 天的举报，并在删除账号时一并删除该账号的举报。</p>
         </section>
         <section>
           <h2>网络安全与保留期限</h2>
-          <p>Cloudflare 提供 HTTPS 路由和网络流量保护。服务器使用请求 IP 地址进行限流，并保存生成用量及近期请求指纹，以控制订阅额度和防止重复扣减。请求去重记录在 24 小时内到期。账号级用量汇总在相关订阅账期结束和请求所在 UTC 月份结束两者中较晚日期的 45 天后到期。</p>
-          <p>账号及订阅记录在您的云端账号存在期间保留。登录会话在 30 天后到期，退出登录可提前结束会话。云端通信使用 HTTPS。服务器对登录会话标识使用哈希存储，并将服务数据的访问限制在服务运营所需范围内。</p>
+          <p>Cloudflare 提供 HTTPS 路由和网络流量保护。服务器使用 IP 地址限制请求频率。为避免重复扣减额度，请求标识和摘要指纹在 24 小时内到期。本政策由 GitHub Pages 托管，出于安全目的会记录访客的 IP 地址。</p>
+          <p>免费用量计数在账号存续期间保留，删除账号 45 天后到期；期间重新登录则继续保留。订阅日用量计数在对应 UTC 日结束 45 天后到期。音色上传计数在适用账期和 UTC 月结束两者中较晚的日期之后再保留 45 天。</p>
+          <p>账号及订阅记录在您的云端账号存在期间保留。通过 Google 登录的会话在 30 天后到期，退出登录可提前结束会话。云端通信使用 HTTPS。服务器对登录会话标识使用哈希存储，并将服务数据的访问限制在服务运营所需范围内。</p>
         </section>
         <section>
           <h2>删除数据</h2>
-          <p>您可以在应用内管理账号，或打开<a href="https://bedtime-api.328064.xyz/account/delete">账号删除网页</a>，用同一个 Google 账号登录后确认删除。删除会清除云端账号、登录会话和订阅关联，并请求 ElevenLabs 移除自定义音色。上述有限的用量和去重记录会按原定期限清理。设备中的故事与录音由您在设备上管理。订阅续费与取消请前往 <a href="https://play.google.com/store/account/subscriptions">Google Play 订阅中心</a>处理。</p>
+          <p>您可以在应用内管理账号，或打开<a href="https://bedtime-api.328064.xyz/account/delete?lang=zh-CN">账号删除网页</a>，用同一个 Google 账号登录后确认删除。删除会清除云端账号、登录会话、订阅关联、音色使用权限和举报。用量及去重记录按上述期限到期。删除账号不会取消续费。请另行前往 <a href="https://play.google.com/store/account/subscriptions">Google Play 订阅中心</a>管理或取消订阅。</p>
+          <p>您也可以在应用内删除演示账号，或使用演示访问码和「账号与订阅」中显示的删除参考号，在<a href="https://bedtime-api.328064.xyz/account/delete/review?lang=zh-CN">网页申请删除演示账号</a>。</p>
+          <p>故事、档案、设置和已生成的音频保存在设备上。您可在应用中管理本机内容，或在 Android 设置中清除应用存储。开启 Android 备份后，您选择的备份服务商可能收到故事文本、档案及设置。应用将录音样本、朗读音频、登录会话和演示安装标识排除在备份之外。请在各自的保存位置另行管理备份、原始文件和导出副本。</p>
         </section>
         <section>
           <h2>服务提供方与联系渠道</h2>
           <p>您可查看 <a href="https://policies.google.com/privacy">Google</a>、<a href="https://openai.com/policies/privacy-policy/">OpenAI</a>、<a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a> 和 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> 的隐私政策。如有隐私问题或需要协助删除数据，请通过 <a href="mailto:jiangisright@gmail.com">jiangisright@gmail.com</a> 联系开发者 MRongM。</p>
         </section>
       </main>
-      <footer>睡前故事机隐私政策 · MRongM</footer>
+      <footer>睡前故事机隐私政策 · MRongM · 没有对应译文的语言默认使用英语。</footer>
     </div>
   </body>
 </html>
